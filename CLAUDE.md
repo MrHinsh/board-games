@@ -9,6 +9,7 @@ Stated directly by Martin. These outrank any model prediction.
 - **Dislikes:** Mansions of Madness, A Feast for Odin. Never recommend them as club votes or
   purchases, whatever they score.
 - **Not his type (by look, unplayed):** Dark Omen (club nomination, 2026-10-21).
+- **Looks interesting (unplayed):** ZhanGuo (club nomination, 2026-10-21).
 
 ## Operating notes
 
