@@ -8,8 +8,8 @@
     "num_plays": 1,
     "players": "1",
     "complexity": 3.0909,
-    "bgg_rating": 7.10915,
-    "num_ratings": 321,
+    "bgg_rating": 7.10881,
+    "num_ratings": 322,
     "categories": [
       "Adventure",
       "Card Game",
@@ -41,8 +41,8 @@
     "num_plays": 3,
     "players": "1",
     "complexity": 1.6639,
-    "bgg_rating": 7.13435,
-    "num_ratings": 3857,
+    "bgg_rating": 7.13414,
+    "num_ratings": 3863,
     "categories": [
       "Dice",
       "Print & Play",
@@ -62,9 +62,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      225274
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "1",
@@ -74,9 +72,9 @@
     "rating": 9.231,
     "num_plays": 1,
     "players": "1",
-    "complexity": 2.7603,
-    "bgg_rating": 8.20648,
-    "num_ratings": 11926,
+    "complexity": 2.7624,
+    "bgg_rating": 8.20675,
+    "num_ratings": 12128,
     "categories": [
       "Card Game",
       "Fantasy",
@@ -98,9 +96,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      134253
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -117,9 +113,9 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "players": "1",
-    "complexity": 3.4074,
-    "bgg_rating": 8.07628,
-    "num_ratings": 1132,
+    "complexity": 3.4217,
+    "bgg_rating": 8.06561,
+    "num_ratings": 1144,
     "categories": [
       "Economic",
       "Wargame",
@@ -221,9 +217,9 @@
     "collection_to_exit": false,
     "collection_status": "NotOwned",
     "players": "1",
-    "complexity": 2.8701,
-    "bgg_rating": 8.0664,
-    "num_ratings": 4373,
+    "complexity": 2.8785,
+    "bgg_rating": 8.07028,
+    "num_ratings": 4414,
     "categories": [
       "Ancient",
       "City Building"
@@ -256,8 +252,8 @@
     "collection_status": "Owned",
     "players": "1",
     "complexity": 2.2222,
-    "bgg_rating": 7.62316,
-    "num_ratings": 190,
+    "bgg_rating": 7.6199,
+    "num_ratings": 191,
     "categories": [
       "Card Game",
       "Dice",
@@ -288,8 +284,8 @@
     "collection_status": "NotOwned",
     "players": "1",
     "complexity": 1.6,
-    "bgg_rating": 7.53789,
-    "num_ratings": 285,
+    "bgg_rating": 7.52727,
+    "num_ratings": 286,
     "categories": [
       "Dice",
       "Movies / TV / Radio theme",
@@ -308,9 +304,7 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      282863
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "1",
@@ -320,9 +314,9 @@
     "rating": 7.383,
     "num_plays": 1,
     "players": "1",
-    "complexity": 2.3966,
-    "bgg_rating": 7.58788,
-    "num_ratings": 14279,
+    "complexity": 2.3961,
+    "bgg_rating": 7.58634,
+    "num_ratings": 14371,
     "categories": [
       "Dice",
       "Science Fiction"
@@ -347,9 +341,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      273779
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -360,9 +352,9 @@
     "rating": 8.164,
     "num_plays": 3,
     "players": "1",
-    "complexity": 2.3875,
-    "bgg_rating": 7.62992,
-    "num_ratings": 4636,
+    "complexity": 2.3827,
+    "bgg_rating": 7.62863,
+    "num_ratings": 4668,
     "categories": "Science Fiction",
     "mechanics": [
       "Deck, Bag, and Pool Building",
@@ -424,9 +416,9 @@
     "rating": 7.373,
     "num_plays": 4,
     "players": "1-100",
-    "complexity": 1.8428,
-    "bgg_rating": 7.50316,
-    "num_ratings": 35225,
+    "complexity": 1.8427,
+    "bgg_rating": 7.50195,
+    "num_ratings": 35368,
     "categories": "City Building",
     "mechanics": [
       "Bingo",
@@ -446,12 +438,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      281075,
-      339789,
-      260937,
-      392449
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "1-2",
@@ -461,9 +448,9 @@
     "rating": 8.447,
     "num_plays": 1,
     "players": "1-2",
-    "complexity": 3.568,
-    "bgg_rating": 8.11669,
-    "num_ratings": 48244,
+    "complexity": 3.5682,
+    "bgg_rating": 8.11587,
+    "num_ratings": 48352,
     "categories": [
       "Adventure",
       "Card Game",
@@ -498,9 +485,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      359609
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "1-2",
@@ -510,9 +495,9 @@
     "rating": 6.618,
     "num_plays": 1,
     "players": "1-2",
-    "complexity": 1.72,
-    "bgg_rating": 7.50543,
-    "num_ratings": 789,
+    "complexity": 1.7037,
+    "bgg_rating": 7.49348,
+    "num_ratings": 799,
     "categories": [
       "Wargame",
       "World War II"
@@ -551,9 +536,9 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "players": "1-2",
-    "complexity": 1.9453,
-    "bgg_rating": 7.48644,
-    "num_ratings": 4324,
+    "complexity": 1.9462,
+    "bgg_rating": 7.48312,
+    "num_ratings": 4361,
     "categories": [
       "Ancient",
       "Civil War",
@@ -578,8 +563,8 @@
     "num_plays": 3,
     "players": "1-2",
     "complexity": 2.3803,
-    "bgg_rating": 7.01067,
-    "num_ratings": 3590,
+    "bgg_rating": 7.00946,
+    "num_ratings": 3593,
     "categories": [
       "Animals",
       "Card Game",
@@ -641,8 +626,8 @@
     "num_plays": 4,
     "players": "1-2",
     "complexity": 2,
-    "bgg_rating": 6.83333,
-    "num_ratings": 300,
+    "bgg_rating": 6.83775,
+    "num_ratings": 302,
     "categories": [
       "Card Game",
       "Dice"
@@ -660,9 +645,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      410292
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "1-2",
@@ -691,9 +674,7 @@
       "Solo / Solitaire Game"
     ],
     "bgg_comment": "",
-    "reimplements": [
-      289566
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -705,8 +686,8 @@
     "num_plays": 4,
     "players": "1-2",
     "complexity": 1.8182,
-    "bgg_rating": 6.8819,
-    "num_ratings": 275,
+    "bgg_rating": 6.89037,
+    "num_ratings": 278,
     "categories": [
       "Action / Dexterity",
       "Card Game",
@@ -725,9 +706,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      420240
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "1-2",
@@ -744,8 +723,8 @@
     "collection_status": "Owned",
     "players": "1-2",
     "complexity": 1.3333,
-    "bgg_rating": 6.85474,
-    "num_ratings": 116,
+    "bgg_rating": 6.83632,
+    "num_ratings": 117,
     "categories": [
       "Action / Dexterity",
       "Card Game",
@@ -756,9 +735,7 @@
       "Push Your Luck"
     ],
     "bgg_comment": "⏩",
-    "reimplements": [
-      289565
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -770,7 +747,7 @@
     "num_plays": 1,
     "players": "1-2",
     "complexity": 1.8,
-    "bgg_rating": 6.97517,
+    "bgg_rating": 6.96184,
     "num_ratings": 75,
     "categories": [
       "Card Game",
@@ -802,8 +779,8 @@
     "num_plays": 1,
     "players": "1-2",
     "complexity": 2.6486,
-    "bgg_rating": 6.81713,
-    "num_ratings": 1765,
+    "bgg_rating": 6.81555,
+    "num_ratings": 1771,
     "categories": "Card Game",
     "mechanics": [
       "Area Majority / Influence",
@@ -837,8 +814,8 @@
     "collection_status": "Owned",
     "players": "1-2",
     "complexity": null,
-    "bgg_rating": 7.38107,
-    "num_ratings": 87,
+    "bgg_rating": 7.37387,
+    "num_ratings": 86,
     "categories": "Card Game",
     "mechanics": [
       "Area Majority / Influence",
@@ -859,9 +836,9 @@
     "rating": 6.352,
     "num_plays": 1,
     "players": "1-2",
-    "complexity": 2.092,
-    "bgg_rating": 6.93516,
-    "num_ratings": 13069,
+    "complexity": 2.0917,
+    "bgg_rating": 6.93487,
+    "num_ratings": 13112,
     "categories": [
       "Card Game",
       "Dice",
@@ -900,9 +877,9 @@
     "rating": 6.457,
     "num_plays": 1,
     "players": "1-2",
-    "complexity": 3.3171,
-    "bgg_rating": 6.79106,
-    "num_ratings": 619,
+    "complexity": 3.3095,
+    "bgg_rating": 6.79164,
+    "num_ratings": 620,
     "categories": [
       "Card Game",
       "Dice",
@@ -938,9 +915,9 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "players": "1",
-    "complexity": 2.6,
-    "bgg_rating": 7.24657,
-    "num_ratings": 105,
+    "complexity": 2.5,
+    "bgg_rating": 7.24009,
+    "num_ratings": 112,
     "categories": [
       "Dice",
       "Horror",
@@ -967,10 +944,10 @@
     "want_to_buy": false,
     "collection_to_exit": false,
     "collection_status": "Owned",
-    "players": "1-2",
-    "complexity": 2.6875,
-    "bgg_rating": 7.45505,
-    "num_ratings": 1121,
+    "players": "1-4",
+    "complexity": 2.697,
+    "bgg_rating": 7.43978,
+    "num_ratings": 1142,
     "categories": [
       "Adventure",
       "Exploration"
@@ -983,9 +960,7 @@
       "Storytelling"
     ],
     "bgg_comment": "",
-    "reimplements": [
-      319223
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -1002,9 +977,9 @@
     "collection_to_exit": false,
     "collection_status": "NotOwned",
     "players": "1-2",
-    "complexity": 4.0657,
-    "bgg_rating": 8.67771,
-    "num_ratings": 2186,
+    "complexity": 4.049,
+    "bgg_rating": 8.67438,
+    "num_ratings": 2367,
     "categories": [
       "Card Game",
       "Movies / TV / Radio theme",
@@ -1039,8 +1014,8 @@
     "collection_status": "Owned",
     "players": "1-4",
     "complexity": 3.096,
-    "bgg_rating": 7.53293,
-    "num_ratings": 1838,
+    "bgg_rating": 7.53345,
+    "num_ratings": 1857,
     "categories": [
       "Civilization",
       "Economic",
@@ -1059,9 +1034,7 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      437383
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "1-4",
@@ -1307,7 +1280,7 @@
     "collection_status": "NotOwned",
     "players": "1-4",
     "complexity": 3.25,
-    "bgg_rating": 7.02107,
+    "bgg_rating": 7.02005,
     "num_ratings": 197,
     "categories": [
       "Civilization",
@@ -1330,8 +1303,8 @@
     "num_plays": 2,
     "players": "1-4",
     "complexity": 2.8878,
-    "bgg_rating": 7.32928,
-    "num_ratings": 5342,
+    "bgg_rating": 7.32847,
+    "num_ratings": 5350,
     "categories": [
       "Economic",
       "Exploration",
@@ -1372,9 +1345,9 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "players": "1-4",
-    "complexity": 3.2623,
-    "bgg_rating": 7.86876,
-    "num_ratings": 1059,
+    "complexity": 3.2462,
+    "bgg_rating": 7.86377,
+    "num_ratings": 1116,
     "categories": [
       "Ancient",
       "Civilization",
@@ -1403,8 +1376,8 @@
     "num_plays": 2,
     "players": "1-4",
     "complexity": 3.2941,
-    "bgg_rating": 7.69107,
-    "num_ratings": 520,
+    "bgg_rating": 7.67635,
+    "num_ratings": 541,
     "categories": [
       "Arabian",
       "City Building",
@@ -1434,9 +1407,9 @@
     "rating": 7.545,
     "num_plays": 1,
     "players": "1-4",
-    "complexity": 3.8677,
-    "bgg_rating": 7.17938,
-    "num_ratings": 5344,
+    "complexity": 3.8681,
+    "bgg_rating": 7.17714,
+    "num_ratings": 5357,
     "categories": [
       "Science Fiction",
       "Space Exploration"
@@ -1471,8 +1444,8 @@
     "num_plays": 2,
     "players": "1-4",
     "complexity": 2.5789,
-    "bgg_rating": 7.23263,
-    "num_ratings": 659,
+    "bgg_rating": 7.23734,
+    "num_ratings": 667,
     "categories": [
       "Dice",
       "Educational",
@@ -1498,10 +1471,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      190247,
-      378080
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -1555,8 +1525,8 @@
     "num_plays": 1,
     "players": "1-4",
     "complexity": 2.9412,
-    "bgg_rating": 6.51014,
-    "num_ratings": 344,
+    "bgg_rating": 6.51008,
+    "num_ratings": 346,
     "categories": [
       "Adventure",
       "Science Fiction",
@@ -1588,8 +1558,8 @@
     "num_plays": 2,
     "players": "1-4",
     "complexity": 3.2157,
-    "bgg_rating": 7.60788,
-    "num_ratings": 972,
+    "bgg_rating": 7.60564,
+    "num_ratings": 986,
     "categories": [
       "Science Fiction",
       "Space Exploration"
@@ -1617,9 +1587,9 @@
     "rating": 7.757,
     "num_plays": 3,
     "players": "1-4",
-    "complexity": 3.3684,
-    "bgg_rating": 7.5097,
-    "num_ratings": 3681,
+    "complexity": 3.3646,
+    "bgg_rating": 7.50849,
+    "num_ratings": 3704,
     "categories": [
       "Dice",
       "Science Fiction",
@@ -1685,9 +1655,9 @@
     "rating": 8.82,
     "num_plays": 21,
     "players": "1-4",
-    "complexity": 3.4662,
-    "bgg_rating": 7.94126,
-    "num_ratings": 23216,
+    "complexity": 3.4664,
+    "bgg_rating": 7.94145,
+    "num_ratings": 23313,
     "categories": [
       "Economic",
       "Farming",
@@ -1729,9 +1699,9 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "players": "1-4",
-    "complexity": 4.0905,
-    "bgg_rating": 7.46152,
-    "num_ratings": 3817,
+    "complexity": 4.0943,
+    "bgg_rating": 7.46096,
+    "num_ratings": 3824,
     "categories": [
       "Economic",
       "Environmental",
@@ -1748,9 +1718,7 @@
       "Worker Placement"
     ],
     "bgg_comment": "",
-    "reimplements": [
-      72225
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -1858,8 +1826,8 @@
     "num_plays": 5,
     "players": "1-4",
     "complexity": 3.0467,
-    "bgg_rating": 7.5216,
-    "num_ratings": 17325,
+    "bgg_rating": 7.52079,
+    "num_ratings": 17349,
     "categories": [
       "Animals",
       "Economic",
@@ -1881,10 +1849,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      318009,
-      317457
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "1-4",
@@ -1894,9 +1859,9 @@
     "rating": 7.535,
     "num_plays": 1,
     "players": "1-4",
-    "complexity": 2.8512,
-    "bgg_rating": 7.64734,
-    "num_ratings": 4742,
+    "complexity": 2.8607,
+    "bgg_rating": 7.6462,
+    "num_ratings": 4772,
     "categories": [
       "Animals",
       "Dice",
@@ -1918,9 +1883,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      221194
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -1931,9 +1894,9 @@
     "rating": 7.989,
     "num_plays": 2,
     "players": "1-4",
-    "complexity": 2.1618,
-    "bgg_rating": 6.86162,
-    "num_ratings": 4111,
+    "complexity": 2.1594,
+    "bgg_rating": 6.85546,
+    "num_ratings": 4135,
     "categories": [
       "Animals",
       "Card Game"
@@ -2006,8 +1969,8 @@
     "collection_status": "OwnedToExit",
     "players": "1-4",
     "complexity": 1.36,
-    "bgg_rating": 5.01571,
-    "num_ratings": 742,
+    "bgg_rating": 5.02507,
+    "num_ratings": 746,
     "categories": [
       "Movies / TV / Radio theme",
       "Science Fiction"
@@ -2018,9 +1981,7 @@
       "Storytelling"
     ],
     "bgg_comment": "",
-    "reimplements": [
-      223321
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -2075,9 +2036,9 @@
     "rating": 9.884,
     "num_plays": 2,
     "players": "1-4",
-    "complexity": 3.6453,
-    "bgg_rating": 8.47687,
-    "num_ratings": 4430,
+    "complexity": 3.6494,
+    "bgg_rating": 8.47962,
+    "num_ratings": 4516,
     "categories": [
       "Dice",
       "Movies / TV / Radio theme",
@@ -2163,8 +2124,8 @@
     "collection_status": "Owned",
     "players": "1-4",
     "complexity": 3.5865,
-    "bgg_rating": 7.82602,
-    "num_ratings": 4690,
+    "bgg_rating": 7.82096,
+    "num_ratings": 4706,
     "categories": [
       "Adventure",
       "Exploration",
@@ -2202,8 +2163,8 @@
     "collection_status": "Owned",
     "players": "1-4",
     "complexity": 4,
-    "bgg_rating": 7.47553,
-    "num_ratings": 3933,
+    "bgg_rating": 7.46823,
+    "num_ratings": 3966,
     "categories": [
       "Industry / Manufacturing",
       "Science Fiction",
@@ -2229,9 +2190,9 @@
     "rating": 8.85,
     "num_plays": 2,
     "players": "1-4",
-    "complexity": 3.8077,
-    "bgg_rating": 7.0983,
-    "num_ratings": 1668,
+    "complexity": 3.8095,
+    "bgg_rating": 7.09233,
+    "num_ratings": 1677,
     "categories": [
       "Economic",
       "Science Fiction"
@@ -2269,9 +2230,9 @@
     "collection_to_exit": false,
     "collection_status": "NotOwned",
     "players": "1-4",
-    "complexity": 3.8482,
-    "bgg_rating": 8.12476,
-    "num_ratings": 3589,
+    "complexity": 3.8489,
+    "bgg_rating": 8.12219,
+    "num_ratings": 3646,
     "categories": [
       "Ancient",
       "City Building",
@@ -2299,8 +2260,8 @@
     "num_plays": 1,
     "players": "1-4",
     "complexity": 2.8276,
-    "bgg_rating": 7.21527,
-    "num_ratings": 1147,
+    "bgg_rating": 7.21509,
+    "num_ratings": 1148,
     "categories": [
       "Adventure",
       "Dice",
@@ -2337,8 +2298,8 @@
     "num_plays": 3,
     "players": "1-4",
     "complexity": 2.9542,
-    "bgg_rating": 7.38114,
-    "num_ratings": 12671,
+    "bgg_rating": 7.38151,
+    "num_ratings": 12680,
     "categories": [
       "Adventure",
       "Exploration",
@@ -2381,9 +2342,9 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "players": "1-4",
-    "complexity": 4.1594,
-    "bgg_rating": 6.34452,
-    "num_ratings": 3816,
+    "complexity": 4.1587,
+    "bgg_rating": 6.34383,
+    "num_ratings": 3823,
     "categories": [
       "Adventure",
       "Exploration",
@@ -2402,9 +2363,7 @@
       "Worker Placement"
     ],
     "bgg_comment": "",
-    "reimplements": [
-      121921
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -2416,8 +2375,8 @@
     "num_plays": 3,
     "players": "1-4",
     "complexity": 2.3617,
-    "bgg_rating": 7.24231,
-    "num_ratings": 997,
+    "bgg_rating": 7.23742,
+    "num_ratings": 1007,
     "categories": [
       "Fantasy",
       "Territory Building"
@@ -2436,9 +2395,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      449854
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "1-4",
@@ -2449,8 +2406,8 @@
     "num_plays": 1,
     "players": "1-4",
     "complexity": 2.85,
-    "bgg_rating": 6.80898,
-    "num_ratings": 880,
+    "bgg_rating": 6.79786,
+    "num_ratings": 888,
     "categories": [
       "Ancient",
       "City Building"
@@ -2489,8 +2446,8 @@
     "collection_status": "NotOwned",
     "players": "1-4",
     "complexity": 3.5333,
-    "bgg_rating": 7.63525,
-    "num_ratings": 183,
+    "bgg_rating": 7.62845,
+    "num_ratings": 181,
     "categories": [
       "City Building",
       "Economic",
@@ -2521,9 +2478,9 @@
     "rating": 8.671,
     "num_plays": 12,
     "players": "1-4",
-    "complexity": 4.4036,
-    "bgg_rating": 8.34672,
-    "num_ratings": 31833,
+    "complexity": 4.4031,
+    "bgg_rating": 8.34549,
+    "num_ratings": 31975,
     "categories": [
       "Civilization",
       "Economic",
@@ -2552,9 +2509,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      120677
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -2565,9 +2520,9 @@
     "rating": 9.845,
     "num_plays": 5,
     "players": "1-4",
-    "complexity": 3.9809,
-    "bgg_rating": 8.28343,
-    "num_ratings": 8047,
+    "complexity": 3.9814,
+    "bgg_rating": 8.2824,
+    "num_ratings": 8270,
     "categories": [
       "Aviation / Flight",
       "Economic",
@@ -2601,9 +2556,7 @@
     "collection_status": "Owned",
     "bgg_comment": "Production",
     "reimplements": [],
-    "reimplemented_by": [
-      468800
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "1-4",
@@ -2684,9 +2637,9 @@
     "rating": 6.571,
     "num_plays": 1,
     "players": "1-4",
-    "complexity": 2.5172,
-    "bgg_rating": 6.53808,
-    "num_ratings": 1140,
+    "complexity": 2.5333,
+    "bgg_rating": 6.53512,
+    "num_ratings": 1145,
     "categories": [
       "Card Game",
       "Fantasy",
@@ -2742,9 +2695,9 @@
     "rating": 6.552,
     "num_plays": 1,
     "players": "1-4",
-    "complexity": 1.2222,
-    "bgg_rating": 6.98336,
-    "num_ratings": 6346,
+    "complexity": 1.2155,
+    "bgg_rating": 6.98222,
+    "num_ratings": 6362,
     "categories": [
       "Card Game",
       "Print & Play"
@@ -2772,9 +2725,9 @@
     "rating": 7.505,
     "num_plays": 1,
     "players": "1-4",
-    "complexity": 3.631,
-    "bgg_rating": 7.68007,
-    "num_ratings": 9041,
+    "complexity": 3.6323,
+    "bgg_rating": 7.67882,
+    "num_ratings": 9106,
     "categories": [
       "Ancient",
       "Card Game",
@@ -2811,8 +2764,8 @@
     "num_plays": 5,
     "players": "1-4",
     "complexity": 4.5978,
-    "bgg_rating": 7.91477,
-    "num_ratings": 3051,
+    "bgg_rating": 7.91011,
+    "num_ratings": 3076,
     "categories": [
       "Civilization",
       "Industry / Manufacturing"
@@ -2841,8 +2794,8 @@
     "num_plays": 1,
     "players": "1-4",
     "complexity": 3.6677,
-    "bgg_rating": 8.3264,
-    "num_ratings": 7236,
+    "bgg_rating": 8.32208,
+    "num_ratings": 7287,
     "categories": [
       "Adventure",
       "Exploration",
@@ -2879,8 +2832,8 @@
     "num_plays": 1,
     "players": "1-4",
     "complexity": 2.1667,
-    "bgg_rating": 6.38613,
-    "num_ratings": 667,
+    "bgg_rating": 6.38937,
+    "num_ratings": 673,
     "categories": [
       "Card Game",
       "Comic Book / Strip"
@@ -2899,9 +2852,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      216459
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -2912,9 +2863,9 @@
     "rating": 8.984,
     "num_plays": 2,
     "players": "1-4",
-    "complexity": 4.2955,
-    "bgg_rating": 8.3714,
-    "num_ratings": 10638,
+    "complexity": 4.2952,
+    "bgg_rating": 8.36915,
+    "num_ratings": 10724,
     "categories": [
       "Economic",
       "Industry / Manufacturing"
@@ -2933,12 +2884,8 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      109276
-    ],
-    "reimplemented_by": [
-      328124
-    ]
+    "reimplements": [],
+    "reimplemented_by": []
   },
   {
     "group_key": "1-4",
@@ -2948,9 +2895,9 @@
     "rating": 7.494,
     "num_plays": 1,
     "players": "1-4",
-    "complexity": 2.2596,
-    "bgg_rating": 7.56133,
-    "num_ratings": 8135,
+    "complexity": 2.2607,
+    "bgg_rating": 7.55923,
+    "num_ratings": 8274,
     "categories": [
       "Card Game",
       "Transportation",
@@ -2977,9 +2924,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      455256
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "1-4",
@@ -3028,8 +2973,8 @@
     "num_plays": 2,
     "players": "1-4",
     "complexity": 3.8194,
-    "bgg_rating": 7.2661,
-    "num_ratings": 1358,
+    "bgg_rating": 7.26273,
+    "num_ratings": 1364,
     "categories": [
       "Fantasy",
       "Miniatures",
@@ -3055,9 +3000,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      222509
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -3158,8 +3101,8 @@
     "collection_status": "Owned",
     "players": "1-4",
     "complexity": 3.0082,
-    "bgg_rating": 7.11917,
-    "num_ratings": 3989,
+    "bgg_rating": 7.11925,
+    "num_ratings": 3992,
     "categories": [
       "Economic",
       "Exploration",
@@ -3176,9 +3119,7 @@
       "Variable Set-up"
     ],
     "bgg_comment": "",
-    "reimplements": [
-      230
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -3196,8 +3137,8 @@
     "collection_status": "Owned",
     "players": "1-4",
     "complexity": 3.436,
-    "bgg_rating": 7.46359,
-    "num_ratings": 4780,
+    "bgg_rating": 7.46293,
+    "num_ratings": 4800,
     "categories": [
       "Arabian",
       "City Building",
@@ -3236,8 +3177,8 @@
     "collection_status": "Owned",
     "players": "1-4",
     "complexity": 1.8636,
-    "bgg_rating": 6.82966,
-    "num_ratings": 493,
+    "bgg_rating": 6.82932,
+    "num_ratings": 492,
     "categories": [
       "Space Exploration",
       "Territory Building"
@@ -3248,9 +3189,7 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      355521
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "1-4",
@@ -3267,8 +3206,8 @@
     "collection_status": "Owned",
     "players": "1-4",
     "complexity": 1.95,
-    "bgg_rating": 6.00431,
-    "num_ratings": 859,
+    "bgg_rating": 6.00603,
+    "num_ratings": 863,
     "categories": [
       "Card Game",
       "Dice",
@@ -3294,8 +3233,8 @@
     "num_plays": 3,
     "players": "1-4",
     "complexity": 1.7308,
-    "bgg_rating": 6.88269,
-    "num_ratings": 7123,
+    "bgg_rating": 6.88221,
+    "num_ratings": 7134,
     "categories": [
       "Card Game",
       "Industry / Manufacturing"
@@ -3324,9 +3263,9 @@
     "rating": 7.464,
     "num_plays": 1,
     "players": "1-4",
-    "complexity": 3.2414,
-    "bgg_rating": 8.19252,
-    "num_ratings": 470,
+    "complexity": 3.2333,
+    "bgg_rating": 8.20777,
+    "num_ratings": 474,
     "categories": [
       "Adventure",
       "Exploration",
@@ -3402,7 +3341,7 @@
     "name": "Nippon: Zaibatsu",
     "year_published": 2026,
     "rating": 0.0,
-    "num_plays": 1,
+    "num_plays": 2,
     "collection": false,
     "previously_owned": false,
     "want_to_play": true,
@@ -3410,9 +3349,9 @@
     "collection_to_exit": false,
     "collection_status": "NotOwned",
     "players": "1-4",
-    "complexity": 3.601,
-    "bgg_rating": 8.50447,
-    "num_ratings": 3150,
+    "complexity": 3.6146,
+    "bgg_rating": 8.49613,
+    "num_ratings": 3364,
     "categories": [
       "Economic",
       "Industry / Manufacturing"
@@ -3429,9 +3368,7 @@
       "Worker Placement, Different Worker Types"
     ],
     "bgg_comment": "",
-    "reimplements": [
-      154809
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -3448,9 +3385,9 @@
     "collection_to_exit": false,
     "collection_status": "NotOwned",
     "players": "1-4",
-    "complexity": 4.1916,
-    "bgg_rating": 8.11031,
-    "num_ratings": 8976,
+    "complexity": 4.1948,
+    "bgg_rating": 8.10724,
+    "num_ratings": 9124,
     "categories": [
       "Economic",
       "Industry / Manufacturing",
@@ -3480,9 +3417,9 @@
     "rating": 8.954,
     "num_plays": 5,
     "players": "1-4",
-    "complexity": 4.6237,
-    "bgg_rating": 8.15821,
-    "num_ratings": 15275,
+    "complexity": 4.6232,
+    "bgg_rating": 8.15593,
+    "num_ratings": 15356,
     "categories": [
       "City Building",
       "Economic",
@@ -3529,9 +3466,9 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "players": "1-4",
-    "complexity": 3.3366,
-    "bgg_rating": 7.01001,
-    "num_ratings": 2146,
+    "complexity": 3.3333,
+    "bgg_rating": 7.00785,
+    "num_ratings": 2162,
     "categories": [
       "City Building",
       "Dice",
@@ -3562,9 +3499,9 @@
     "collection_to_exit": false,
     "collection_status": "NotOwned",
     "players": "1-4",
-    "complexity": 3.6099,
-    "bgg_rating": 7.94285,
-    "num_ratings": 2244,
+    "complexity": 3.6207,
+    "bgg_rating": 7.93793,
+    "num_ratings": 2404,
     "categories": [
       "Medieval",
       "Renaissance"
@@ -3590,9 +3527,9 @@
     "rating": 8.701,
     "num_plays": 2,
     "players": "1-4",
-    "complexity": 3.7037,
-    "bgg_rating": 7.95182,
-    "num_ratings": 20934,
+    "complexity": 3.7039,
+    "bgg_rating": 7.95046,
+    "num_ratings": 21063,
     "categories": "Medieval",
     "mechanics": [
       "End Game Bonuses",
@@ -3610,9 +3547,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      479374
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "1-4",
@@ -3622,9 +3557,9 @@
     "rating": 9.653,
     "num_plays": 1,
     "players": "1-4",
-    "complexity": 3.9412,
-    "bgg_rating": 7.44286,
-    "num_ratings": 1432,
+    "complexity": 3.9417,
+    "bgg_rating": 7.44386,
+    "num_ratings": 1444,
     "categories": [
       "Card Game",
       "Economic",
@@ -3691,7 +3626,7 @@
     "num_plays": 6,
     "players": "1-4",
     "complexity": 2.3467,
-    "bgg_rating": 6.41918,
+    "bgg_rating": 6.41905,
     "num_ratings": 2030,
     "categories": [
       "Card Game",
@@ -3710,9 +3645,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      172244
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -3729,9 +3662,9 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "players": "1-4",
-    "complexity": 1.6903,
-    "bgg_rating": 7.12457,
-    "num_ratings": 5066,
+    "complexity": 1.6957,
+    "bgg_rating": 7.11774,
+    "num_ratings": 5155,
     "categories": [
       "Card Game",
       "City Building"
@@ -3741,9 +3674,7 @@
       "Set Collection"
     ],
     "bgg_comment": "",
-    "reimplements": [
-      274960
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -3788,9 +3719,9 @@
     "rating": 7.595,
     "num_plays": 2,
     "players": "1-4",
-    "complexity": 2.1081,
-    "bgg_rating": 7.556,
-    "num_ratings": 3984,
+    "complexity": 2.1067,
+    "bgg_rating": 7.55111,
+    "num_ratings": 4014,
     "categories": [
       "Dice",
       "Trains"
@@ -3829,9 +3760,9 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "players": "1-4",
-    "complexity": 2.5258,
-    "bgg_rating": 6.86587,
-    "num_ratings": 2416,
+    "complexity": 2.5253,
+    "bgg_rating": 6.86711,
+    "num_ratings": 2429,
     "categories": [
       "Farming",
       "Industry / Manufacturing",
@@ -3853,9 +3784,9 @@
     "rating": 7.716,
     "num_plays": 3,
     "players": "1-4",
-    "complexity": 1.9737,
-    "bgg_rating": 7.39092,
-    "num_ratings": 9533,
+    "complexity": 1.9784,
+    "bgg_rating": 7.39015,
+    "num_ratings": 9663,
     "categories": [
       "Card Game",
       "Fantasy",
@@ -3878,11 +3809,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      412963,
-      460930,
-      350604
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "1-4",
@@ -3898,9 +3825,9 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "players": "1-4",
-    "complexity": 4.1558,
-    "bgg_rating": 7.91275,
-    "num_ratings": 658,
+    "complexity": 4.1778,
+    "bgg_rating": 7.90724,
+    "num_ratings": 793,
     "categories": "Science Fiction",
     "mechanics": [
       "Area Majority / Influence",
@@ -3927,8 +3854,8 @@
     "collection_status": "Owned",
     "players": "1-4",
     "complexity": 3.7273,
-    "bgg_rating": 7.43098,
-    "num_ratings": 956,
+    "bgg_rating": 7.43683,
+    "num_ratings": 967,
     "categories": [
       "Adventure",
       "Exploration",
@@ -3992,11 +3919,10 @@
     "rating": 9.961,
     "num_plays": 7,
     "players": "1-4",
-    "complexity": 4.2554,
-    "bgg_rating": 7.94055,
-    "num_ratings": 1734,
+    "complexity": 4.2634,
+    "bgg_rating": 7.94135,
+    "num_ratings": 1771,
     "categories": [
-      "Ancient",
       "City Building",
       "Civilization",
       "Economic",
@@ -4035,8 +3961,8 @@
     "num_plays": 1,
     "players": "1-4",
     "complexity": 2.9211,
-    "bgg_rating": 7.18624,
-    "num_ratings": 1374,
+    "bgg_rating": 7.1772,
+    "num_ratings": 1388,
     "categories": [
       "Deduction",
       "Fighting"
@@ -4067,9 +3993,9 @@
     "rating": 9.461,
     "num_plays": 6,
     "players": "1-4",
-    "complexity": 3.8367,
-    "bgg_rating": 8.41197,
-    "num_ratings": 22134,
+    "complexity": 3.8423,
+    "bgg_rating": 8.41274,
+    "num_ratings": 22710,
     "categories": [
       "Science Fiction",
       "Space Exploration"
@@ -4108,9 +4034,9 @@
     "collection_to_exit": false,
     "collection_status": "NotOwned",
     "players": "1-4",
-    "complexity": 3.9328,
-    "bgg_rating": 8.01306,
-    "num_ratings": 4646,
+    "complexity": 3.943,
+    "bgg_rating": 8.00811,
+    "num_ratings": 4793,
     "categories": [
       "Science Fiction",
       "Space Exploration"
@@ -4142,9 +4068,9 @@
     "collection_to_exit": false,
     "collection_status": "NotOwned",
     "players": "1-4",
-    "complexity": 3.8914,
-    "bgg_rating": 7.90674,
-    "num_ratings": 3848,
+    "complexity": 3.8864,
+    "bgg_rating": 7.90522,
+    "num_ratings": 3887,
     "categories": [
       "Economic",
       "Science Fiction"
@@ -4168,9 +4094,7 @@
       "Worker Placement"
     ],
     "bgg_comment": "",
-    "reimplements": [
-      172386
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -4181,9 +4105,9 @@
     "rating": 7.444,
     "num_plays": 1,
     "players": "1-4",
-    "complexity": 3.2587,
-    "bgg_rating": 8.07967,
-    "num_ratings": 16350,
+    "complexity": 3.2538,
+    "bgg_rating": 8.07576,
+    "num_ratings": 16464,
     "categories": [
       "Adventure",
       "Exploration",
@@ -4210,10 +4134,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      358320,
-      361284
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "1-4",
@@ -4230,8 +4151,8 @@
     "collection_status": "Owned",
     "players": "1-4",
     "complexity": 2.3333,
-    "bgg_rating": 8.35458,
-    "num_ratings": 229,
+    "bgg_rating": 8.35431,
+    "num_ratings": 232,
     "categories": [
       "Adventure",
       "Exploration",
@@ -4246,9 +4167,7 @@
       "Solo / Solitaire Game"
     ],
     "bgg_comment": "",
-    "reimplements": [
-      255984
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -4260,8 +4179,8 @@
     "num_plays": 4,
     "players": "1-4",
     "complexity": 2.3,
-    "bgg_rating": 6.5487,
-    "num_ratings": 283,
+    "bgg_rating": 6.55308,
+    "num_ratings": 286,
     "categories": [
       "Trains",
       "Transportation"
@@ -4299,8 +4218,8 @@
     "collection_status": "Owned",
     "players": "1-4",
     "complexity": 2.7273,
-    "bgg_rating": 7.05921,
-    "num_ratings": 502,
+    "bgg_rating": 7.05886,
+    "num_ratings": 505,
     "categories": [
       "Dice",
       "Economic",
@@ -4328,8 +4247,8 @@
     "num_plays": 2,
     "players": "1-4",
     "complexity": 2.0667,
-    "bgg_rating": 6.94256,
-    "num_ratings": 1358,
+    "bgg_rating": 6.93732,
+    "num_ratings": 1369,
     "categories": [
       "Card Game",
       "Science Fiction"
@@ -4365,8 +4284,8 @@
     "collection_status": "Owned",
     "players": "1-4",
     "complexity": 2.2069,
-    "bgg_rating": 7.01115,
-    "num_ratings": 663,
+    "bgg_rating": 7.00569,
+    "num_ratings": 666,
     "categories": [
       "Political",
       "Science Fiction",
@@ -4400,9 +4319,9 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "players": "1-4",
-    "complexity": 3.3687,
-    "bgg_rating": 7.72403,
-    "num_ratings": 4385,
+    "complexity": 3.3676,
+    "bgg_rating": 7.72603,
+    "num_ratings": 4409,
     "categories": [
       "Bluffing",
       "Civilization",
@@ -4444,8 +4363,8 @@
     "collection_status": "Owned",
     "players": "1-4",
     "complexity": 2.977,
-    "bgg_rating": 7.65483,
-    "num_ratings": 3118,
+    "bgg_rating": 7.65562,
+    "num_ratings": 3128,
     "categories": [
       "Economic",
       "Exploration",
@@ -4470,9 +4389,9 @@
     "rating": 9.807,
     "num_plays": 1,
     "players": "1-4",
-    "complexity": 4.4343,
-    "bgg_rating": 8.42259,
-    "num_ratings": 4537,
+    "complexity": 4.4342,
+    "bgg_rating": 8.41684,
+    "num_ratings": 4695,
     "categories": [
       "Economic",
       "Industry / Manufacturing",
@@ -4545,9 +4464,9 @@
     "rating": 6.999,
     "num_plays": 4,
     "players": "1-4",
-    "complexity": 1.875,
-    "bgg_rating": 7.90261,
-    "num_ratings": 6397,
+    "complexity": 1.8766,
+    "bgg_rating": 7.89987,
+    "num_ratings": 6429,
     "categories": [
       "Card Game",
       "Fighting",
@@ -4586,8 +4505,8 @@
     "collection_status": "Owned",
     "players": "1-4",
     "complexity": 2.9286,
-    "bgg_rating": 7.98666,
-    "num_ratings": 1208,
+    "bgg_rating": 7.97974,
+    "num_ratings": 1220,
     "categories": [
       "Adventure",
       "Miniatures",
@@ -4628,9 +4547,9 @@
     "collection_to_exit": false,
     "collection_status": "NotOwned",
     "players": "1-4",
-    "complexity": 3.8462,
-    "bgg_rating": 7.59657,
-    "num_ratings": 312,
+    "complexity": 3.8519,
+    "bgg_rating": 7.59155,
+    "num_ratings": 316,
     "categories": "Space Exploration",
     "mechanics": [
       "Action / Event",
@@ -4650,7 +4569,7 @@
     "num_plays": 1,
     "players": "1-4",
     "complexity": 3,
-    "bgg_rating": 7.33026,
+    "bgg_rating": 7.31711,
     "num_ratings": 76,
     "categories": [
       "Science Fiction",
@@ -4681,9 +4600,9 @@
     "rating": 7.323,
     "num_plays": 1,
     "players": "1-4",
-    "complexity": 2.7559,
-    "bgg_rating": 7.45194,
-    "num_ratings": 26676,
+    "complexity": 2.7561,
+    "bgg_rating": 7.45149,
+    "num_ratings": 26718,
     "categories": [
       "City Building",
       "Economic"
@@ -4723,9 +4642,9 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "players": "1-4",
-    "complexity": 3.9259,
-    "bgg_rating": 7.23614,
-    "num_ratings": 2096,
+    "complexity": 3.927,
+    "bgg_rating": 7.23832,
+    "num_ratings": 2111,
     "categories": [
       "Ancient",
       "City Building"
@@ -4759,8 +4678,8 @@
     "collection_status": "Owned",
     "players": "1-4",
     "complexity": 3.3091,
-    "bgg_rating": 8.61503,
-    "num_ratings": 1322,
+    "bgg_rating": 8.60915,
+    "num_ratings": 1341,
     "categories": [
       "Adventure",
       "Exploration",
@@ -4783,9 +4702,7 @@
       "Storytelling"
     ],
     "bgg_comment": "",
-    "reimplements": [
-      264220
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -4802,9 +4719,9 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "players": "1-4",
-    "complexity": 3.372,
-    "bgg_rating": 8.02212,
-    "num_ratings": 14257,
+    "complexity": 3.3701,
+    "bgg_rating": 8.01985,
+    "num_ratings": 14300,
     "categories": [
       "Adventure",
       "Exploration",
@@ -4833,9 +4750,7 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      360366
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "1-4",
@@ -4845,9 +4760,9 @@
     "rating": 8.686,
     "num_plays": 3,
     "players": "1-4",
-    "complexity": 4.0954,
-    "bgg_rating": 7.36663,
-    "num_ratings": 3161,
+    "complexity": 4.0984,
+    "bgg_rating": 7.36761,
+    "num_ratings": 3178,
     "categories": [
       "Civilization",
       "Economic",
@@ -4883,9 +4798,9 @@
     "rating": 9.73,
     "num_plays": 5,
     "players": "1-4",
-    "complexity": 4.0701,
-    "bgg_rating": 7.66048,
-    "num_ratings": 6813,
+    "complexity": 4.0678,
+    "bgg_rating": 7.66208,
+    "num_ratings": 6851,
     "categories": [
       "Ancient",
       "Dice",
@@ -4917,12 +4832,11 @@
     "rating": 9.999,
     "num_plays": 38,
     "players": "1-4",
-    "complexity": 3.7814,
-    "bgg_rating": 7.82995,
-    "num_ratings": 22321,
+    "complexity": 3.7812,
+    "bgg_rating": 7.83017,
+    "num_ratings": 22378,
     "categories": [
       "Ancient",
-      "City Building",
       "Economic"
     ],
     "mechanics": [
@@ -4937,7 +4851,6 @@
       "Set Collection",
       "Solo / Solitaire Game",
       "Square Grid",
-      "Tile Placement",
       "Track Movement",
       "Variable Set-up",
       "Victory Points as a Resource",
@@ -4962,8 +4875,8 @@
     "num_plays": 2,
     "players": "1-4",
     "complexity": 3.9118,
-    "bgg_rating": 8.4158,
-    "num_ratings": 727,
+    "bgg_rating": 8.41533,
+    "num_ratings": 744,
     "categories": "Ancient",
     "mechanics": [
       "Area Movement",
@@ -4994,9 +4907,9 @@
     "rating": 8.522,
     "num_plays": 1,
     "players": "1-4",
-    "complexity": 3.3981,
-    "bgg_rating": 7.37586,
-    "num_ratings": 2321,
+    "complexity": 3.3942,
+    "bgg_rating": 7.37556,
+    "num_ratings": 2333,
     "categories": [
       "Ancient",
       "Miniatures"
@@ -5027,9 +4940,9 @@
     "rating": 8.313,
     "num_plays": 3,
     "players": "1-4",
-    "complexity": 2.9275,
-    "bgg_rating": 7.63006,
-    "num_ratings": 21546,
+    "complexity": 2.9301,
+    "bgg_rating": 7.63013,
+    "num_ratings": 21648,
     "categories": [
       "Card Game",
       "Science Fiction",
@@ -5059,9 +4972,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      167791
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -5072,9 +4983,9 @@
     "rating": 6.428,
     "num_plays": 1,
     "players": "1-4",
-    "complexity": 2.4094,
-    "bgg_rating": 7.28949,
-    "num_ratings": 4914,
+    "complexity": 2.4145,
+    "bgg_rating": 7.28498,
+    "num_ratings": 5018,
     "categories": [
       "Dice",
       "Economic",
@@ -5099,9 +5010,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      167791
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -5192,8 +5101,8 @@
     "collection_status": "Owned",
     "players": "1-4",
     "complexity": 4.0513,
-    "bgg_rating": 7.86723,
-    "num_ratings": 386,
+    "bgg_rating": 7.85192,
+    "num_ratings": 390,
     "categories": [
       "Miniatures",
       "Science Fiction",
@@ -5225,9 +5134,9 @@
     "collection_to_exit": false,
     "collection_status": "NotOwned",
     "players": "1-4",
-    "complexity": 2.5825,
-    "bgg_rating": 7.30908,
-    "num_ratings": 3550,
+    "complexity": 2.5865,
+    "bgg_rating": 7.30756,
+    "num_ratings": 3582,
     "categories": [
       "Animals",
       "Dice"
@@ -5250,11 +5159,11 @@
     "name": "The Great Wall",
     "year_published": 2021,
     "rating": 7.414,
-    "num_plays": 3,
+    "num_plays": 4,
     "players": "1-4",
-    "complexity": 3.9073,
-    "bgg_rating": 7.78074,
-    "num_ratings": 5290,
+    "complexity": 3.9084,
+    "bgg_rating": 7.77874,
+    "num_ratings": 5315,
     "categories": [
       "Economic",
       "Fantasy",
@@ -5290,9 +5199,9 @@
     "rating": 7.404,
     "num_plays": 1,
     "players": "1-4",
-    "complexity": 2.4258,
-    "bgg_rating": 7.88895,
-    "num_ratings": 16075,
+    "complexity": 2.4321,
+    "bgg_rating": 7.88472,
+    "num_ratings": 16178,
     "categories": [
       "Deduction",
       "Puzzle",
@@ -5303,7 +5212,6 @@
       "Deduction",
       "End Game Bonuses",
       "Paper-and-Pencil",
-      "Rondel",
       "Solo / Solitaire Game",
       "Turn Order: Time Track"
     ],
@@ -5315,10 +5223,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      358557,
-      414648
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "1-4",
@@ -5334,9 +5239,9 @@
     "collection_to_exit": false,
     "collection_status": "NotOwned",
     "players": "1-4",
-    "complexity": 3.0718,
-    "bgg_rating": 7.9763,
-    "num_ratings": 24387,
+    "complexity": 3.0742,
+    "bgg_rating": 7.97441,
+    "num_ratings": 24759,
     "categories": [
       "Dice",
       "Economic",
@@ -5379,8 +5284,8 @@
     "collection_status": "NotOwned",
     "players": "1-4",
     "complexity": 3.6667,
-    "bgg_rating": 5.71458,
-    "num_ratings": 96,
+    "bgg_rating": 5.70196,
+    "num_ratings": 102,
     "categories": "Civilization",
     "mechanics": [
       "Action Drafting",
@@ -5408,8 +5313,8 @@
     "collection_status": "NotOwned",
     "players": "1-4",
     "complexity": 2.4706,
-    "bgg_rating": 7.51584,
-    "num_ratings": 2098,
+    "bgg_rating": 7.51616,
+    "num_ratings": 2105,
     "categories": [
       "Adventure",
       "Movies / TV / Radio theme",
@@ -5427,9 +5332,7 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      438214
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "1-4",
@@ -5445,9 +5348,9 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "players": "1-4",
-    "complexity": 3.4783,
-    "bgg_rating": 7.50692,
-    "num_ratings": 703,
+    "complexity": 3.4375,
+    "bgg_rating": 7.48945,
+    "num_ratings": 733,
     "categories": [
       "Ancient",
       "Economic"
@@ -5478,8 +5381,8 @@
     "num_plays": 1,
     "players": "1-4",
     "complexity": 3,
-    "bgg_rating": 7.27377,
-    "num_ratings": 145,
+    "bgg_rating": 7.2364,
+    "num_ratings": 151,
     "categories": [
       "Horror",
       "Mythology",
@@ -5515,8 +5418,8 @@
     "num_plays": 2,
     "players": "1-4",
     "complexity": 2.6383,
-    "bgg_rating": 7.27581,
-    "num_ratings": 4301,
+    "bgg_rating": 7.27143,
+    "num_ratings": 4318,
     "categories": [
       "Animals",
       "Fantasy",
@@ -5554,9 +5457,9 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "players": "1-4",
-    "complexity": 3.1131,
-    "bgg_rating": 7.43346,
-    "num_ratings": 5854,
+    "complexity": 3.1126,
+    "bgg_rating": 7.43287,
+    "num_ratings": 5894,
     "categories": [
       "Adventure",
       "Dice",
@@ -5630,8 +5533,8 @@
     "collection_status": "Owned",
     "players": "1-4",
     "complexity": 2.7692,
-    "bgg_rating": 7.25207,
-    "num_ratings": 1348,
+    "bgg_rating": 7.2528,
+    "num_ratings": 1356,
     "categories": [
       "Fantasy",
       "Fighting",
@@ -5663,9 +5566,9 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "players": "1-4",
-    "complexity": 4.186,
-    "bgg_rating": 7.5409,
-    "num_ratings": 3924,
+    "complexity": 4.1887,
+    "bgg_rating": 7.53627,
+    "num_ratings": 3941,
     "categories": "Dice",
     "mechanics": [
       "Action Points",
@@ -5678,10 +5581,7 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      440942,
-      324609
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "1-4",
@@ -5742,9 +5642,9 @@
     "collection_to_exit": false,
     "collection_status": "NotOwned",
     "players": "1-4",
-    "complexity": 2.5333,
-    "bgg_rating": 7.59508,
-    "num_ratings": 10952,
+    "complexity": 2.527,
+    "bgg_rating": 7.59163,
+    "num_ratings": 11055,
     "categories": [
       "Deduction",
       "Math",
@@ -5767,9 +5667,9 @@
     "rating": 6.942,
     "num_plays": 4,
     "players": "1-4",
-    "complexity": 2.2775,
-    "bgg_rating": 7.40899,
-    "num_ratings": 10406,
+    "complexity": 2.2714,
+    "bgg_rating": 7.40946,
+    "num_ratings": 10439,
     "categories": [
       "Dice",
       "Number"
@@ -5788,14 +5688,8 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      244522
-    ],
-    "reimplemented_by": [
-      366162,
-      316546,
-      407180
-    ]
+    "reimplements": [],
+    "reimplemented_by": []
   },
   {
     "group_key": "1-4",
@@ -5811,9 +5705,9 @@
     "collection_to_exit": false,
     "collection_status": "NotOwned",
     "players": "1-4",
-    "complexity": 4.0231,
-    "bgg_rating": 7.87349,
-    "num_ratings": 7093,
+    "complexity": 4.026,
+    "bgg_rating": 7.87241,
+    "num_ratings": 7224,
     "categories": [
       "Medical",
       "Post-Napoleonic"
@@ -5851,8 +5745,8 @@
     "collection_status": "NotOwned",
     "players": "1-4",
     "complexity": 2.8,
-    "bgg_rating": 7.68198,
-    "num_ratings": 1013,
+    "bgg_rating": 7.667,
+    "num_ratings": 1038,
     "categories": [
       "Card Game",
       "Science Fiction",
@@ -5868,9 +5762,7 @@
     ],
     "bgg_comment": "",
     "notes": "",
-    "reimplements": [
-      268864
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -5887,9 +5779,9 @@
     "collection_to_exit": false,
     "collection_status": "NotOwned",
     "players": "1-4",
-    "complexity": 3.5897,
-    "bgg_rating": 8.03941,
-    "num_ratings": 23431,
+    "complexity": 3.5921,
+    "bgg_rating": 8.03903,
+    "num_ratings": 23532,
     "categories": [
       "Card Game",
       "City Building",
@@ -5926,8 +5818,8 @@
     "collection_status": "Owned",
     "players": "1-4",
     "complexity": 3,
-    "bgg_rating": 7.74003,
-    "num_ratings": 300,
+    "bgg_rating": 7.73486,
+    "num_ratings": 333,
     "categories": [
       "Exploration",
       "Science Fiction"
@@ -5939,9 +5831,7 @@
       "Variable Player Powers"
     ],
     "bgg_comment": "",
-    "reimplements": [
-      224783
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -5959,8 +5849,8 @@
     "collection_status": "Owned",
     "players": "1-4",
     "complexity": 3.4612,
-    "bgg_rating": 7.78954,
-    "num_ratings": 11755,
+    "bgg_rating": 7.78854,
+    "num_ratings": 11817,
     "categories": "Medieval",
     "mechanics": [
       "Area Majority / Influence",
@@ -5986,9 +5876,9 @@
     "rating": 9.922,
     "num_plays": 13,
     "players": "1-4",
-    "complexity": 4.6224,
-    "bgg_rating": 8.49898,
-    "num_ratings": 7416,
+    "complexity": 4.6254,
+    "bgg_rating": 8.49743,
+    "num_ratings": 7528,
     "categories": [
       "Civilization",
       "Economic",
@@ -6013,9 +5903,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      33759
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -6032,9 +5920,9 @@
     "collection_to_exit": false,
     "collection_status": "NotOwned",
     "players": "1-4",
-    "complexity": 3.8071,
-    "bgg_rating": 7.76262,
-    "num_ratings": 7000,
+    "complexity": 3.8055,
+    "bgg_rating": 7.75844,
+    "num_ratings": 7106,
     "categories": [
       "Ancient",
       "Arabian",
@@ -6090,9 +5978,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      448870
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "1-4",
@@ -6176,8 +6062,8 @@
     "collection_status": "Owned",
     "players": "1-4",
     "complexity": 3,
-    "bgg_rating": 7.13521,
-    "num_ratings": 1641,
+    "bgg_rating": 7.13316,
+    "num_ratings": 1658,
     "categories": [
       "Ancient",
       "Territory Building"
@@ -6202,9 +6088,9 @@
     "rating": 8.388,
     "num_plays": 13,
     "players": "1-5",
-    "complexity": 2.7616,
-    "bgg_rating": 7.70243,
-    "num_ratings": 33000,
+    "complexity": 2.7617,
+    "bgg_rating": 7.7014,
+    "num_ratings": 33109,
     "categories": [
       "City Building",
       "Economic",
@@ -6252,7 +6138,7 @@
     "collection_status": "Owned",
     "players": "1-5",
     "complexity": 2.55,
-    "bgg_rating": 7.2431,
+    "bgg_rating": 7.24026,
     "num_ratings": 670,
     "categories": [
       "Educational",
@@ -6310,9 +6196,9 @@
     "rating": 9.307,
     "num_plays": 6,
     "players": "1-5",
-    "complexity": 2.4921,
-    "bgg_rating": 8.17773,
-    "num_ratings": 17423,
+    "complexity": 2.4922,
+    "bgg_rating": 8.1767,
+    "num_ratings": 17568,
     "categories": [
       "Fantasy",
       "Fighting",
@@ -6348,9 +6234,9 @@
     "rating": 8.731,
     "num_plays": 1,
     "players": "1-5",
-    "complexity": 2.7083,
-    "bgg_rating": 8.69321,
-    "num_ratings": 1846,
+    "complexity": 2.7,
+    "bgg_rating": 8.68368,
+    "num_ratings": 1905,
     "categories": [
       "Fantasy",
       "Fighting",
@@ -6391,8 +6277,8 @@
     "collection_status": "Owned",
     "players": "1-5",
     "complexity": 2.9355,
-    "bgg_rating": 7.53627,
-    "num_ratings": 3030,
+    "bgg_rating": 7.53624,
+    "num_ratings": 3035,
     "categories": [
       "Science Fiction",
       "Territory Building"
@@ -6426,8 +6312,8 @@
     "collection_status": "NotOwned",
     "players": "1-5",
     "complexity": 2.5231,
-    "bgg_rating": 7.36898,
-    "num_ratings": 2021,
+    "bgg_rating": 7.36556,
+    "num_ratings": 2041,
     "categories": [
       "Animals",
       "Dice",
@@ -6458,9 +6344,9 @@
     "collection_to_exit": false,
     "collection_status": "NotOwned",
     "players": "1-5",
-    "complexity": 3.6824,
-    "bgg_rating": 7.47499,
-    "num_ratings": 5987,
+    "complexity": 3.688,
+    "bgg_rating": 7.47529,
+    "num_ratings": 6005,
     "categories": "Adventure",
     "mechanics": [
       "Area Movement",
@@ -6490,9 +6376,9 @@
     "collection_to_exit": false,
     "collection_status": "NotOwned",
     "players": "1-5",
-    "complexity": 2.2297,
-    "bgg_rating": 7.40102,
-    "num_ratings": 8153,
+    "complexity": 2.2286,
+    "bgg_rating": 7.39934,
+    "num_ratings": 8207,
     "categories": [
       "Card Game",
       "Dice",
@@ -6527,9 +6413,9 @@
     "rating": 4.679,
     "num_plays": 1,
     "players": "1-5",
-    "complexity": 1.875,
-    "bgg_rating": 5.45918,
-    "num_ratings": 759,
+    "complexity": 1.88,
+    "bgg_rating": 5.45809,
+    "num_ratings": 763,
     "categories": [
       "Dice",
       "Movies / TV / Radio theme",
@@ -6558,8 +6444,8 @@
     "num_plays": 3,
     "players": "1-5",
     "complexity": 1.6647,
-    "bgg_rating": 6.9804,
-    "num_ratings": 9323,
+    "bgg_rating": 6.98029,
+    "num_ratings": 9328,
     "categories": [
       "Action / Dexterity",
       "Dice",
@@ -6584,9 +6470,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      216597
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "1-5",
@@ -6597,8 +6481,8 @@
     "num_plays": 1,
     "players": "1-5",
     "complexity": 2.7778,
-    "bgg_rating": 7.40128,
-    "num_ratings": 2769,
+    "bgg_rating": 7.3998,
+    "num_ratings": 2783,
     "categories": [
       "Dice",
       "Educational"
@@ -6638,9 +6522,9 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "players": "1-5",
-    "complexity": 4.8171,
-    "bgg_rating": 8.33876,
-    "num_ratings": 2472,
+    "complexity": 4.8164,
+    "bgg_rating": 8.33606,
+    "num_ratings": 2488,
     "categories": [
       "Civilization",
       "Economic",
@@ -6662,12 +6546,7 @@
       "Variable Player Powers"
     ],
     "bgg_comment": "",
-    "reimplements": [
-      172737,
-      124147,
-      68305,
-      5525
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -6755,8 +6634,8 @@
     "num_plays": 2,
     "players": "1-5",
     "complexity": 2.7078,
-    "bgg_rating": 7.75144,
-    "num_ratings": 13829,
+    "bgg_rating": 7.75181,
+    "num_ratings": 13849,
     "categories": [
       "Card Game",
       "Fighting",
@@ -6784,9 +6663,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      129437
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -6838,8 +6715,8 @@
     "num_plays": 2,
     "players": "1-5",
     "complexity": 3.1333,
-    "bgg_rating": 8.00899,
-    "num_ratings": 428,
+    "bgg_rating": 8.02084,
+    "num_ratings": 434,
     "categories": [
       "Adventure",
       "Dice",
@@ -6864,9 +6741,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      173805
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -6877,9 +6752,9 @@
     "rating": 6.932,
     "num_plays": 1,
     "players": "1-5",
-    "complexity": 2.6904,
-    "bgg_rating": 7.91161,
-    "num_ratings": 40813,
+    "complexity": 2.6892,
+    "bgg_rating": 7.91154,
+    "num_ratings": 40925,
     "categories": [
       "Adventure",
       "Exploration",
@@ -6914,22 +6789,20 @@
     "collection_to_exit": true,
     "collection_status": "OwnedToExit",
     "bgg_comment": "",
-    "reimplements": [
-      83330
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
     "group_key": "1-5",
     "bgg_id": 284653,
-    "name": "Mind MGMT: The Psychic Espionage “Game.”",
+    "name": "Mind MGMT: The Psychic Espionage “Game”",
     "year_published": 2021,
     "rating": 6.676,
     "num_plays": 2,
     "players": "1-5",
-    "complexity": 2.8931,
-    "bgg_rating": 7.77155,
-    "num_ratings": 7504,
+    "complexity": 2.8937,
+    "bgg_rating": 7.76791,
+    "num_ratings": 7565,
     "categories": [
       "Comic Book / Strip",
       "Deduction",
@@ -6953,9 +6826,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      472060
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "1-5",
@@ -6966,8 +6837,8 @@
     "num_plays": 1,
     "players": "1-5",
     "complexity": 1.6379,
-    "bgg_rating": 6.15341,
-    "num_ratings": 2580,
+    "bgg_rating": 6.15118,
+    "num_ratings": 2585,
     "categories": [
       "Economic",
       "Industry / Manufacturing"
@@ -6998,8 +6869,8 @@
     "num_plays": 1,
     "players": "1-5",
     "complexity": 2.5,
-    "bgg_rating": 7.27895,
-    "num_ratings": 1456,
+    "bgg_rating": 7.27575,
+    "num_ratings": 1470,
     "categories": [
       "Science Fiction",
       "Space Exploration"
@@ -7070,7 +6941,7 @@
     "collection_status": "Owned",
     "players": "1-5",
     "complexity": 2.75,
-    "bgg_rating": 8.44839,
+    "bgg_rating": 8.45753,
     "num_ratings": 766,
     "categories": [
       "Expansion for Base-game",
@@ -7094,8 +6965,8 @@
     "num_plays": 1,
     "players": "1-5",
     "complexity": 1.8864,
-    "bgg_rating": 6.50309,
-    "num_ratings": 1565,
+    "bgg_rating": 6.50661,
+    "num_ratings": 1564,
     "categories": [
       "Card Game",
       "Science Fiction"
@@ -7114,9 +6985,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      125833
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -7169,8 +7038,8 @@
     "num_plays": 2,
     "players": "1-5",
     "complexity": 3.4916,
-    "bgg_rating": 8.24174,
-    "num_ratings": 38278,
+    "bgg_rating": 8.24233,
+    "num_ratings": 38490,
     "categories": [
       "Adventure",
       "Horror",
@@ -7202,11 +7071,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      465821,
-      310100,
-      381248
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "1-5",
@@ -7216,9 +7081,9 @@
     "rating": 8.969,
     "num_plays": 2,
     "players": "1-5",
-    "complexity": 3.9246,
-    "bgg_rating": 8.23501,
-    "num_ratings": 8688,
+    "complexity": 3.9135,
+    "bgg_rating": 8.22968,
+    "num_ratings": 8776,
     "categories": [
       "Adventure",
       "Exploration",
@@ -7246,13 +7111,8 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "Fantastic game",
-    "reimplements": [
-      167355
-    ],
-    "reimplemented_by": [
-      465821,
-      381248
-    ]
+    "reimplements": [],
+    "reimplemented_by": []
   },
   {
     "group_key": "1-5",
@@ -7268,9 +7128,9 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "players": "1-5",
-    "complexity": 3.7794,
-    "bgg_rating": 8.66293,
-    "num_ratings": 4271,
+    "complexity": 3.7676,
+    "bgg_rating": 8.63749,
+    "num_ratings": 4550,
     "categories": [
       "Exploration",
       "Fighting",
@@ -7290,10 +7150,7 @@
       "Variable Player Powers"
     ],
     "bgg_comment": "April 2025",
-    "reimplements": [
-      167355,
-      310100
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -7368,9 +7225,9 @@
     "rating": 7.999,
     "num_plays": 2,
     "players": "1-5",
-    "complexity": 2.1301,
-    "bgg_rating": 7.60802,
-    "num_ratings": 31169,
+    "complexity": 2.1296,
+    "bgg_rating": 7.60624,
+    "num_ratings": 31278,
     "categories": [
       "Animals",
       "Economic",
@@ -7396,10 +7253,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      437306,
-      458651
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "1-5",
@@ -7409,9 +7263,9 @@
     "rating": 8.239,
     "num_plays": 7,
     "players": "1-5",
-    "complexity": 3.452,
-    "bgg_rating": 8.09463,
-    "num_ratings": 94612,
+    "complexity": 3.4519,
+    "bgg_rating": 8.09332,
+    "num_ratings": 94929,
     "categories": [
       "Economic",
       "Fighting",
@@ -7445,9 +7299,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      226320
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "1-5",
@@ -7458,8 +7310,8 @@
     "num_plays": 1,
     "players": "1-5",
     "complexity": 2.9699,
-    "bgg_rating": 7.3752,
-    "num_ratings": 16607,
+    "bgg_rating": 7.37498,
+    "num_ratings": 16621,
     "categories": [
       "Electronic",
       "Real-time",
@@ -7496,8 +7348,8 @@
     "num_plays": 2,
     "players": "1-5",
     "complexity": 1.9825,
-    "bgg_rating": 6.56076,
-    "num_ratings": 1969,
+    "bgg_rating": 6.55678,
+    "num_ratings": 1975,
     "categories": "City Building",
     "mechanics": [
       "Set Collection",
@@ -7522,9 +7374,9 @@
     "rating": 8.537,
     "num_plays": 15,
     "players": "1-5",
-    "complexity": 3.2722,
-    "bgg_rating": 8.33063,
-    "num_ratings": 115016,
+    "complexity": 3.2729,
+    "bgg_rating": 8.32956,
+    "num_ratings": 115434,
     "categories": [
       "Civilization",
       "Economic",
@@ -7557,11 +7409,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      470271,
-      328871,
-      296108
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "1-5",
@@ -7683,9 +7531,9 @@
     "rating": 7.787,
     "num_plays": 4,
     "players": "1-5",
-    "complexity": 2.1536,
-    "bgg_rating": 7.3172,
-    "num_ratings": 22401,
+    "complexity": 2.1528,
+    "bgg_rating": 7.31633,
+    "num_ratings": 22447,
     "categories": [
       "Dice",
       "Print & Play",
@@ -7714,9 +7562,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      317105
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "1-5",
@@ -7732,9 +7578,9 @@
     "collection_to_exit": false,
     "collection_status": "NotOwned",
     "players": "1-5",
-    "complexity": 2.1481,
-    "bgg_rating": 7.23216,
-    "num_ratings": 1259,
+    "complexity": 2.1429,
+    "bgg_rating": 7.22525,
+    "num_ratings": 1305,
     "categories": [
       "Card Game",
       "Fantasy",
@@ -7759,8 +7605,8 @@
     "num_plays": 1,
     "players": "1-5",
     "complexity": 2.1875,
-    "bgg_rating": 7.30121,
-    "num_ratings": 1461,
+    "bgg_rating": 7.30137,
+    "num_ratings": 1473,
     "categories": [
       "Dice",
       "Science Fiction",
@@ -7798,8 +7644,8 @@
     "num_plays": 1,
     "players": "1-5",
     "complexity": 2.2246,
-    "bgg_rating": 7.09517,
-    "num_ratings": 8386,
+    "bgg_rating": 7.09387,
+    "num_ratings": 8405,
     "categories": [
       "Card Game",
       "City Building",
@@ -7934,9 +7780,9 @@
     "rating": 6.628,
     "num_plays": 2,
     "players": "1-6",
-    "complexity": 2.8378,
-    "bgg_rating": 7.42213,
-    "num_ratings": 1971,
+    "complexity": 2.8533,
+    "bgg_rating": 7.42109,
+    "num_ratings": 1983,
     "categories": [
       "Horror",
       "Miniatures",
@@ -7967,9 +7813,9 @@
     "rating": 8.611,
     "num_plays": 3,
     "players": "1-6",
-    "complexity": 3.375,
-    "bgg_rating": 7.67819,
-    "num_ratings": 11250,
+    "complexity": 3.3721,
+    "bgg_rating": 7.67623,
+    "num_ratings": 11289,
     "categories": [
       "Adventure",
       "Fighting",
@@ -7991,9 +7837,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      15987
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -8005,8 +7849,8 @@
     "num_plays": 4,
     "players": "1-6",
     "complexity": 3,
-    "bgg_rating": 7.76523,
-    "num_ratings": 164,
+    "bgg_rating": 7.77575,
+    "num_ratings": 165,
     "categories": [
       "Adventure",
       "Comic Book / Strip",
@@ -8046,9 +7890,9 @@
     "rating": 5.742,
     "num_plays": 1,
     "players": "1-6",
-    "complexity": 1.1042,
-    "bgg_rating": 6.61584,
-    "num_ratings": 1763,
+    "complexity": 1.102,
+    "bgg_rating": 6.61752,
+    "num_ratings": 1776,
     "categories": [
       "Animals",
       "Memory"
@@ -8082,9 +7926,9 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "players": "1-6",
-    "complexity": 2.4615,
-    "bgg_rating": 6.15092,
-    "num_ratings": 584,
+    "complexity": 2.6429,
+    "bgg_rating": 6.14853,
+    "num_ratings": 590,
     "categories": [
       "Deduction",
       "Horror",
@@ -8113,9 +7957,9 @@
     "collection_to_exit": false,
     "collection_status": "NotOwned",
     "players": "1-6",
-    "complexity": 3,
-    "bgg_rating": 7.79265,
-    "num_ratings": 34,
+    "complexity": 3.25,
+    "bgg_rating": 7.66838,
+    "num_ratings": 68,
     "categories": [
       "Aviation / Flight",
       "Economic",
@@ -8135,9 +7979,7 @@
       "Variable Set-up"
     ],
     "bgg_comment": "",
-    "reimplements": [
-      391137
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -8179,11 +8021,7 @@
       "Worker Placement"
     ],
     "bgg_comment": "",
-    "reimplements": [
-      170855,
-      211963,
-      122842
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -8201,8 +8039,8 @@
     "collection_status": "Owned",
     "players": "1-6",
     "complexity": 3.7857,
-    "bgg_rating": 7.12116,
-    "num_ratings": 189,
+    "bgg_rating": 7.1138,
+    "num_ratings": 192,
     "categories": [
       "Science Fiction",
       "Space Exploration",
@@ -8309,8 +8147,8 @@
     "num_plays": 8,
     "players": "1-6",
     "complexity": 2.0146,
-    "bgg_rating": 7.19347,
-    "num_ratings": 6443,
+    "bgg_rating": 7.19212,
+    "num_ratings": 6452,
     "categories": [
       "Children's Game",
       "Exploration",
@@ -8340,9 +8178,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      169786
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -8353,9 +8189,9 @@
     "rating": 7.878,
     "num_plays": 10,
     "players": "1-6",
-    "complexity": 2.2514,
-    "bgg_rating": 7.75398,
-    "num_ratings": 14802,
+    "complexity": 2.2527,
+    "bgg_rating": 7.75226,
+    "num_ratings": 14973,
     "categories": [
       "City Building",
       "Industry / Manufacturing",
@@ -8411,8 +8247,8 @@
     "collection_status": "NotOwned",
     "players": "1-6",
     "complexity": 2.4638,
-    "bgg_rating": 7.92688,
-    "num_ratings": 3190,
+    "bgg_rating": 7.92353,
+    "num_ratings": 3198,
     "categories": [
       "Fighting",
       "Miniatures",
@@ -8430,9 +8266,7 @@
       "Variable Player Powers"
     ],
     "bgg_comment": "",
-    "reimplements": [
-      171726
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -8524,8 +8358,8 @@
     "collection_status": "Owned",
     "players": "1-6",
     "complexity": 2.6222,
-    "bgg_rating": 7.30369,
-    "num_ratings": 923,
+    "bgg_rating": 7.3081,
+    "num_ratings": 926,
     "categories": [
       "Adventure",
       "Fighting",
@@ -8555,8 +8389,8 @@
     "num_plays": 2,
     "players": "1-6",
     "complexity": 2.1562,
-    "bgg_rating": 7.47898,
-    "num_ratings": 1259,
+    "bgg_rating": 7.47153,
+    "num_ratings": 1270,
     "categories": [
       "Adventure",
       "Dice",
@@ -8585,9 +8419,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "Probably never delivered!",
-    "reimplements": [
-      204472
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -8634,9 +8466,9 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "players": "1-6",
-    "complexity": 2.4578,
-    "bgg_rating": 7.84219,
-    "num_ratings": 9802,
+    "complexity": 2.4605,
+    "bgg_rating": 7.83779,
+    "num_ratings": 9901,
     "categories": [
       "City Building",
       "Science Fiction",
@@ -8654,9 +8486,7 @@
       "Solo / Solitaire Game"
     ],
     "bgg_comment": "",
-    "reimplements": [
-      233867
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -8667,9 +8497,9 @@
     "rating": 7.767,
     "num_plays": 3,
     "players": "1-7",
-    "complexity": 2.4726,
-    "bgg_rating": 7.47296,
-    "num_ratings": 5451,
+    "complexity": 2.4762,
+    "bgg_rating": 7.47271,
+    "num_ratings": 5466,
     "categories": [
       "Ancient",
       "Civilization",
@@ -8695,9 +8525,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      92120
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -8715,8 +8543,8 @@
     "collection_status": "NotOwned",
     "players": "1-7",
     "complexity": 3.9,
-    "bgg_rating": 7.96278,
-    "num_ratings": 458,
+    "bgg_rating": 7.95996,
+    "num_ratings": 457,
     "categories": [
       "Civilization",
       "Economic",
@@ -8746,8 +8574,8 @@
     "num_plays": 1,
     "players": "1-8",
     "complexity": 1.125,
-    "bgg_rating": 6.36631,
-    "num_ratings": 351,
+    "bgg_rating": 6.37095,
+    "num_ratings": 352,
     "categories": [
       "Dice",
       "Wargame",
@@ -8767,9 +8595,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      113108
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -8781,8 +8607,8 @@
     "num_plays": 6,
     "players": "1-8",
     "complexity": 2.342,
-    "bgg_rating": 6.96748,
-    "num_ratings": 26426,
+    "bgg_rating": 6.96762,
+    "num_ratings": 26446,
     "categories": [
       "Adventure",
       "Card Game",
@@ -8809,9 +8635,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      315937
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "1-8",
@@ -8821,15 +8645,14 @@
     "rating": 8.328,
     "num_plays": 1,
     "players": "1-8",
-    "complexity": 3.3165,
-    "bgg_rating": 7.74295,
-    "num_ratings": 39385,
+    "complexity": 3.3172,
+    "bgg_rating": 7.74306,
+    "num_ratings": 39469,
     "categories": [
       "Adventure",
       "Fighting",
       "Horror",
-      "Novel-based",
-      "Travel"
+      "Novel-based"
     ],
     "mechanics": [
       "Action Points",
@@ -8852,9 +8675,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      15987
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -8865,9 +8686,9 @@
     "rating": 8.432,
     "num_plays": 1,
     "players": "1-8",
-    "complexity": 2.958,
-    "bgg_rating": 7.62128,
-    "num_ratings": 3257,
+    "complexity": 2.9583,
+    "bgg_rating": 7.61683,
+    "num_ratings": 3279,
     "categories": [
       "Deduction",
       "Horror",
@@ -8898,9 +8719,9 @@
     "rating": 7.827,
     "num_plays": 5,
     "players": "1-8",
-    "complexity": 3.2304,
-    "bgg_rating": 7.39974,
-    "num_ratings": 5371,
+    "complexity": 3.2356,
+    "bgg_rating": 7.39723,
+    "num_ratings": 5406,
     "categories": "Science Fiction",
     "mechanics": [
       "Dice Rolling",
@@ -8925,9 +8746,9 @@
     "rating": 7.979,
     "num_plays": 1,
     "players": "2",
-    "complexity": 2.2269,
-    "bgg_rating": 8.07418,
-    "num_ratings": 110605,
+    "complexity": 2.226,
+    "bgg_rating": 8.07347,
+    "num_ratings": 111016,
     "categories": [
       "Ancient",
       "Card Game",
@@ -8959,12 +8780,8 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      68448
-    ],
-    "reimplemented_by": [
-      421006
-    ]
+    "reimplements": [],
+    "reimplemented_by": []
   },
   {
     "group_key": "2",
@@ -8974,9 +8791,9 @@
     "rating": 6.685,
     "num_plays": 2,
     "players": "2",
-    "complexity": 1.7363,
-    "bgg_rating": 7.43615,
-    "num_ratings": 11044,
+    "complexity": 1.7366,
+    "bgg_rating": 7.43539,
+    "num_ratings": 11115,
     "categories": [
       "Animals",
       "Card Game",
@@ -9014,8 +8831,8 @@
     "collection_status": "Owned",
     "players": "2",
     "complexity": 1.7838,
-    "bgg_rating": 7.71671,
-    "num_ratings": 1735,
+    "bgg_rating": 7.71809,
+    "num_ratings": 1757,
     "categories": [
       "Animals",
       "Card Game",
@@ -9125,8 +8942,8 @@
     "num_plays": 2,
     "players": "2",
     "complexity": 2.4545,
-    "bgg_rating": 6.53635,
-    "num_ratings": 1182,
+    "bgg_rating": 6.53617,
+    "num_ratings": 1185,
     "categories": [
       "Bluffing",
       "Card Game",
@@ -9147,12 +8964,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      39463,
-      15,
-      40531,
-      40529
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -9164,7 +8976,7 @@
     "num_plays": 3,
     "players": "2",
     "complexity": 2.8889,
-    "bgg_rating": 6.94671,
+    "bgg_rating": 6.94494,
     "num_ratings": 566,
     "categories": [
       "Fantasy",
@@ -9185,9 +8997,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      139976
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -9198,9 +9008,9 @@
     "rating": 8.283,
     "num_plays": 2,
     "players": "2",
-    "complexity": 3.2035,
-    "bgg_rating": 6.97706,
-    "num_ratings": 2827,
+    "complexity": 3.193,
+    "bgg_rating": 6.97394,
+    "num_ratings": 2842,
     "categories": [
       "Industry / Manufacturing",
       "Puzzle",
@@ -9230,9 +9040,9 @@
     "rating": 6.561,
     "num_plays": 1,
     "players": "2",
-    "complexity": 1.6753,
-    "bgg_rating": 7.44718,
-    "num_ratings": 21765,
+    "complexity": 1.6735,
+    "bgg_rating": 7.44602,
+    "num_ratings": 21850,
     "categories": [
       "Card Game",
       "Medieval"
@@ -9253,9 +9063,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      322339
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2",
@@ -9265,9 +9073,9 @@
     "rating": 7.252,
     "num_plays": 2,
     "players": "2",
-    "complexity": 1.9444,
-    "bgg_rating": 7.04168,
-    "num_ratings": 3545,
+    "complexity": 1.9452,
+    "bgg_rating": 7.03972,
+    "num_ratings": 3554,
     "categories": "Ancient",
     "mechanics": [
       "Area Majority / Influence",
@@ -9282,9 +9090,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      191862
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -9295,11 +9101,10 @@
     "rating": 7.969,
     "num_plays": 18,
     "players": "2",
-    "complexity": 1.4633,
-    "bgg_rating": 7.47821,
-    "num_ratings": 59043,
+    "complexity": 1.4634,
+    "bgg_rating": 7.47766,
+    "num_ratings": 59258,
     "categories": [
-      "Arabian",
       "Card Game",
       "Economic"
     ],
@@ -9371,9 +9176,9 @@
     "rating": 6.79,
     "num_plays": 7,
     "players": "2",
-    "complexity": 1.4752,
-    "bgg_rating": 7.26022,
-    "num_ratings": 51547,
+    "complexity": 1.4749,
+    "bgg_rating": 7.26119,
+    "num_ratings": 51688,
     "categories": [
       "Card Game",
       "Exploration",
@@ -9395,11 +9200,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      34585,
-      244795,
-      42487
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2",
@@ -9416,8 +9217,8 @@
     "collection_status": "Owned",
     "players": "2",
     "complexity": 2.6667,
-    "bgg_rating": 7.25495,
-    "num_ratings": 91,
+    "bgg_rating": 7.24681,
+    "num_ratings": 94,
     "categories": [
       "Card Game",
       "Science Fiction",
@@ -9437,8 +9238,8 @@
     "num_plays": 6,
     "players": "2",
     "complexity": 1.7843,
-    "bgg_rating": 7.43044,
-    "num_ratings": 7279,
+    "bgg_rating": 7.42731,
+    "num_ratings": 7309,
     "categories": [
       "Abstract Strategy",
       "Card Game"
@@ -9457,9 +9258,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      412563
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2",
@@ -9470,8 +9269,8 @@
     "num_plays": 2,
     "players": "2",
     "complexity": 1.7386,
-    "bgg_rating": 6.96608,
-    "num_ratings": 10303,
+    "bgg_rating": 6.96665,
+    "num_ratings": 10334,
     "categories": [
       "Card Game",
       "Educational"
@@ -9505,9 +9304,9 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "players": "2",
-    "complexity": 2.5212,
-    "bgg_rating": 7.17362,
-    "num_ratings": 3744,
+    "complexity": 2.5241,
+    "bgg_rating": 7.17455,
+    "num_ratings": 3752,
     "categories": [
       "Deduction",
       "Murder / Mystery"
@@ -9519,9 +9318,7 @@
       "Variable Player Powers"
     ],
     "bgg_comment": "",
-    "reimplements": [
-      21763
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -9539,8 +9336,8 @@
     "collection_status": "Owned",
     "players": "2",
     "complexity": 1.8277,
-    "bgg_rating": 6.82396,
-    "num_ratings": 9133,
+    "bgg_rating": 6.82371,
+    "num_ratings": 9138,
     "categories": [
       "Bluffing",
       "Deduction",
@@ -9553,9 +9350,7 @@
       "Modular Board"
     ],
     "bgg_comment": "",
-    "reimplements": [
-      21763
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -9597,7 +9392,7 @@
     "num_plays": 1,
     "players": "2",
     "complexity": 1.681,
-    "bgg_rating": 6.64575,
+    "bgg_rating": 6.64625,
     "num_ratings": 3968,
     "categories": [
       "Animals",
@@ -9619,9 +9414,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      192074
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2",
@@ -9632,8 +9425,8 @@
     "num_plays": 7,
     "players": "2",
     "complexity": 1.5996,
-    "bgg_rating": 7.57614,
-    "num_ratings": 75060,
+    "bgg_rating": 7.57543,
+    "num_ratings": 75275,
     "categories": [
       "Abstract Strategy",
       "Economic",
@@ -9658,11 +9451,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      264239,
-      246639,
-      362693
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2",
@@ -9739,8 +9528,8 @@
     "num_plays": 2,
     "players": "2",
     "complexity": 2.0783,
-    "bgg_rating": 7.20851,
-    "num_ratings": 10973,
+    "bgg_rating": 7.20839,
+    "num_ratings": 10998,
     "categories": [
       "Animals",
       "Fighting",
@@ -9781,8 +9570,8 @@
     "collection_status": "NotOwned",
     "players": "2",
     "complexity": 2.7113,
-    "bgg_rating": 7.9375,
-    "num_ratings": 1934,
+    "bgg_rating": 7.93356,
+    "num_ratings": 1940,
     "categories": [
       "Fighting",
       "Miniatures",
@@ -9797,9 +9586,7 @@
       "Stat Check Resolution"
     ],
     "bgg_comment": "",
-    "reimplements": [
-      54625
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -9810,9 +9597,9 @@
     "rating": 5.913,
     "num_plays": 1,
     "players": "2",
-    "complexity": 1.9111,
-    "bgg_rating": 7.54948,
-    "num_ratings": 48463,
+    "complexity": 1.9112,
+    "bgg_rating": 7.54838,
+    "num_ratings": 48550,
     "categories": [
       "Card Game",
       "Fighting",
@@ -9839,12 +9626,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      179303,
-      198994,
-      407812,
-      422345
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2",
@@ -9855,8 +9637,8 @@
     "num_plays": 1,
     "players": "2",
     "complexity": 1.8742,
-    "bgg_rating": 7.77461,
-    "num_ratings": 8893,
+    "bgg_rating": 7.77392,
+    "num_ratings": 8917,
     "categories": [
       "Card Game",
       "Fighting",
@@ -9916,9 +9698,9 @@
     "rating": 5.97,
     "num_plays": 10,
     "players": "2",
-    "complexity": 2.3423,
-    "bgg_rating": 7.58443,
-    "num_ratings": 27093,
+    "complexity": 2.3436,
+    "bgg_rating": 7.58409,
+    "num_ratings": 27187,
     "categories": [
       "Arabian",
       "Card Game"
@@ -9958,8 +9740,8 @@
     "collection_status": "Owned",
     "players": "2",
     "complexity": 3.6037,
-    "bgg_rating": 7.82191,
-    "num_ratings": 3244,
+    "bgg_rating": 7.82418,
+    "num_ratings": 3251,
     "categories": [
       "Adventure",
       "Fantasy",
@@ -9975,9 +9757,7 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      263177
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2",
@@ -9994,8 +9774,8 @@
     "collection_status": "NotOwned",
     "players": "2",
     "complexity": 3.6149,
-    "bgg_rating": 8.22605,
-    "num_ratings": 52459,
+    "bgg_rating": 8.2251,
+    "num_ratings": 52560,
     "categories": [
       "Modern Warfare",
       "Political",
@@ -10029,9 +9809,9 @@
     "rating": 7.777,
     "num_plays": 6,
     "players": "2",
-    "complexity": 2.7647,
-    "bgg_rating": 7.85335,
-    "num_ratings": 1279,
+    "complexity": 2.7429,
+    "bgg_rating": 7.84193,
+    "num_ratings": 1306,
     "categories": [
       "Aviation / Flight",
       "Wargame",
@@ -10055,9 +9835,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      268864
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -10068,9 +9846,9 @@
     "rating": 7.555,
     "num_plays": 2,
     "players": "2",
-    "complexity": 2.2727,
-    "bgg_rating": 7.75815,
-    "num_ratings": 14551,
+    "complexity": 2.2718,
+    "bgg_rating": 7.75695,
+    "num_ratings": 14616,
     "categories": [
       "Wargame",
       "World War II"
@@ -10093,12 +9871,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      401978,
-      366495,
-      290359,
-      354570
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2",
@@ -10108,9 +9881,9 @@
     "rating": 7.061,
     "num_plays": 2,
     "players": "2",
-    "complexity": 2.3519,
-    "bgg_rating": 7.73935,
-    "num_ratings": 4707,
+    "complexity": 2.3486,
+    "bgg_rating": 7.73948,
+    "num_ratings": 4733,
     "categories": [
       "Wargame",
       "World War II"
@@ -10132,9 +9905,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      268864
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -10146,8 +9917,8 @@
     "num_plays": 1,
     "players": "2",
     "complexity": 2.2083,
-    "bgg_rating": 7.02503,
-    "num_ratings": 951,
+    "bgg_rating": 7.02078,
+    "num_ratings": 953,
     "categories": [
       "Miniatures",
       "Novel-based",
@@ -10178,9 +9949,9 @@
     "rating": 7.666,
     "num_plays": 3,
     "players": "2",
-    "complexity": 2.298,
-    "bgg_rating": 7.70236,
-    "num_ratings": 14640,
+    "complexity": 2.3048,
+    "bgg_rating": 7.69891,
+    "num_ratings": 14710,
     "categories": [
       "Card Game",
       "Political"
@@ -10281,9 +10052,9 @@
     "rating": 6.837,
     "num_plays": 22,
     "players": "2-10",
-    "complexity": 1.1886,
-    "bgg_rating": 6.98782,
-    "num_ratings": 33182,
+    "complexity": 1.1882,
+    "bgg_rating": 6.98723,
+    "num_ratings": 33278,
     "categories": [
       "Card Game",
       "Number",
@@ -10304,16 +10075,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      268586,
-      433339,
-      286533,
-      40958,
-      31503,
-      153,
-      136117,
-      205885
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2-12",
@@ -10433,8 +10195,8 @@
     "num_plays": 3,
     "players": "2-4",
     "complexity": 2.5644,
-    "bgg_rating": 7.33607,
-    "num_ratings": 15637,
+    "bgg_rating": 7.3351,
+    "num_ratings": 15645,
     "categories": [
       "Dice",
       "Science Fiction",
@@ -10465,8 +10227,8 @@
     "num_plays": 1,
     "players": "2-4",
     "complexity": 2.2377,
-    "bgg_rating": 7.00465,
-    "num_ratings": 7390,
+    "bgg_rating": 7.00462,
+    "num_ratings": 7388,
     "categories": [
       "Card Game",
       "City Building",
@@ -10487,9 +10249,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      200954
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2-4",
@@ -10498,10 +10258,10 @@
     "year_published": 2024,
     "rating": 9.538,
     "num_plays": 3,
-    "players": "2-4",
-    "complexity": 3.7461,
-    "bgg_rating": 8.23526,
-    "num_ratings": 6609,
+    "players": "2-5",
+    "complexity": 3.7407,
+    "bgg_rating": 8.22857,
+    "num_ratings": 6744,
     "categories": [
       "Fighting",
       "Science Fiction",
@@ -10528,9 +10288,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "September 2024",
-    "reimplements": [
-      271055
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -10541,9 +10299,9 @@
     "rating": 7.303,
     "num_plays": 6,
     "players": "2-4",
-    "complexity": 2.1133,
-    "bgg_rating": 7.24019,
-    "num_ratings": 24202,
+    "complexity": 2.1144,
+    "bgg_rating": 7.23881,
+    "num_ratings": 24283,
     "categories": [
       "Card Game",
       "Number"
@@ -10601,9 +10359,7 @@
       "Variable Player Powers"
     ],
     "bgg_comment": "",
-    "reimplements": [
-      21658
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -10644,15 +10400,14 @@
     "rating": 6.828,
     "num_plays": 19,
     "players": "2-4",
-    "complexity": 1.7729,
-    "bgg_rating": 7.71126,
-    "num_ratings": 110942,
+    "complexity": 1.774,
+    "bgg_rating": 7.71039,
+    "num_ratings": 111528,
     "categories": [
       "Abstract Strategy",
       "Renaissance"
     ],
     "mechanics": [
-      "Chaining",
       "End Game Bonuses",
       "Grid Coverage",
       "Open Drafting",
@@ -10670,14 +10425,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      431038,
-      473359,
-      363247,
-      346965,
-      256226,
-      287954
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2-4",
@@ -10753,9 +10501,9 @@
     "rating": 8.596,
     "num_plays": 6,
     "players": "2-4",
-    "complexity": 3.1549,
-    "bgg_rating": 7.85949,
-    "num_ratings": 17929,
+    "complexity": 3.1546,
+    "bgg_rating": 7.85888,
+    "num_ratings": 18001,
     "categories": [
       "Civilization",
       "Science Fiction",
@@ -10779,9 +10527,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      421310
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2-4",
@@ -10964,9 +10710,9 @@
     "collection_to_exit": false,
     "collection_status": "NotOwned",
     "players": "2-4",
-    "complexity": 1.8203,
-    "bgg_rating": 7.06992,
-    "num_ratings": 11918,
+    "complexity": 1.8208,
+    "bgg_rating": 7.06934,
+    "num_ratings": 11951,
     "categories": [
       "Economic",
       "Farming",
@@ -11069,9 +10815,9 @@
     "collection_to_exit": false,
     "collection_status": "NotOwned",
     "players": "2-4",
-    "complexity": 2.5532,
-    "bgg_rating": 7.26566,
-    "num_ratings": 2030,
+    "complexity": 2.56,
+    "bgg_rating": 7.26305,
+    "num_ratings": 2060,
     "categories": [
       "Abstract Strategy",
       "Renaissance"
@@ -11086,9 +10832,7 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      401217
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2-4",
@@ -11133,8 +10877,8 @@
     "num_plays": 4,
     "players": "2-4",
     "complexity": 2.1081,
-    "bgg_rating": 7.09708,
-    "num_ratings": 8129,
+    "bgg_rating": 7.09509,
+    "num_ratings": 8144,
     "categories": "Nautical",
     "mechanics": [
       "Contracts",
@@ -11152,9 +10896,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      283619
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2-4",
@@ -11164,9 +10906,9 @@
     "rating": 8.567,
     "num_plays": 7,
     "players": "2-4",
-    "complexity": 2.6195,
-    "bgg_rating": 7.70146,
-    "num_ratings": 18936,
+    "complexity": 2.6157,
+    "bgg_rating": 7.70036,
+    "num_ratings": 18982,
     "categories": [
       "Adventure",
       "Dice",
@@ -11383,9 +11125,9 @@
     "rating": 7.272,
     "num_plays": 1,
     "players": "2-4",
-    "complexity": 3.1447,
-    "bgg_rating": 7.83052,
-    "num_ratings": 6944,
+    "complexity": 3.1442,
+    "bgg_rating": 7.82972,
+    "num_ratings": 6968,
     "categories": [
       "Fantasy",
       "Fighting",
@@ -11406,9 +11148,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      326485
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2-4",
@@ -11425,8 +11165,8 @@
     "collection_status": "Owned",
     "players": "2-4",
     "complexity": 2.6515,
-    "bgg_rating": 7.41206,
-    "num_ratings": 1255,
+    "bgg_rating": 7.41242,
+    "num_ratings": 1259,
     "categories": "City Building",
     "mechanics": [
       "Action Points",
@@ -11441,9 +11181,7 @@
       "Zone of Control"
     ],
     "bgg_comment": "",
-    "reimplements": [
-      855
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -11488,8 +11226,8 @@
     "num_plays": 2,
     "players": "2-4",
     "complexity": 3.2733,
-    "bgg_rating": 7.30588,
-    "num_ratings": 4603,
+    "bgg_rating": 7.30484,
+    "num_ratings": 4623,
     "categories": [
       "Animals",
       "City Building",
@@ -11510,9 +11248,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      221194
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -11523,9 +11259,9 @@
     "rating": 6.599,
     "num_plays": 1,
     "players": "2-4",
-    "complexity": 1.8438,
-    "bgg_rating": 6.69527,
-    "num_ratings": 1535,
+    "complexity": 1.8485,
+    "bgg_rating": 6.69361,
+    "num_ratings": 1545,
     "categories": [
       "Animals",
       "Card Game"
@@ -11544,9 +11280,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      228504
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -11557,9 +11291,9 @@
     "rating": 8.492,
     "num_plays": 2,
     "players": "2-4",
-    "complexity": 3.6981,
-    "bgg_rating": 7.84739,
-    "num_ratings": 3020,
+    "complexity": 3.7,
+    "bgg_rating": 7.84544,
+    "num_ratings": 3044,
     "categories": [
       "Animals",
       "Environmental",
@@ -11583,9 +11317,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      62219
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -11603,8 +11335,8 @@
     "collection_status": "OwnedToExit",
     "players": "2-4",
     "complexity": 2.6316,
-    "bgg_rating": 6.65085,
-    "num_ratings": 1299,
+    "bgg_rating": 6.64682,
+    "num_ratings": 1304,
     "categories": [
       "Novel-based",
       "Science Fiction",
@@ -11616,10 +11348,7 @@
       "Variable Player Powers"
     ],
     "bgg_comment": "",
-    "reimplements": [
-      283355,
-      121
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -11631,8 +11360,8 @@
     "num_plays": 5,
     "players": "2-4",
     "complexity": 1.1441,
-    "bgg_rating": 6.85065,
-    "num_ratings": 4832,
+    "bgg_rating": 6.85075,
+    "num_ratings": 4852,
     "categories": [
       "Card Game",
       "Fantasy",
@@ -11640,7 +11369,6 @@
     ],
     "mechanics": [
       "Hand Management",
-      "Income",
       "Player Elimination",
       "Take That",
       "Variable Player Powers"
@@ -11664,8 +11392,8 @@
     "num_plays": 10,
     "players": "2-4",
     "complexity": 2.5099,
-    "bgg_rating": 6.95801,
-    "num_ratings": 10768,
+    "bgg_rating": 6.95733,
+    "num_ratings": 10774,
     "categories": [
       "Card Game",
       "Civilization",
@@ -11702,9 +11430,9 @@
     "rating": 9.423,
     "num_plays": 16,
     "players": "2-4",
-    "complexity": 3.759,
-    "bgg_rating": 7.8176,
-    "num_ratings": 3456,
+    "complexity": 3.7529,
+    "bgg_rating": 7.8181,
+    "num_ratings": 3481,
     "categories": [
       "Political",
       "Science Fiction"
@@ -11788,8 +11516,8 @@
     "collection_status": "Owned",
     "players": "2-4",
     "complexity": 3.569,
-    "bgg_rating": 7.49288,
-    "num_ratings": 604,
+    "bgg_rating": 7.4977,
+    "num_ratings": 608,
     "categories": [
       "Adventure",
       "Civilization",
@@ -11852,8 +11580,8 @@
     "num_plays": 1,
     "players": "2-4",
     "complexity": 2.3277,
-    "bgg_rating": 7.31875,
-    "num_ratings": 35951,
+    "bgg_rating": 7.31816,
+    "num_ratings": 36010,
     "categories": [
       "Real-time",
       "Science Fiction",
@@ -11883,9 +11611,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      336794
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2-4",
@@ -11902,8 +11628,8 @@
     "collection_status": "NotOwned",
     "players": "2-4",
     "complexity": 2.75,
-    "bgg_rating": 7.29364,
-    "num_ratings": 1072,
+    "bgg_rating": 7.29782,
+    "num_ratings": 1087,
     "categories": [
       "Science Fiction",
       "Space Exploration"
@@ -11925,8 +11651,8 @@
     "num_plays": 4,
     "players": "2-4",
     "complexity": 3.0029,
-    "bgg_rating": 7.85153,
-    "num_ratings": 9660,
+    "bgg_rating": 7.85063,
+    "num_ratings": 9691,
     "categories": [
       "City Building",
       "Economic",
@@ -11948,9 +11674,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      66362
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -11999,9 +11723,9 @@
     "rating": 8.805,
     "num_plays": 3,
     "players": "2-4",
-    "complexity": 4.2578,
-    "bgg_rating": 8.35433,
-    "num_ratings": 12937,
+    "complexity": 4.2601,
+    "bgg_rating": 8.34823,
+    "num_ratings": 13125,
     "categories": [
       "Economic",
       "Educational",
@@ -12034,9 +11758,9 @@
     "rating": 6.542,
     "num_plays": 1,
     "players": "2-4",
-    "complexity": 1.4447,
-    "bgg_rating": 6.69835,
-    "num_ratings": 22952,
+    "complexity": 1.4441,
+    "bgg_rating": 6.69876,
+    "num_ratings": 22989,
     "categories": [
       "Abstract Strategy",
       "Animals"
@@ -12073,8 +11797,8 @@
     "collection_status": "NotOwned",
     "players": "2-4",
     "complexity": 2.6,
-    "bgg_rating": 6.62565,
-    "num_ratings": 345,
+    "bgg_rating": 6.62601,
+    "num_ratings": 348,
     "categories": [
       "City Building",
       "Space Exploration"
@@ -12099,9 +11823,9 @@
     "rating": 8.462,
     "num_plays": 5,
     "players": "2-4",
-    "complexity": 2.9471,
-    "bgg_rating": 7.81644,
-    "num_ratings": 23541,
+    "complexity": 2.9474,
+    "bgg_rating": 7.81668,
+    "num_ratings": 23659,
     "categories": [
       "Ancient",
       "Card Game",
@@ -12217,9 +11941,9 @@
     "rating": 7.353,
     "num_plays": 19,
     "players": "2-4",
-    "complexity": 2.0154,
-    "bgg_rating": 6.9959,
-    "num_ratings": 5550,
+    "complexity": 2.0308,
+    "bgg_rating": 6.99835,
+    "num_ratings": 5563,
     "categories": [
       "Card Game",
       "Science Fiction",
@@ -12240,10 +11964,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      103649,
-      28143
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -12363,9 +12084,9 @@
     "rating": 6.504,
     "num_plays": 1,
     "players": "2-4",
-    "complexity": 1.9091,
-    "bgg_rating": 7.47048,
-    "num_ratings": 8727,
+    "complexity": 1.9145,
+    "bgg_rating": 7.47303,
+    "num_ratings": 8877,
     "categories": "Card Game",
     "mechanics": [
       "Hand Management",
@@ -12498,9 +12219,9 @@
     "rating": 7.616,
     "num_plays": 2,
     "players": "2-4",
-    "complexity": 2.7778,
-    "bgg_rating": 7.3189,
-    "num_ratings": 2410,
+    "complexity": 2.7826,
+    "bgg_rating": 7.31377,
+    "num_ratings": 2430,
     "categories": [
       "Civilization",
       "Economic",
@@ -12575,9 +12296,9 @@
     "rating": 6.723,
     "num_plays": 3,
     "players": "2-4",
-    "complexity": 1.1843,
-    "bgg_rating": 7.22616,
-    "num_ratings": 72371,
+    "complexity": 1.1841,
+    "bgg_rating": 7.22623,
+    "num_ratings": 72502,
     "categories": [
       "Card Game",
       "Deduction",
@@ -12598,29 +12319,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      198522,
-      397638,
-      200699,
-      304285,
-      158340,
-      158339,
-      277085,
-      361207,
-      175307,
-      168584,
-      196326,
-      339905,
-      169611,
-      198740,
-      411404,
-      294648,
-      162660,
-      436219,
-      324415,
-      300802,
-      189504
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2-4",
@@ -12631,8 +12330,8 @@
     "num_plays": 1,
     "players": "2-4",
     "complexity": 2.4384,
-    "bgg_rating": 6.89759,
-    "num_ratings": 2022,
+    "bgg_rating": 6.89572,
+    "num_ratings": 2025,
     "categories": [
       "Card Game",
       "Economic",
@@ -12666,9 +12365,9 @@
     "rating": 7.938,
     "num_plays": 22,
     "players": "2-4",
-    "complexity": 2.2723,
-    "bgg_rating": 7.52753,
-    "num_ratings": 32169,
+    "complexity": 2.2721,
+    "bgg_rating": 7.5275,
+    "num_ratings": 32231,
     "categories": [
       "Miniatures",
       "Wargame",
@@ -12698,12 +12397,8 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      551
-    ],
-    "reimplemented_by": [
-      444481
-    ]
+    "reimplements": [],
+    "reimplemented_by": []
   },
   {
     "group_key": "2-4",
@@ -12720,8 +12415,8 @@
     "collection_status": "Owned",
     "players": "2-4",
     "complexity": 2.1667,
-    "bgg_rating": 5.42795,
-    "num_ratings": 391,
+    "bgg_rating": 5.43977,
+    "num_ratings": 393,
     "categories": [
       "Card Game",
       "Humor",
@@ -12817,9 +12512,9 @@
     "rating": 6.818,
     "num_plays": 13,
     "players": "2-4",
-    "complexity": 1.1639,
-    "bgg_rating": 7.25479,
-    "num_ratings": 4822,
+    "complexity": 1.1613,
+    "bgg_rating": 7.25604,
+    "num_ratings": 4854,
     "categories": [
       "Card Game",
       "Number"
@@ -12854,8 +12549,8 @@
     "collection_status": "NotOwned",
     "players": "2-4",
     "complexity": 3.0343,
-    "bgg_rating": 7.25523,
-    "num_ratings": 4991,
+    "bgg_rating": 7.25616,
+    "num_ratings": 4995,
     "categories": "Science Fiction",
     "mechanics": [
       "Area Movement",
@@ -12878,9 +12573,9 @@
     "rating": 6.856,
     "num_plays": 2,
     "players": "2-4",
-    "complexity": 2.3934,
-    "bgg_rating": 7.5104,
-    "num_ratings": 136371,
+    "complexity": 2.393,
+    "bgg_rating": 7.50998,
+    "num_ratings": 136676,
     "categories": [
       "Medical",
       "Travel"
@@ -12910,21 +12605,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      260428,
-      198928,
-      436217,
-      314040,
-      161936,
-      221107,
-      329670,
-      301919,
-      234671,
-      150658,
-      192153,
-      370913,
-      342848
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2-4",
@@ -12940,9 +12621,9 @@
     "collection_to_exit": false,
     "collection_status": "NotOwned",
     "players": "2-4",
-    "complexity": 3.9055,
-    "bgg_rating": 7.53437,
-    "num_ratings": 5678,
+    "complexity": 3.9058,
+    "bgg_rating": 7.53444,
+    "num_ratings": 5699,
     "categories": [
       "Economic",
       "Industry / Manufacturing"
@@ -13037,8 +12718,8 @@
     "num_plays": 3,
     "players": "2-4",
     "complexity": 3.3385,
-    "bgg_rating": 7.62956,
-    "num_ratings": 9871,
+    "bgg_rating": 7.62815,
+    "num_ratings": 9886,
     "categories": [
       "Dice",
       "Science Fiction",
@@ -13145,8 +12826,8 @@
     "num_plays": 2,
     "players": "2-4",
     "complexity": 2.0645,
-    "bgg_rating": 7.13194,
-    "num_ratings": 11938,
+    "bgg_rating": 7.13012,
+    "num_ratings": 11967,
     "categories": [
       "Fantasy",
       "Medieval",
@@ -13223,8 +12904,8 @@
     "num_plays": 3,
     "players": "2-4",
     "complexity": 2.934,
-    "bgg_rating": 7.31857,
-    "num_ratings": 3351,
+    "bgg_rating": 7.31704,
+    "num_ratings": 3359,
     "categories": null,
     "mechanics": [
       "Dice Rolling",
@@ -13251,9 +12932,9 @@
     "rating": 8.403,
     "num_plays": 3,
     "players": "2-4",
-    "complexity": 1.9728,
-    "bgg_rating": 7.76873,
-    "num_ratings": 7669,
+    "complexity": 1.9742,
+    "bgg_rating": 7.76758,
+    "num_ratings": 8156,
     "categories": [
       "Environmental",
       "Fantasy",
@@ -13286,8 +12967,8 @@
     "num_plays": 1,
     "players": "2-4",
     "complexity": 2.1752,
-    "bgg_rating": 7.35458,
-    "num_ratings": 11157,
+    "bgg_rating": 7.35418,
+    "num_ratings": 11183,
     "categories": [
       "Horror",
       "Novel-based"
@@ -13308,9 +12989,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      30549
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -13402,9 +13081,9 @@
     "rating": 5.842,
     "num_plays": 5,
     "players": "2-4",
-    "complexity": 1.7079,
-    "bgg_rating": 6.5306,
-    "num_ratings": 22466,
+    "complexity": 1.7064,
+    "bgg_rating": 6.53387,
+    "num_ratings": 22576,
     "categories": [
       "Abstract Strategy",
       "Card Game",
@@ -13422,11 +13101,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      13169,
-      183233,
-      237792
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2-4",
@@ -13468,8 +13143,8 @@
     "num_plays": 1,
     "players": "2-4",
     "complexity": 1.5333,
-    "bgg_rating": 6.80834,
-    "num_ratings": 301,
+    "bgg_rating": 6.81352,
+    "num_ratings": 304,
     "categories": [
       "Card Game",
       "Deduction",
@@ -13570,8 +13245,8 @@
     "num_plays": 9,
     "players": "2-4",
     "complexity": 1.8333,
-    "bgg_rating": 6.13514,
-    "num_ratings": 477,
+    "bgg_rating": 6.12383,
+    "num_ratings": 481,
     "categories": "Abstract Strategy",
     "mechanics": "Set Collection",
     "collection": true,
@@ -13619,9 +13294,9 @@
     "rating": 7.333,
     "num_plays": 4,
     "players": "2-4",
-    "complexity": 1.2143,
-    "bgg_rating": 7.15531,
-    "num_ratings": 9103,
+    "complexity": 1.2118,
+    "bgg_rating": 7.15426,
+    "num_ratings": 9126,
     "categories": [
       "Adventure",
       "Exploration"
@@ -13642,9 +13317,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      402215
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2-4",
@@ -13652,11 +13325,11 @@
     "name": "Skyrise",
     "year_published": 2024,
     "rating": 7.706,
-    "num_plays": 3,
+    "num_plays": 4,
     "players": "2-4",
     "complexity": 2.2474,
-    "bgg_rating": 7.6605,
-    "num_ratings": 4088,
+    "bgg_rating": 7.65994,
+    "num_ratings": 4147,
     "categories": "Territory Building",
     "mechanics": [
       "Area Majority / Influence",
@@ -13674,9 +13347,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      25568
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -13688,8 +13359,8 @@
     "num_plays": 3,
     "players": "2-4",
     "complexity": 2.75,
-    "bgg_rating": 7.5275,
-    "num_ratings": 994,
+    "bgg_rating": 7.52408,
+    "num_ratings": 1002,
     "categories": [
       "Abstract Strategy",
       "Medieval"
@@ -13755,9 +13426,9 @@
     "rating": 8.76,
     "num_plays": 6,
     "players": "2-4",
-    "complexity": 3.0462,
-    "bgg_rating": 7.36027,
-    "num_ratings": 1869,
+    "complexity": 3.0455,
+    "bgg_rating": 7.36069,
+    "num_ratings": 1876,
     "categories": [
       "Science Fiction",
       "Space Exploration"
@@ -13791,8 +13462,8 @@
     "num_plays": 8,
     "players": "2-4",
     "complexity": 2.0606,
-    "bgg_rating": 7.07221,
-    "num_ratings": 738,
+    "bgg_rating": 7.07211,
+    "num_ratings": 739,
     "categories": [
       "Science Fiction",
       "Space Exploration",
@@ -13927,8 +13598,8 @@
     "num_plays": 6,
     "players": "2-4",
     "complexity": 2.8036,
-    "bgg_rating": 7.16533,
-    "num_ratings": 1869,
+    "bgg_rating": 7.16445,
+    "num_ratings": 1873,
     "categories": [
       "Movies / TV / Radio theme",
       "Novel-based",
@@ -14003,9 +13674,9 @@
     "rating": 8.298,
     "num_plays": 2,
     "players": "2-4",
-    "complexity": 2.1641,
-    "bgg_rating": 7.58449,
-    "num_ratings": 8877,
+    "complexity": 2.1609,
+    "bgg_rating": 7.58123,
+    "num_ratings": 8931,
     "categories": [
       "Medieval",
       "Political",
@@ -14028,9 +13699,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      172996
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -14215,7 +13884,7 @@
     "num_plays": 1,
     "players": "2-4",
     "complexity": 3.5,
-    "bgg_rating": 6.94912,
+    "bgg_rating": 6.94431,
     "num_ratings": 208,
     "categories": [
       "Industry / Manufacturing",
@@ -14252,8 +13921,8 @@
     "collection_status": "OwnedToExit",
     "players": "2-4",
     "complexity": 2.5849,
-    "bgg_rating": 7.07683,
-    "num_ratings": 1199,
+    "bgg_rating": 7.07584,
+    "num_ratings": 1204,
     "categories": [
       "Pirates",
       "Space Exploration"
@@ -14316,8 +13985,8 @@
     "num_plays": 2,
     "players": "2-4",
     "complexity": 3.6552,
-    "bgg_rating": 7.50992,
-    "num_ratings": 542,
+    "bgg_rating": 7.50529,
+    "num_ratings": 543,
     "categories": [
       "Abstract Strategy",
       "Fantasy",
@@ -14340,9 +14009,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      185538
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -14388,9 +14055,9 @@
     "rating": 8.626,
     "num_plays": 4,
     "players": "2-4",
-    "complexity": 3.6627,
-    "bgg_rating": 7.84199,
-    "num_ratings": 42884,
+    "complexity": 3.6623,
+    "bgg_rating": 7.84188,
+    "num_ratings": 42977,
     "categories": [
       "Ancient",
       "Civilization",
@@ -14431,8 +14098,8 @@
     "collection_status": "NotOwned",
     "players": "2-4",
     "complexity": 2,
-    "bgg_rating": 8.4,
-    "num_ratings": 5,
+    "bgg_rating": 7.78125,
+    "num_ratings": 16,
     "categories": [
       "Aviation / Flight",
       "Card Game",
@@ -14462,9 +14129,9 @@
     "rating": 9.269,
     "num_plays": 2,
     "players": "2-4",
-    "complexity": 3.2879,
-    "bgg_rating": 8.04505,
-    "num_ratings": 3978,
+    "complexity": 3.2857,
+    "bgg_rating": 8.03876,
+    "num_ratings": 4012,
     "categories": [
       "Science Fiction",
       "Space Exploration"
@@ -14548,12 +14215,11 @@
     "rating": 8.775,
     "num_plays": 1,
     "players": "2-4",
-    "complexity": 4.2325,
-    "bgg_rating": 8.5525,
-    "num_ratings": 25583,
+    "complexity": 4.2301,
+    "bgg_rating": 8.55241,
+    "num_ratings": 25678,
     "categories": [
       "Fantasy",
-      "Fighting",
       "Novel-based",
       "Territory Building",
       "Wargame"
@@ -14578,9 +14244,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      9609
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -14592,8 +14256,8 @@
     "num_plays": 1,
     "players": "2-4",
     "complexity": 2.9755,
-    "bgg_rating": 7.59437,
-    "num_ratings": 5018,
+    "bgg_rating": 7.59152,
+    "num_ratings": 5056,
     "categories": [
       "Card Game",
       "Fantasy",
@@ -14623,9 +14287,9 @@
     "rating": 8.91,
     "num_plays": 6,
     "players": "2-4",
-    "complexity": 4.5645,
-    "bgg_rating": 7.67543,
-    "num_ratings": 4248,
+    "complexity": 4.568,
+    "bgg_rating": 7.6744,
+    "num_ratings": 4280,
     "categories": [
       "Environmental",
       "Science Fiction"
@@ -14660,9 +14324,9 @@
     "collection_to_exit": false,
     "collection_status": "NotOwned",
     "players": "2-4",
-    "complexity": 3.9787,
-    "bgg_rating": 7.59427,
-    "num_ratings": 1599,
+    "complexity": 3.9792,
+    "bgg_rating": 7.59641,
+    "num_ratings": 1604,
     "categories": [
       "Economic",
       "Industry / Manufacturing",
@@ -14732,8 +14396,8 @@
     "num_plays": 4,
     "players": "2-4",
     "complexity": 2.6154,
-    "bgg_rating": 7.26618,
-    "num_ratings": 1060,
+    "bgg_rating": 7.26307,
+    "num_ratings": 1063,
     "categories": [
       "Medieval",
       "Territory Building"
@@ -14757,9 +14421,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      107529
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -14776,9 +14438,9 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "players": "2-4",
-    "complexity": 3.7917,
-    "bgg_rating": 8.13182,
-    "num_ratings": 1878,
+    "complexity": 3.814,
+    "bgg_rating": 8.142,
+    "num_ratings": 2097,
     "categories": [
       "Economic",
       "Educational",
@@ -14848,9 +14510,9 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "players": "2-5",
-    "complexity": 1.2268,
-    "bgg_rating": 6.69037,
-    "num_ratings": 3196,
+    "complexity": 1.2347,
+    "bgg_rating": 6.68704,
+    "num_ratings": 3251,
     "categories": "Card Game",
     "mechanics": [
       "Auction / Bidding",
@@ -14939,9 +14601,9 @@
     "rating": 7.343,
     "num_plays": 10,
     "players": "2-5",
-    "complexity": 1.8838,
-    "bgg_rating": 7.41658,
-    "num_ratings": 141580,
+    "complexity": 1.8832,
+    "bgg_rating": 7.41656,
+    "num_ratings": 142011,
     "categories": [
       "Medieval",
       "Territory Building"
@@ -14963,24 +14625,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      6779,
-      137492,
-      230751,
-      206940,
-      163370,
-      4390,
-      182082,
-      256065,
-      147303,
-      180564,
-      7717,
-      12902,
-      16216,
-      131014,
-      41010,
-      34615
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2-5",
@@ -15026,9 +14671,9 @@
     "rating": 8.119,
     "num_plays": 22,
     "players": "2-5",
-    "complexity": 1.7143,
-    "bgg_rating": 7.57534,
-    "num_ratings": 14410,
+    "complexity": 1.7162,
+    "bgg_rating": 7.57521,
+    "num_ratings": 14471,
     "categories": [
       "Card Game",
       "Economic",
@@ -15051,9 +14696,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      209685
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -15064,9 +14707,9 @@
     "rating": 7.242,
     "num_plays": 15,
     "players": "2-5",
-    "complexity": 1.804,
-    "bgg_rating": 7.28671,
-    "num_ratings": 27975,
+    "complexity": 1.8043,
+    "bgg_rating": 7.28551,
+    "num_ratings": 28044,
     "categories": [
       "Card Game",
       "Economic",
@@ -15092,9 +14735,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      232832
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2-5",
@@ -15111,8 +14752,8 @@
     "collection_status": "Owned",
     "players": "2-5",
     "complexity": 3.8667,
-    "bgg_rating": 7.87535,
-    "num_ratings": 1309,
+    "bgg_rating": 7.87337,
+    "num_ratings": 1328,
     "categories": [
       "Science Fiction",
       "Wargame"
@@ -15324,7 +14965,7 @@
     "num_plays": 5,
     "players": "2-5",
     "complexity": 1.1429,
-    "bgg_rating": 6.26641,
+    "bgg_rating": 6.27907,
     "num_ratings": 79,
     "categories": "Dice",
     "mechanics": "Dice Rolling",
@@ -15335,9 +14976,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      269573
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -15383,8 +15022,8 @@
     "num_plays": 3,
     "players": "2-5",
     "complexity": 3.5,
-    "bgg_rating": 7.43403,
-    "num_ratings": 2846,
+    "bgg_rating": 7.43086,
+    "num_ratings": 2853,
     "categories": [
       "Civilization",
       "Economic",
@@ -15410,9 +15049,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      98347
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -15430,8 +15067,8 @@
     "collection_status": "Owned",
     "players": "2-5",
     "complexity": 2.0357,
-    "bgg_rating": 6.66201,
-    "num_ratings": 2251,
+    "bgg_rating": 6.66146,
+    "num_ratings": 2263,
     "categories": "Fantasy",
     "mechanics": [
       "Betting and Bluffing",
@@ -15439,9 +15076,7 @@
       "Hand Management"
     ],
     "bgg_comment": "",
-    "reimplements": [
-      105
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -15452,9 +15087,9 @@
     "rating": 5.728,
     "num_plays": 1,
     "players": "2-5",
-    "complexity": 1.0785,
-    "bgg_rating": 6.068,
-    "num_ratings": 42585,
+    "complexity": 1.0783,
+    "bgg_rating": 6.06923,
+    "num_ratings": 42823,
     "categories": [
       "Animals",
       "Card Game",
@@ -15477,17 +15112,7 @@
     "collection_status": "OwnedToExit",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      383201,
-      476165,
-      435944,
-      395906,
-      430593,
-      246398,
-      256804,
-      343282,
-      341164
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2-5",
@@ -15582,8 +15207,8 @@
     "collection_status": "Owned",
     "players": "2-5",
     "complexity": 2.2982,
-    "bgg_rating": 6.95628,
-    "num_ratings": 1639,
+    "bgg_rating": 6.95263,
+    "num_ratings": 1646,
     "categories": [
       "Action / Dexterity",
       "Animals",
@@ -15623,8 +15248,8 @@
     "num_plays": 2,
     "players": "2-5",
     "complexity": 2.75,
-    "bgg_rating": 6.99136,
-    "num_ratings": 1052,
+    "bgg_rating": 6.98742,
+    "num_ratings": 1056,
     "categories": "Science Fiction",
     "mechanics": [
       "Auction / Bidding",
@@ -15732,8 +15357,8 @@
     "collection_status": "Owned",
     "players": "2-5",
     "complexity": 3.1765,
-    "bgg_rating": 7.07663,
-    "num_ratings": 1766,
+    "bgg_rating": 7.07716,
+    "num_ratings": 1767,
     "categories": [
       "Deduction",
       "Dice",
@@ -15762,8 +15387,8 @@
     "num_plays": 1,
     "players": "2-5",
     "complexity": 2.1111,
-    "bgg_rating": 7.92696,
-    "num_ratings": 610,
+    "bgg_rating": 7.92641,
+    "num_ratings": 619,
     "categories": [
       "Economic",
       "Territory Building"
@@ -15839,8 +15464,8 @@
     "collection_status": "Owned",
     "players": "2-5",
     "complexity": 1.9,
-    "bgg_rating": 7.05919,
-    "num_ratings": 798,
+    "bgg_rating": 7.04904,
+    "num_ratings": 802,
     "categories": [
       "Card Game",
       "Movies / TV / Radio theme"
@@ -15851,9 +15476,7 @@
       "Open Drafting"
     ],
     "bgg_comment": "",
-    "reimplements": [
-      129437
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -16032,9 +15655,9 @@
     "rating": 6.371,
     "num_plays": 1,
     "players": "2-5",
-    "complexity": 1.6333,
-    "bgg_rating": 7.10084,
-    "num_ratings": 19359,
+    "complexity": 1.6329,
+    "bgg_rating": 7.10042,
+    "num_ratings": 19412,
     "categories": [
       "Card Game",
       "Economic",
@@ -16060,9 +15683,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      147999
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -16154,8 +15775,8 @@
     "num_plays": 8,
     "players": "2-5",
     "complexity": 1.3996,
-    "bgg_rating": 7.77344,
-    "num_ratings": 29572,
+    "bgg_rating": 7.7709,
+    "num_ratings": 29895,
     "categories": "Card Game",
     "mechanics": [
       "Hand Management",
@@ -16221,8 +15842,8 @@
     "num_plays": 8,
     "players": "2-5",
     "complexity": 2.1363,
-    "bgg_rating": 7.54044,
-    "num_ratings": 24054,
+    "bgg_rating": 7.53924,
+    "num_ratings": 24185,
     "categories": [
       "Dice",
       "Science Fiction",
@@ -16251,9 +15872,9 @@
     "rating": 6.799,
     "num_plays": 8,
     "players": "2-5",
-    "complexity": 1.1626,
-    "bgg_rating": 6.97792,
-    "num_ratings": 53164,
+    "complexity": 1.1625,
+    "bgg_rating": 6.97746,
+    "num_ratings": 53326,
     "categories": [
       "Card Game",
       "Party Game"
@@ -16274,10 +15895,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      192291,
-      271869
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2-5",
@@ -16365,9 +15983,9 @@
     "rating": 7.676,
     "num_plays": 3,
     "players": "2-5",
-    "complexity": 2.0558,
-    "bgg_rating": 8.03724,
-    "num_ratings": 26618,
+    "complexity": 2.0571,
+    "bgg_rating": 8.03277,
+    "num_ratings": 26893,
     "categories": [
       "Adventure",
       "Card Game",
@@ -16378,42 +15996,6 @@
       "Communication Limits",
       "Cooperative Game",
       "Deduction",
-      "Hand Management",
-      "Scenario / Mission / Campaign Game",
-      "Trick-taking"
-    ],
-    "collection": true,
-    "previously_owned": false,
-    "want_to_play": false,
-    "want_to_buy": false,
-    "collection_to_exit": false,
-    "collection_status": "Owned",
-    "bgg_comment": "",
-    "reimplements": [
-      284083
-    ],
-    "reimplemented_by": []
-  },
-  {
-    "group_key": "2-5",
-    "bgg_id": 284083,
-    "name": "The Crew: The Quest for Planet Nine",
-    "year_published": 2019,
-    "rating": 6.704,
-    "num_plays": 3,
-    "players": "2-5",
-    "complexity": 1.9685,
-    "bgg_rating": 7.74916,
-    "num_ratings": 49446,
-    "categories": [
-      "Card Game",
-      "Science Fiction",
-      "Space Exploration"
-    ],
-    "mechanics": [
-      "Communication Limits",
-      "Cooperative Game",
-      "Hand Management",
       "Scenario / Mission / Campaign Game",
       "Trick-taking"
     ],
@@ -16425,11 +16007,40 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      462192,
-      324856,
-      467257
-    ]
+    "reimplemented_by": []
+  },
+  {
+    "group_key": "2-5",
+    "bgg_id": 284083,
+    "name": "The Crew: The Quest for Planet Nine",
+    "year_published": 2019,
+    "rating": 6.704,
+    "num_plays": 3,
+    "players": "2-5",
+    "complexity": 1.9705,
+    "bgg_rating": 7.74708,
+    "num_ratings": 49661,
+    "categories": [
+      "Card Game",
+      "Science Fiction",
+      "Space Exploration"
+    ],
+    "mechanics": [
+      "Communication Limits",
+      "Cooperative Game",
+      "Deduction",
+      "Scenario / Mission / Campaign Game",
+      "Trick-taking"
+    ],
+    "collection": true,
+    "previously_owned": false,
+    "want_to_play": false,
+    "want_to_buy": false,
+    "collection_to_exit": false,
+    "collection_status": "Owned",
+    "bgg_comment": "",
+    "reimplements": [],
+    "reimplemented_by": []
   },
   {
     "group_key": "2-5",
@@ -16476,8 +16087,8 @@
     "num_plays": 1,
     "players": "2-5",
     "complexity": 3.0565,
-    "bgg_rating": 7.28402,
-    "num_ratings": 4285,
+    "bgg_rating": 7.28452,
+    "num_ratings": 4288,
     "categories": [
       "Fantasy",
       "Fighting",
@@ -16550,9 +16161,9 @@
     "rating": 6.362,
     "num_plays": 1,
     "players": "2-5",
-    "complexity": 1.9148,
-    "bgg_rating": 7.52259,
-    "num_ratings": 86549,
+    "complexity": 1.9152,
+    "bgg_rating": 7.52228,
+    "num_ratings": 86844,
     "categories": "Trains",
     "mechanics": [
       "Connections",
@@ -16571,12 +16182,8 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      9209
-    ],
-    "reimplemented_by": [
-      218208
-    ]
+    "reimplements": [],
+    "reimplemented_by": []
   },
   {
     "group_key": "2-5",
@@ -16593,8 +16200,8 @@
     "collection_status": "Owned",
     "players": "2-5",
     "complexity": 2.1061,
-    "bgg_rating": 6.5349,
-    "num_ratings": 7980,
+    "bgg_rating": 6.53424,
+    "num_ratings": 7988,
     "categories": [
       "Bluffing",
       "Civilization",
@@ -16618,9 +16225,7 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      286447
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2-5",
@@ -16631,8 +16236,8 @@
     "num_plays": 3,
     "players": "2-5",
     "complexity": 1.8958,
-    "bgg_rating": 7.02522,
-    "num_ratings": 3658,
+    "bgg_rating": 7.024,
+    "num_ratings": 3671,
     "categories": [
       "Educational",
       "Environmental",
@@ -16654,9 +16259,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      420361
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2-5",
@@ -16706,8 +16309,8 @@
     "num_plays": 2,
     "players": "2-5",
     "complexity": 3,
-    "bgg_rating": 8.58119,
-    "num_ratings": 294,
+    "bgg_rating": 8.58098,
+    "num_ratings": 296,
     "categories": "Fantasy",
     "mechanics": [
       "Area Majority / Influence",
@@ -16912,8 +16515,8 @@
     "collection_status": "Owned",
     "players": "2-6",
     "complexity": 2.0588,
-    "bgg_rating": 6.76893,
-    "num_ratings": 531,
+    "bgg_rating": 6.77445,
+    "num_ratings": 536,
     "categories": [
       "Animals",
       "Arabian",
@@ -16924,10 +16527,7 @@
       "Hand Management"
     ],
     "bgg_comment": "",
-    "reimplements": [
-      260605,
-      192947
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -16939,8 +16539,8 @@
     "num_plays": 1,
     "players": "2-6",
     "complexity": 1,
-    "bgg_rating": 6.27141,
-    "num_ratings": 1376,
+    "bgg_rating": 6.26621,
+    "num_ratings": 1386,
     "categories": [
       "Action / Dexterity",
       "Children's Game",
@@ -16968,9 +16568,9 @@
     "rating": 5.928,
     "num_plays": 6,
     "players": "2-6",
-    "complexity": 1.0959,
-    "bgg_rating": 6.79707,
-    "num_ratings": 16788,
+    "complexity": 1.0954,
+    "bgg_rating": 6.79658,
+    "num_ratings": 16883,
     "categories": [
       "Bluffing",
       "Card Game",
@@ -16989,9 +16589,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      129736
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2-6",
@@ -17073,9 +16671,9 @@
     "rating": 6.761,
     "num_plays": 5,
     "players": "2-6",
-    "complexity": 1.414,
-    "bgg_rating": 6.97426,
-    "num_ratings": 52967,
+    "complexity": 1.4145,
+    "bgg_rating": 6.97476,
+    "num_ratings": 53163,
     "categories": [
       "Bluffing",
       "Card Game",
@@ -17099,13 +16697,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      188188,
-      204803,
-      233085,
-      148943,
-      424572
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2-6",
@@ -17297,9 +16889,9 @@
     "rating": 7.525,
     "num_plays": 1,
     "players": "2-6",
-    "complexity": 3.9771,
-    "bgg_rating": 7.91108,
-    "num_ratings": 11085,
+    "complexity": 3.9792,
+    "bgg_rating": 7.91003,
+    "num_ratings": 11143,
     "categories": [
       "Bluffing",
       "Fighting",
@@ -17331,12 +16923,8 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      121
-    ],
-    "reimplemented_by": [
-      341165
-    ]
+    "reimplements": [],
+    "reimplemented_by": []
   },
   {
     "group_key": "2-6",
@@ -17389,9 +16977,9 @@
     "rating": 9.5,
     "num_plays": 1,
     "players": "2-6",
-    "complexity": 3.6693,
-    "bgg_rating": 8.37964,
-    "num_ratings": 17882,
+    "complexity": 3.6656,
+    "bgg_rating": 8.37866,
+    "num_ratings": 17994,
     "categories": [
       "Civilization",
       "Exploration",
@@ -17423,9 +17011,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      72125
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -17501,8 +17087,8 @@
     "num_plays": 6,
     "players": "2-6",
     "complexity": 3.1107,
-    "bgg_rating": 7.15768,
-    "num_ratings": 11489,
+    "bgg_rating": 7.1568,
+    "num_ratings": 11493,
     "categories": "Science Fiction",
     "mechanics": [
       "Dice Rolling",
@@ -17577,8 +17163,8 @@
     "num_plays": 6,
     "players": "2-6",
     "complexity": 3.6091,
-    "bgg_rating": 7.13353,
-    "num_ratings": 1754,
+    "bgg_rating": 7.13286,
+    "num_ratings": 1753,
     "categories": [
       "Civilization",
       "Fighting",
@@ -17608,9 +17194,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      270408
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2-6",
@@ -17621,8 +17205,8 @@
     "num_plays": 15,
     "players": "2-6",
     "complexity": 1.8213,
-    "bgg_rating": 7.49727,
-    "num_ratings": 18763,
+    "bgg_rating": 7.49642,
+    "num_ratings": 18867,
     "categories": [
       "Card Game",
       "Fantasy"
@@ -17642,13 +17226,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      479039,
-      428664,
-      359152,
-      459101,
-      347117
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2-6",
@@ -17665,17 +17243,15 @@
     "collection_status": "Owned",
     "players": "2-6",
     "complexity": 1.3333,
-    "bgg_rating": 6.65008,
-    "num_ratings": 1425,
+    "bgg_rating": 6.65197,
+    "num_ratings": 1427,
     "categories": "Card Game",
     "mechanics": [
       "Hand Management",
       "Set Collection"
     ],
     "bgg_comment": "",
-    "reimplements": [
-      258
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -17687,8 +17263,8 @@
     "num_plays": 3,
     "players": "2-6",
     "complexity": 1.3846,
-    "bgg_rating": 5.45619,
-    "num_ratings": 299,
+    "bgg_rating": 5.458,
+    "num_ratings": 300,
     "categories": [
       "Fantasy",
       "Fighting",
@@ -17714,7 +17290,7 @@
     "num_plays": 1,
     "players": "2-6",
     "complexity": 2.4878,
-    "bgg_rating": 7.65249,
+    "bgg_rating": 7.64857,
     "num_ratings": 1148,
     "categories": [
       "Comic Book / Strip",
@@ -17756,8 +17332,8 @@
     "collection_status": "NotOwned",
     "players": "2-6",
     "complexity": 3.25,
-    "bgg_rating": 5.73988,
-    "num_ratings": 168,
+    "bgg_rating": 5.74734,
+    "num_ratings": 169,
     "categories": [
       "Civilization",
       "Fighting",
@@ -17790,8 +17366,8 @@
     "collection_status": "Owned",
     "players": "2-6",
     "complexity": 2.6538,
-    "bgg_rating": 6.46337,
-    "num_ratings": 5320,
+    "bgg_rating": 6.46471,
+    "num_ratings": 5317,
     "categories": [
       "Card Game",
       "Humor",
@@ -17807,12 +17383,8 @@
       "Variable Player Powers"
     ],
     "bgg_comment": "",
-    "reimplements": [
-      859
-    ],
-    "reimplemented_by": [
-      316093
-    ]
+    "reimplements": [],
+    "reimplemented_by": []
   },
   {
     "group_key": "2-6",
@@ -17915,8 +17487,8 @@
     "num_plays": 1,
     "players": "2-6",
     "complexity": 2.6398,
-    "bgg_rating": 7.32951,
-    "num_ratings": 17159,
+    "bgg_rating": 7.32896,
+    "num_ratings": 17186,
     "categories": [
       "Bluffing",
       "Deduction",
@@ -17939,9 +17511,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      190082
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2-6",
@@ -17952,7 +17522,7 @@
     "num_plays": 3,
     "players": "2-6",
     "complexity": 2.0476,
-    "bgg_rating": 7.11885,
+    "bgg_rating": 7.11665,
     "num_ratings": 455,
     "categories": [
       "Card Game",
@@ -17992,7 +17562,7 @@
     "collection_status": "NotOwned",
     "players": "2-6",
     "complexity": 3.2,
-    "bgg_rating": 7.17737,
+    "bgg_rating": 7.17183,
     "num_ratings": 451,
     "categories": [
       "Economic",
@@ -18051,9 +17621,9 @@
     "rating": 6.733,
     "num_plays": 5,
     "players": "2-6",
-    "complexity": 1.1528,
-    "bgg_rating": 7.08262,
-    "num_ratings": 23724,
+    "complexity": 1.1522,
+    "bgg_rating": 7.0813,
+    "num_ratings": 23828,
     "categories": "Card Game",
     "mechanics": [
       "Contracts",
@@ -18069,10 +17639,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      368017,
-      431998
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2-6",
@@ -18083,8 +17650,8 @@
     "num_plays": 2,
     "players": "2-6",
     "complexity": 2.2893,
-    "bgg_rating": 7.24368,
-    "num_ratings": 2903,
+    "bgg_rating": 7.24231,
+    "num_ratings": 2905,
     "categories": [
       "Wargame",
       "World War II"
@@ -18103,12 +17670,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      331979,
-      208773,
-      247704,
-      195227
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2-6",
@@ -18119,8 +17681,8 @@
     "num_plays": 1,
     "players": "2-6",
     "complexity": 2.5909,
-    "bgg_rating": 7.67947,
-    "num_ratings": 744,
+    "bgg_rating": 7.68828,
+    "num_ratings": 757,
     "categories": [
       "Wargame",
       "World War II"
@@ -18139,9 +17701,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      159473
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -18186,8 +17746,8 @@
     "num_plays": 3,
     "players": "2-6",
     "complexity": 2.3529,
-    "bgg_rating": 7.7544,
-    "num_ratings": 348,
+    "bgg_rating": 7.76233,
+    "num_ratings": 347,
     "categories": [
       "Miniatures",
       "Science Fiction",
@@ -18218,9 +17778,9 @@
     "rating": 7.585,
     "num_plays": 2,
     "players": "2-6",
-    "complexity": 2,
-    "bgg_rating": 6.74434,
-    "num_ratings": 702,
+    "complexity": 2.0476,
+    "bgg_rating": 6.74284,
+    "num_ratings": 701,
     "categories": [
       "Card Game",
       "Movies / TV / Radio theme",
@@ -18237,9 +17797,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      223040
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -18251,8 +17809,8 @@
     "num_plays": 6,
     "players": "2-6",
     "complexity": 1.2609,
-    "bgg_rating": 7.1919,
-    "num_ratings": 3687,
+    "bgg_rating": 7.19323,
+    "num_ratings": 3705,
     "categories": [
       "Card Game",
       "Movies / TV / Radio theme",
@@ -18272,9 +17830,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      277085
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -18286,8 +17842,8 @@
     "num_plays": 2,
     "players": "2-6",
     "complexity": 2.6,
-    "bgg_rating": 7.36746,
-    "num_ratings": 903,
+    "bgg_rating": 7.36529,
+    "num_ratings": 907,
     "categories": [
       "Science Fiction",
       "Wargame"
@@ -18403,9 +17959,9 @@
     "rating": 6.78,
     "num_plays": 6,
     "players": "2-7",
-    "complexity": 1.8896,
-    "bgg_rating": 7.18756,
-    "num_ratings": 49828,
+    "complexity": 1.8894,
+    "bgg_rating": 7.18636,
+    "num_ratings": 49977,
     "categories": [
       "Deduction",
       "Murder / Mystery",
@@ -18430,13 +17986,8 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      113997
-    ],
-    "reimplemented_by": [
-      367206,
-      301767
-    ]
+    "reimplements": [],
+    "reimplemented_by": []
   },
   {
     "group_key": "2-7",
@@ -18447,8 +17998,8 @@
     "num_plays": 1,
     "players": "2-7",
     "complexity": 2.0038,
-    "bgg_rating": 6.95292,
-    "num_ratings": 12110,
+    "bgg_rating": 6.95439,
+    "num_ratings": 12160,
     "categories": [
       "Bluffing",
       "Card Game",
@@ -18472,9 +18023,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      468801
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2-7",
@@ -18549,9 +18098,9 @@
     "rating": 5.871,
     "num_plays": 5,
     "players": "2-8",
-    "complexity": 1.2523,
-    "bgg_rating": 7.52301,
-    "num_ratings": 105679,
+    "complexity": 1.2513,
+    "bgg_rating": 7.52246,
+    "num_ratings": 106085,
     "categories": [
       "Card Game",
       "Deduction",
@@ -18574,10 +18123,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      450782,
-      301628
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2-8",
@@ -18690,8 +18236,8 @@
     "num_plays": 1,
     "players": "2-8",
     "complexity": 1.4709,
-    "bgg_rating": 6.22136,
-    "num_ratings": 12071,
+    "bgg_rating": 6.21993,
+    "num_ratings": 12134,
     "categories": [
       "Card Game",
       "Humor",
@@ -18710,12 +18256,7 @@
     "collection_status": "OwnedToExit",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      268936,
-      346838,
-      358153,
-      311086
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "2-99",
@@ -18725,9 +18266,9 @@
     "rating": 6.847,
     "num_plays": 1,
     "players": "2-99",
-    "complexity": 1.092,
-    "bgg_rating": 6.22943,
-    "num_ratings": 19364,
+    "complexity": 1.0919,
+    "bgg_rating": 6.22955,
+    "num_ratings": 19392,
     "categories": [
       "Dice",
       "Horror",
@@ -18749,12 +18290,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      204175,
-      125368,
-      155119,
-      102940
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "3-10",
@@ -19003,9 +18539,9 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "players": "3-5",
-    "complexity": 2.5605,
-    "bgg_rating": 7.44727,
-    "num_ratings": 5133,
+    "complexity": 2.5633,
+    "bgg_rating": 7.44634,
+    "num_ratings": 5171,
     "categories": [
       "Card Game",
       "Medieval",
@@ -19035,9 +18571,9 @@
     "rating": 5.756,
     "num_plays": 1,
     "players": "3-5",
-    "complexity": 1.1602,
-    "bgg_rating": 6.39319,
-    "num_ratings": 6772,
+    "complexity": 1.1593,
+    "bgg_rating": 6.38903,
+    "num_ratings": 6821,
     "categories": [
       "Action / Dexterity",
       "Card Game"
@@ -19051,9 +18587,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      235944
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "3-5",
@@ -19063,9 +18597,9 @@
     "rating": 8.477,
     "num_plays": 8,
     "players": "3-5",
-    "complexity": 2.5831,
-    "bgg_rating": 7.505,
-    "num_ratings": 35208,
+    "complexity": 2.5823,
+    "bgg_rating": 7.50509,
+    "num_ratings": 35273,
     "categories": [
       "Bluffing",
       "Negotiation",
@@ -19092,16 +18626,8 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      15,
-      40529,
-      40531
-    ],
-    "reimplemented_by": [
-      298572,
-      313010,
-      204837
-    ]
+    "reimplements": [],
+    "reimplemented_by": []
   },
   {
     "group_key": "3-5",
@@ -19153,8 +18679,8 @@
     "collection_status": "OwnedToExit",
     "players": "3-5",
     "complexity": 2,
-    "bgg_rating": 6.725,
-    "num_ratings": 64,
+    "bgg_rating": 6.68308,
+    "num_ratings": 65,
     "categories": [
       "Card Game",
       "Civilization",
@@ -19212,8 +18738,8 @@
     "num_plays": 12,
     "players": "3-5",
     "complexity": 3.2658,
-    "bgg_rating": 7.8965,
-    "num_ratings": 74768,
+    "bgg_rating": 7.89633,
+    "num_ratings": 74883,
     "categories": [
       "City Building",
       "Economic",
@@ -19236,10 +18762,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      8217,
-      166669
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "3-5",
@@ -19250,8 +18773,8 @@
     "num_plays": 5,
     "players": "3-5",
     "complexity": 3.2029,
-    "bgg_rating": 7.85347,
-    "num_ratings": 11269,
+    "bgg_rating": 7.85187,
+    "num_ratings": 11299,
     "categories": [
       "Adventure",
       "Economic",
@@ -19388,8 +18911,8 @@
     "num_plays": 1,
     "players": "3-6",
     "complexity": 3.2513,
-    "bgg_rating": 7.73112,
-    "num_ratings": 37786,
+    "bgg_rating": 7.7312,
+    "num_ratings": 37835,
     "categories": [
       "Bluffing",
       "Deduction",
@@ -19421,10 +18944,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      111124,
-      340466
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "3-6",
@@ -19498,8 +19018,8 @@
     "num_plays": 1,
     "players": "3-6",
     "complexity": 2.6531,
-    "bgg_rating": 6.48722,
-    "num_ratings": 1166,
+    "bgg_rating": 6.48592,
+    "num_ratings": 1165,
     "categories": [
       "Deduction",
       "Movies / TV / Radio theme",
@@ -19657,7 +19177,7 @@
     "num_plays": 1,
     "players": "3-6",
     "complexity": 2.7543,
-    "bgg_rating": 6.54425,
+    "bgg_rating": 6.54439,
     "num_ratings": 3452,
     "categories": [
       "Action / Dexterity",
@@ -19691,9 +19211,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      142079
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "3-6",
@@ -19747,9 +19265,9 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "players": "3-6",
-    "complexity": 4.3661,
-    "bgg_rating": 8.55964,
-    "num_ratings": 29029,
+    "complexity": 4.3682,
+    "bgg_rating": 8.55652,
+    "num_ratings": 29196,
     "categories": [
       "Civilization",
       "Economic",
@@ -19782,9 +19300,7 @@
       "Voting"
     ],
     "bgg_comment": "",
-    "reimplements": [
-      12493
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -19833,9 +19349,9 @@
     "rating": 5.956,
     "num_plays": 7,
     "players": "3-7",
-    "complexity": 1.1291,
-    "bgg_rating": 7.08041,
-    "num_ratings": 31108,
+    "complexity": 1.1302,
+    "bgg_rating": 7.07934,
+    "num_ratings": 31183,
     "categories": "Card Game",
     "mechanics": [
       "Auction / Bidding",
@@ -19862,9 +19378,9 @@
     "rating": 5.899,
     "num_plays": 5,
     "players": "3-8",
-    "complexity": 1.277,
-    "bgg_rating": 6.87335,
-    "num_ratings": 26671,
+    "complexity": 1.2763,
+    "bgg_rating": 6.87198,
+    "num_ratings": 26736,
     "categories": [
       "American West",
       "Bluffing",
@@ -19890,12 +19406,8 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      3955
-    ],
-    "reimplemented_by": [
-      177697
-    ]
+    "reimplements": [],
+    "reimplemented_by": []
   },
   {
     "group_key": "3-8",
@@ -19997,9 +19509,9 @@
     "rating": 4.199,
     "num_plays": 1,
     "players": "3-8",
-    "complexity": 1.0571,
-    "bgg_rating": 6.63937,
-    "num_ratings": 7155,
+    "complexity": 1.0567,
+    "bgg_rating": 6.63475,
+    "num_ratings": 7194,
     "categories": [
       "Animals",
       "Children's Game",
@@ -20015,9 +19527,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      411347
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "4-6",
@@ -20064,8 +19574,8 @@
     "num_plays": 1,
     "players": "4-8",
     "complexity": 1.3158,
-    "bgg_rating": 7.34112,
-    "num_ratings": 903,
+    "bgg_rating": 7.34239,
+    "num_ratings": 909,
     "categories": [
       "Bluffing",
       "Card Game",
@@ -20085,9 +19595,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      170587
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -20099,8 +19607,8 @@
     "num_plays": 3,
     "players": "4-8",
     "complexity": 2.0865,
-    "bgg_rating": 6.73063,
-    "num_ratings": 3126,
+    "bgg_rating": 6.73207,
+    "num_ratings": 3128,
     "categories": [
       "Dice",
       "Fighting",
@@ -20123,9 +19631,7 @@
     "collection_to_exit": false,
     "collection_status": "Owned",
     "bgg_comment": "",
-    "reimplements": [
-      123096
-    ],
+    "reimplements": [],
     "reimplemented_by": []
   },
   {
@@ -20136,9 +19642,9 @@
     "rating": 8.939,
     "num_plays": 3,
     "players": "4-9",
-    "complexity": 3.5636,
-    "bgg_rating": 7.75577,
-    "num_ratings": 6390,
+    "complexity": 3.5523,
+    "bgg_rating": 7.75407,
+    "num_ratings": 6431,
     "categories": [
       "Economic",
       "Negotiation",
@@ -20175,9 +19681,9 @@
     "rating": 5.628,
     "num_plays": 1,
     "players": "5-10",
-    "complexity": 1.5911,
-    "bgg_rating": 7.1855,
-    "num_ratings": 42936,
+    "complexity": 1.5913,
+    "bgg_rating": 7.18529,
+    "num_ratings": 42985,
     "categories": [
       "Bluffing",
       "Card Game",
@@ -20205,11 +19711,7 @@
     "collection_status": "Owned",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": [
-      367396,
-      316287,
-      128882
-    ]
+    "reimplemented_by": []
   },
   {
     "group_key": "unknown",

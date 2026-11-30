@@ -195,6 +195,10 @@ function Get-BggCollectionItems {
 }
 
 $baseHeaders = @{ Cookie = $cookieString }
+# XMLAPI2 reads now require the API key; the cookie alone returns HTTP 401.
+if ($env:BGG_API_KEY) {
+    $baseHeaders['Authorization'] = "Bearer $($env:BGG_API_KEY)"
+}
 
 $collectionItems = @(Get-BggCollectionItems -Username $effectiveUsername -GameId $GameId -Endpoint $Endpoint -Headers $baseHeaders)
 if ($collectionItems.Count -eq 0) {
