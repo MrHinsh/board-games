@@ -35,7 +35,11 @@ Step 1 needs the Google Drive connector and so cannot run from PowerShell.
    ./.agents/skills/mrhinsh-bg-nominations/scripts/run.ps1 -SheetDumpPath '<saved dump>'
    ```
 
-4. Stop the server when done: `Get-Process bgg-mcp | Stop-Process -Force`.
+4. Also run `./.agents/skills/mrhinsh-bg-rank/scripts/run.ps1 -Step rank -Games <the ranked.csv>`.
+   Report its `experimental_predicted` next to the current score, labelled **experimental**.
+   Don't let it change the three votes on its own; mention where the two models disagree.
+
+5. Stop the server when done: `Get-Process bgg-mcp | Stop-Process -Force`.
 
 ## Options
 

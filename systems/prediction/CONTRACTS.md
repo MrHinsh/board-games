@@ -39,6 +39,42 @@ complexity-weighted comparison and names its rated-game sample; it must not clai
 duration similarity until historical duration data is available.
 Type evidence at or below the mean belongs in cautions under the same rule.
 
+## Personal rating model (discovery)
+
+Specified in [discovery/SPEC.md](discovery/SPEC.md). Advisory only: it never sets, proposes
+or changes a rating, rank or tier.
+
+**Inputs**
+- `data/working/discovery/games.csv` has one row per rated game. It is built from canonical
+  `games.json` ratings plus BGG details. Columns: `bgg_id, name, rating, year, weight,
+  min_players, max_players, play_time, bgg_average, num_ratings, designers, publisher,
+  mechanics, categories, owned, publishers, artists, families, domains, best_players,
+  rec_min_players, rec_max_players`. List columns are separated with `|`.
+- Raw BGG responses are immutable snapshots in `data/raw/discovery/details/` (bgg-mcp) and
+  `data/raw/discovery/thing/` (XML API2).
+
+**Check outputs**
+- `check/<hash>.md` is the report for a model.
+- `check/latest.json` records `SuggestModel`, `SuggestModelHash`, `RankModel`, `RankModelHash`,
+  `RatingsSnapshot`, `Report` and `CheckedAt`.
+- `model/<hash>.json` (ridge) or `model/<hash>.zip` (LightGBM) is the model file, named by its
+  SHA-256.
+- `snapshots/<hash>.csv` is the exact ratings the check used.
+
+**Rules**
+- Every rating-derived feature is built per fold from training games only, with leave-one-out.
+- A model is used only with the check report recorded for it. Rank refuses to run if the
+  model's hash doesn't match.
+- Gates: Rank needs the ranking gate. Suggest needs both the ranking and accuracy gates.
+
+**Rank outputs**
+- `runs/<yyyy-MM-ddTHHmmss>-rank.csv`: `rank, bgg_id, name, experimental_predicted,
+  limited_rating_history, evidence, model, model_hash, ratings_snapshot,
+  current_club_predicted`.
+- Runs are saved, time-stamped, before play and never overwritten. They are the input to the
+  later discovery check against actual ratings.
+- Evidence quotes rating history only, never per-feature contributions.
+
 The existing persisted shapes remain defined in the
 [data contracts](../../.agents/context/contracts.md). This migration does not
 split or rewrite stored data. Ownership above records the intended responsibility;

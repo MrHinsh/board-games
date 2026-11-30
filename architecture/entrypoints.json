@@ -152,6 +152,10 @@
     "Implementation": "systems/bgg-integration/push/run.ps1"
   },
   {
+    "Entrypoint": ".agents/skills/mrhinsh-bg-rank/scripts/run.ps1",
+    "Implementation": "systems/prediction/discovery/run.ps1"
+  },
+  {
     "Entrypoint": ".agents/skills/mrhinsh-bg-shared/scripts/BggTasteModel.ps1",
     "Implementation": "systems/prediction/model/BggTasteModel.ps1"
   },
