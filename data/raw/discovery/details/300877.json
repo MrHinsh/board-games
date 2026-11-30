@@ -1,0 +1,37 @@
+{
+  "id": 300877,
+  "name": "New York Zoo",
+  "description": "Puzzling and animal breeding: Designer Uwe Rosenberg is at his best! In New York Zoo, you are constructing an animal park. Build animal enclosures, introduce new animals and raise their offspring. The game play is straight forward as you have only two turn options: Puzzle a new enclosure tile into your zoo area or gain new animals to populate your animal encounters. But be sure to time your actions well since you want your zoo to participate in as many animal breedings as possible.\n\n&mdash;description from the publisher\n\n",
+  "year": 2020,
+  "complexity": 1.9643,
+  "players": "1-5",
+  "bgg_rating": 6.99349,
+  "bayes_average": 6.68601,
+  "play_time": "30-60 min",
+  "min_age": 10,
+  "designer": "Uwe Rosenberg",
+  "publisher": "Feuerland Spiele, Bard Centrum Gier, Capstone Games, Compaya.hu: Gamer Café Kft., Cranio Creations, Grok Games, Hobby World, Maldito Games, MINDOK, Rozum, Super Meeple, White Goblin Games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/8vqr1uYik715mqDqy0W9vg__small/img/Bu97VesRjdbQO2PxfuOrdC6icd8=/fit-in/200x150/filters:strip_icc()/pic5673404.jpg",
+  "image": "https://cf.geekdo-images.com/8vqr1uYik715mqDqy0W9vg__original/img/n_Q1WMkgDeNke6RdnagDS6j1lcc=/0x0/filters:format(jpeg)/pic5673404.jpg",
+  "categories": [
+    "Abstract Strategy",
+    "Animals",
+    "Puzzle"
+  ],
+  "mechanics": [
+    "Automatic Resource Growth",
+    "Grid Coverage",
+    "Modular Board",
+    "Race",
+    "Rondel",
+    "Tile Placement"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 10467,
+  "owned": 18994,
+  "wishing": 2853,
+  "trading": 383,
+  "wanting": 280
+}

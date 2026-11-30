@@ -1,0 +1,44 @@
+{
+  "id": 340865,
+  "name": "Lords of Ragnarok",
+  "description": "In this strategic board game, you will lead a unique, asymmetric hero and their army, trying to be the ultimate victor in a war that unfolds over approximately 120 minutes. Players will choose from various actions, such as building monuments, hunting monsters, ravaging the lands, and gathering armies and artifacts.\n\nGods will grant you blessings that will heavily impact the game and create a unique combo for each player. On top of all that, special runes will play a significant role in leveling up your armies or earning other bonuses that include control of deadly monsters.\n\nWhile the game is a spiritual successor of Lords of Hellas and implements a lot of core gameplay aspects, there will be a lot of new mechanics and twists.\n\nMultiple victory conditions will keep players at the edge of their seats until the end of the game, making room for some carefully planned last-minute reversals!\n\n",
+  "year": 2023,
+  "complexity": 3.8194,
+  "players": "1-4",
+  "bgg_rating": 7.25935,
+  "bayes_average": 6.035,
+  "play_time": "90-180 min",
+  "min_age": 14,
+  "designer": "Adam Kwapiński",
+  "publisher": "Awaken Realms, Delta Vision Publishing, YOKA Games, Ігрова Майстерня",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/8hiSer9b04DuhsMBbzU-0A__small/img/nfNYJD9hcxEKyHh3HdVe-_xhVU4=/fit-in/200x150/filters:strip_icc()/pic6399488.jpg",
+  "image": "https://cf.geekdo-images.com/8hiSer9b04DuhsMBbzU-0A__original/img/qLZ_P0_kuh4Jy5vlTy_Wnftp3ho=/0x0/filters:format(jpeg)/pic6399488.jpg",
+  "categories": [
+    "Fantasy",
+    "Miniatures",
+    "Mythology",
+    "Science Fiction",
+    "Wargame"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Area Movement",
+    "Card Play Conflict Resolution",
+    "Dice Rolling",
+    "Hand Management",
+    "Open Drafting",
+    "Solo / Solitaire Game",
+    "Variable Player Powers",
+    "Worker Placement"
+  ],
+  "reimplements": [
+    222509
+  ],
+  "reimplemented_by": [],
+  "num_ratings": 1376,
+  "owned": 4196,
+  "wishing": 740,
+  "trading": 183,
+  "wanting": 39
+}

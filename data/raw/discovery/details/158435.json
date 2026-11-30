@@ -1,0 +1,40 @@
+{
+  "id": 158435,
+  "name": "Dogs of War",
+  "description": "A Game of Shifting Allegiances for 3 to 5 Players\n\nThis is a fractured and wretched realm. Six once-great Houses can hardly stand, yet are at each other&rsquo;s throats. Their armies decimated, they turn to you - the Dogs of War - to break their stalemate in exchange for fame and fortune.\nYou and your most treacherous friends will compete, each wielding a unique and powerful advantage over the others. You will raise armies to do these rulers&rsquo; dirty works, fight their endless wars, and win at any cost. Allegiances - only as deep as your pockets are lined.\nEvery turn a single play might sway an entire battlefield to victory, acquire new armies, tactics, and gold, turn a hard-won skirmish into a crushing defeat, or hollowly divert attention from your true motives.\nAt the end of three long years of bloodshed, only the Dog of War most steeped in battlefield trophies and influence with the prevailing Houses will stand victorious.\n\nA curse shall light upon the limbs of men.\n Domestic fury and fierce civil strife\n Shall cumber all the parts of Italy.\n Blood and destruction shall be so in use,\n And dreadful objects so familiar,\n That mothers shall but smile when they behold\n Their infants quartered with the hands of war,\n All pity choked with custom of fell deeds,\n And Caesar&rsquo;s spirit, ranging for revenge,\n With Ate by his side come hot from hell,\n Shall in these confines with a monarch&rsquo;s voice\n Cry &ldquo;Havoc!&rdquo; and let slip the dogs of war,\n That this foul deed shall smell above the earth\n With carrion men, groaning for burial.\n    -Act 3, Scene 1 of William Shakespeare&rsquo;s Julius Caesar\n\nDuring three rounds, battles between six &ldquo;noble&rdquo; Houses take place. Each player controls a Dog of War, choosing which House to support at each moment by sending their Captains leading Soldier Companies into battle.\nAs a House emerges victorious from battle, it becomes more valuable for the players who have influence with it. \nThere are many paths to victory for the Dogs of War. While earning influence with the prominent Houses is key, victory may also be achieved by defeating your opponents in battle and earning bountiful rewards and riches.\n\nNow, Cry 'Havoc!', and let slip the Dogs of War.\n\n",
+  "year": 2014,
+  "complexity": 2.6343,
+  "players": "3-5",
+  "bgg_rating": 7.51987,
+  "bayes_average": 6.70788,
+  "play_time": "75 min",
+  "min_age": 14,
+  "designer": "Paolo Mori",
+  "publisher": "Cool Mini Or Not, Alis Games, asmodee, Edge Entertainment, Pendragon Game Studio, Play to Z, Spaghetti Western Games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/nbTxJOdbHitV0N4o5z8EEw__small/img/BElKUcntJk_b-ITV6aMwDGXFaL8=/fit-in/200x150/filters:strip_icc()/pic9697848.png",
+  "image": "https://cf.geekdo-images.com/nbTxJOdbHitV0N4o5z8EEw__original/img/wfktaIXBVabIOv7YEoH6qpRJedM=/0x0/filters:format(png)/pic9697848.png",
+  "categories": [
+    "Abstract Strategy",
+    "Fantasy",
+    "Negotiation",
+    "Renaissance",
+    "Wargame"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Hand Management",
+    "Tug of War",
+    "Variable Player Powers",
+    "Worker Placement"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    455315
+  ],
+  "num_ratings": 3749,
+  "owned": 4705,
+  "wishing": 1912,
+  "trading": 107,
+  "wanting": 376
+}

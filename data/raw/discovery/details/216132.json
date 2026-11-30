@@ -1,0 +1,41 @@
+{
+  "id": 216132,
+  "name": "Clans of Caledonia",
+  "description": "Clans of Caledonia is a mid-to-heavy economic game set in 19th-century Scotland. At this time, Scotland made the transition from an agricultural to an industrialized country that heavily relied on trade and export. In the following years, food production increased significantly to feed the population growth. Linen was increasingly substituted by the cheaper cotton and raising sheep was given high importance. More and more distilleries were founded and whisky became the premium alcoholic beverage in Europe.\n\nPlayers represent historic clans with unique abilities and compete to produce, trade and export agricultural goods and of course whisky!\n\nThe game ends after five rounds. Each round consists of the three phases:\n\n\n     Players' turns\n     Production phase\n     Round scoring\n\n\n1. Players take turns and do one of eight possible actions, from building, to upgrading, trading and exporting. When players run out of money, they pass and collect a passing bonus.\n\n2. In the production phase, each player collects basic resources, refined goods and cash from their production units built on the game map. Each production unit built makes income visible on the player mat. Refined goods require the respective basic resource.\n\n3. Players receive VPs depending on the scoring tile of the current round.\n\nThe game comes with eight different clans, a modular board with 16 configurations, eight port bonuses and eight round scoring tiles.\n\n",
+  "year": 2017,
+  "complexity": 3.4677,
+  "players": "1-4",
+  "bgg_rating": 7.94048,
+  "bayes_average": 7.67469,
+  "play_time": "30-120 min",
+  "min_age": 12,
+  "designer": "Juma Al-JouJou",
+  "publisher": "Karma Games, BoardM Factory, CrowD Games, Czacha Games, Gen-X Games (GenX), MeepleBR, MYBG Co., Ltd., Pixie Games, Red Glove, テンデイズゲームズ (TendaysGames), TLAMA games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/SPuwc6RJ6y4PnTH36Pegsg__small/img/M_6Yxp0A_NbebWk3Mepinsm96WI=/fit-in/200x150/filters:strip_icc()/pic3511783.png",
+  "image": "https://cf.geekdo-images.com/SPuwc6RJ6y4PnTH36Pegsg__original/img/GcuvCavv-ZZP5_O1kCTrZELuZdY=/0x0/filters:format(png)/pic3511783.png",
+  "categories": [
+    "Economic",
+    "Farming",
+    "Industry / Manufacturing"
+  ],
+  "mechanics": [
+    "Commodity Speculation",
+    "Contracts",
+    "Hexagon Grid",
+    "Income",
+    "Market",
+    "Modular Board",
+    "Network and Route Building",
+    "Solo / Solitaire Game",
+    "Turn Order: Pass Order",
+    "Variable Player Powers"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 23419,
+  "owned": 25411,
+  "wishing": 7594,
+  "trading": 221,
+  "wanting": 1061
+}

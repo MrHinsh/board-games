@@ -1,0 +1,42 @@
+{
+  "id": 202426,
+  "name": "Sidereal Confluence",
+  "description": "Sidereal Confluence: Trading and Negotiation in the Elysian Quadrant is a singularly unique trading and negotiation game for 4-9 players. Over the course of the game, each race must trade and negotiate with the rest to acquire the resource cubes necessary to fund their economy and allow it to produce goods for the next turn. Scheming, dealing, and mutually beneficial agreements are key to success. While technically a competitive game, Sidereal Confluence has a cooperative feel during the trading phase as no race has the ability to thrive on its own. Trade well, and you'll develop technologies and colonize planets to form a civilization that is the envy of the galaxy.\n\nEach player chooses one of the nine unique and asymmetrical alien races that have come together to form a trade federation in their quadrant. Each race has its own deck of cards representing all the existing and future technologies it might research. Some races also have other cards related to unique features of their culture. These cards represent portions of the culture's economy and require spending some number of cubes to use, resulting in an output of more cubes, ships, and possibly victory points. Since each culture's outputs rarely match their inputs, players need to trade goods with one another to run their converters to create the resources they truly need to run their society most efficiently and have an effective economy. Almost everything is negotiable, including colonies, ships, and all kinds of resources.\n\nEach game round contains an open trading phase in which all players can negotiate and execute deals for cubes, ships, colonies, even the temporary use of technologies! Players with enough resources can also research technologies, upgrade colonies, and spend resources on their race's special cards during this phase. Once complete, all players simultaneously run their economies, spending resources to gain more resources. The Confluence follows, starting with players sharing newly researched technologies with all other races and following with bidding to acquire new colonies and research teams. Researching a new technology grants many victory points for the prestige of helping galactic society advance. When one race builds a new technology, it is shared with everyone else. Technologies can be upgraded when combined with other technologies.\n\nThe ultimate goal is victory points, which are acquired by researching technologies, using your economy to convert resources to goods, and converting your leftover goods into points at the end of the game.\n\nThe game is almost all simultaneous play.\n\nSidereal Confluence: Remastered Edition features the same gameplay as the first edition of the game from 2017, but features an updated card layout, a teaching guide, and an improved rulebook for easy set-up and learning with more visual examples and clear key terms.\n\n",
+  "year": 2017,
+  "complexity": 3.5519,
+  "players": "4-9",
+  "bgg_rating": 7.75346,
+  "bayes_average": 7.0982,
+  "play_time": "120-180 min",
+  "min_age": 14,
+  "designer": "TauCeti Deichmann",
+  "publisher": "WizKids (I), Banana Games, Frosted Games, Intrafin Games, Lavka Games, Pegasus Spiele",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/3V1Nmee3P4qSpVmWO9uGgw__small/img/ptUAPVk_LoqX7qDUt7ngtDXe-Qw=/fit-in/200x150/filters:strip_icc()/pic4981297.jpg",
+  "image": "https://cf.geekdo-images.com/3V1Nmee3P4qSpVmWO9uGgw__original/img/1D98HsjtX5IzcwUMvd-67z1xzKo=/0x0/filters:format(jpeg)/pic4981297.jpg",
+  "categories": [
+    "Economic",
+    "Negotiation",
+    "Real-time",
+    "Science Fiction",
+    "Space Exploration"
+  ],
+  "mechanics": [
+    "Auction: Sealed Bid",
+    "Hidden Victory Points",
+    "Income",
+    "Negotiation",
+    "Real-Time",
+    "Simultaneous Action Selection",
+    "Tech Trees / Tech Tracks",
+    "Trading",
+    "Variable Player Powers"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 6479,
+  "owned": 9257,
+  "wishing": 3824,
+  "trading": 214,
+  "wanting": 496
+}

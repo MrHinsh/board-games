@@ -1,0 +1,42 @@
+{
+  "id": 68425,
+  "name": "Eminent Domain",
+  "description": "Survey the galaxy to expand your civilization &ndash; will you colonize nearby planets, or take them over by force? Harvest resources for trade, and do research to improve your technology. Build the best civilization and win the game!\n\nEminent Domain is a civilization-building game in which your civilization's abilities are based on a deck of Role cards. At the beginning of the game each player has the same deck of cards, with just two cards for each Role in it. Every turn you must choose a Role to execute (and like Glory to Rome or Puerto Rico, your opponents will get a chance to follow suit), and in doing so you will add one of those Role cards to your deck. When executing a Role, you can boost its effect by playing cards out of your hand matching the Role you have chosen. For example, the more you Research, the better you get at Researching (because you'll have more Research cards in your deck).\n\n",
+  "year": 2011,
+  "complexity": 2.5099,
+  "players": "2-4",
+  "bgg_rating": 6.95791,
+  "bayes_average": 6.67789,
+  "play_time": "45 min",
+  "min_age": 10,
+  "designer": "Seth Jaffee",
+  "publisher": "Tasty Minstrel Games, Baldar, Edge Entertainment, Hobby World, Pegasus Spiele",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/Dn3gJBq-k8Zww4a5yCzgOQ__small/img/IuAN5frtRpuyA5ZyueUdG3_DMxs=/fit-in/200x150/filters:strip_icc()/pic1160506.jpg",
+  "image": "https://cf.geekdo-images.com/Dn3gJBq-k8Zww4a5yCzgOQ__original/img/YnPZaUDPp02cINzXYfhdJ_5f4H4=/0x0/filters:format(jpeg)/pic1160506.jpg",
+  "categories": [
+    "Card Game",
+    "Civilization",
+    "Science Fiction",
+    "Space Exploration"
+  ],
+  "mechanics": [
+    "Deck, Bag, and Pool Building",
+    "Delayed Purchase",
+    "Follow",
+    "Hand Management",
+    "Income",
+    "Layering",
+    "Market",
+    "Open Drafting",
+    "Tags",
+    "Variable Phase Order"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 10785,
+  "owned": 14001,
+  "wishing": 1970,
+  "trading": 716,
+  "wanting": 276
+}

@@ -1,0 +1,229 @@
+<item type="boardgame" id="285774">
+  <thumbnail>https://cf.geekdo-images.com/kRvUgYiaOq07kC67ZK5UoQ__small/img/SDNWntiB06KhAINl06CDPkoipDc=/fit-in/200x150/filters:strip_icc()/pic4900321.jpg</thumbnail>
+  <image>https://cf.geekdo-images.com/kRvUgYiaOq07kC67ZK5UoQ__original/img/cqng0e4S7Cj6j6Sb49-OCggGi-8=/0x0/filters:format(jpeg)/pic4900321.jpg</image>
+  <name type="primary" sortindex="1" value="Marvel Champions: The Card Game" />
+  <name type="alternate" sortindex="1" value="Marvel Champions: Das Kartenspiel" />
+  <name type="alternate" sortindex="1" value="Marvel Champions: El Juego de Cartas" />
+  <name type="alternate" sortindex="1" value="Marvel Champions: Il Gioco di Carte" />
+  <name type="alternate" sortindex="1" value="Marvel Champions: Karetní hra" />
+  <name type="alternate" sortindex="1" value="Marvel Champions: Le Jeu De Cartes" />
+  <name type="alternate" sortindex="1" value="Marvel Champions: Карткова гра" />
+  <name type="alternate" sortindex="1" value="Marvel 챔피언스: 카드 게임" />
+  <name type="alternate" sortindex="1" value="漫威傳奇再起" />
+  <name type="alternate" sortindex="1" value="漫威群英传" />
+  <name type="alternate" sortindex="1" value="마블 챔피언스: 카드 게임" />
+  <description>"With great power, there must also come great responsibility."
+   &amp;ndash;Stan Lee, Amazing Fantasy #15
+
+Iron Man and Black Panther team up to stop Rhino from rampaging through the streets of New York. Captain Marvel and Spider-Man battle Ultron as he threatens global annihilation. Do you have what it takes to join the ranks of these legendary heroes and become a champion?
+
+Jump into the Marvel Universe with Marvel Champions: The Card Game, a cooperative Living Card Game for one to four players!
+
+Marvel Champions: The Card Game invites players to embody iconic heroes from the Marvel Universe as they battle to stop infamous villains from enacting their devious schemes. As a Living Card Game, Marvel Champions is supported with regular releases of new product, including new heroes and scenarios.
+
+&amp;mdash;description from the publisher
+
+</description>
+  <yearpublished value="2019" />
+  <minplayers value="1" />
+  <maxplayers value="4" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="915">
+    <results numplayers="1">
+      <result value="Best" numvotes="574" />
+      <result value="Recommended" numvotes="263" />
+      <result value="Not Recommended" numvotes="32" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="587" />
+      <result value="Recommended" numvotes="245" />
+      <result value="Not Recommended" numvotes="10" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="74" />
+      <result value="Recommended" numvotes="424" />
+      <result value="Not Recommended" numvotes="184" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="12" />
+      <result value="Recommended" numvotes="180" />
+      <result value="Not Recommended" numvotes="489" />
+    </results>
+    <results numplayers="4+">
+      <result value="Best" numvotes="1" />
+      <result value="Recommended" numvotes="2" />
+      <result value="Not Recommended" numvotes="554" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 1–2 players" />
+    <result name="recommmendedwith" value="Recommended with 1–3 players" />
+  </poll-summary>
+  <playingtime value="90" />
+  <minplaytime value="45" />
+  <maxplaytime value="90" />
+  <minage value="14" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="149">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="0" />
+      <result value="5" numvotes="0" />
+      <result value="6" numvotes="0" />
+      <result value="8" numvotes="8" />
+      <result value="10" numvotes="54" />
+      <result value="12" numvotes="66" />
+      <result value="14" numvotes="20" />
+      <result value="16" numvotes="1" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="30">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="0" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="0" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="2" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="17" />
+      <result level="5" value="Unplayable in another language" numvotes="11" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1002" value="Card Game" />
+  <link type="boardgamecategory" id="1044" value="Collectible Components" />
+  <link type="boardgamecategory" id="1116" value="Comic Book / Strip" />
+  <link type="boardgamecategory" id="1046" value="Fighting" />
+  <link type="boardgamemechanic" id="2857" value="Card Play Conflict Resolution" />
+  <link type="boardgamemechanic" id="2023" value="Cooperative Game" />
+  <link type="boardgamemechanic" id="3004" value="Deck Construction" />
+  <link type="boardgamemechanic" id="2850" value="Events" />
+  <link type="boardgamemechanic" id="2040" value="Hand Management" />
+  <link type="boardgamemechanic" id="2837" value="Interrupts" />
+  <link type="boardgamemechanic" id="2822" value="Scenario / Mission / Campaign Game" />
+  <link type="boardgamemechanic" id="2819" value="Solo / Solitaire Game" />
+  <link type="boardgamemechanic" id="2828" value="Turn Order: Progressive" />
+  <link type="boardgamemechanic" id="2015" value="Variable Player Powers" />
+  <link type="boardgamemechanic" id="2897" value="Variable Set-up" />
+  <link type="boardgamefamily" id="5337" value="Collectible: Living Card Game (Fantasy Flight Games)" />
+  <link type="boardgamefamily" id="5338" value="Comic Books: Marvel Universe" />
+  <link type="boardgamefamily" id="58605" value="Game: Marvel Champions – The Card Game" />
+  <link type="boardgamefamily" id="27646" value="Mechanism: Tableau Building" />
+  <link type="boardgamefamily" id="5666" value="Players: Games with Solitaire Rules" />
+  <link type="boardgamefamily" id="73724" value="Theme: Boss Battle" />
+  <link type="boardgamefamily" id="17935" value="Theme: Superheroes" />
+  <link type="boardgameexpansion" id="405724" value="Marvel Champions: The Card Game – Age of Apocalypse" />
+  <link type="boardgameexpansion" id="430260" value="Marvel Champions: The Card Game – Agents of S.H.I.E.L.D." />
+  <link type="boardgameexpansion" id="388330" value="Marvel Champions: The Card Game – Angel Hero Pack" />
+  <link type="boardgameexpansion" id="315981" value="Marvel Champions: The Card Game – Ant-Man Hero Pack" />
+  <link type="boardgameexpansion" id="438671" value="Marvel Champions: The Card Game – Black Panther Hero Pack" />
+  <link type="boardgameexpansion" id="299049" value="Marvel Champions: The Card Game – Black Widow Hero Pack" />
+  <link type="boardgameexpansion" id="289222" value="Marvel Champions: The Card Game – Captain America Hero Pack" />
+  <link type="boardgameexpansion" id="448997" value="Marvel Champions: The Card Game – Civil War" />
+  <link type="boardgameexpansion" id="365913" value="Marvel Champions: The Card Game – Cyclops Hero Pack" />
+  <link type="boardgameexpansion" id="398039" value="Marvel Champions: The Card Game – Deadpool Hero Pack" />
+  <link type="boardgameexpansion" id="300878" value="Marvel Champions: The Card Game – Doctor Strange Hero Pack" />
+  <link type="boardgameexpansion" id="333748" value="Marvel Champions: The Card Game – Drax Hero Pack" />
+  <link type="boardgameexpansion" id="479509" value="Marvel Champions: The Card Game – Elektra" />
+  <link type="boardgameexpansion" id="446592" value="Marvel Champions: The Card Game – Falcon Hero Pack" />
+  <link type="boardgameexpansion" id="469660" value="Marvel Champions: The Card Game – Fear No Evil Expansion" />
+  <link type="boardgameexpansion" id="372718" value="Marvel Champions: The Card Game – Gambit Hero Pack" />
+  <link type="boardgameexpansion" id="333154" value="Marvel Champions: The Card Game – Gamora Hero Pack" />
+  <link type="boardgameexpansion" id="463072" value="Marvel Champions: The Card Game – Hercules Hero Pack" />
+  <link type="boardgameexpansion" id="411367" value="Marvel Champions: The Card Game – Hero Pack Collection 1" />
+  <link type="boardgameexpansion" id="411368" value="Marvel Champions: The Card Game – Hero Pack Collection 2" />
+  <link type="boardgameexpansion" id="303708" value="Marvel Champions: The Card Game – Hulk Hero Pack" />
+  <link type="boardgameexpansion" id="413236" value="Marvel Champions: The Card Game – Iceman Hero Pack" />
+  <link type="boardgameexpansion" id="479510" value="Marvel Champions: The Card Game – Iron Fist" />
+  <link type="boardgameexpansion" id="357957" value="Marvel Champions: The Card Game – Ironheart Hero Pack" />
+  <link type="boardgameexpansion" id="473916" value="Marvel Champions: The Card Game – Jessica Jones Hero Pack" />
+  <link type="boardgameexpansion" id="417417" value="Marvel Champions: The Card Game – Jubilee Hero Pack" />
+  <link type="boardgameexpansion" id="316224" value="Marvel Champions: The Card Game – Kree Fanatic Modular Set" />
+  <link type="boardgameexpansion" id="473963" value="Marvel Champions: The Card Game – Luke Cage Hero Pack" />
+  <link type="boardgameexpansion" id="426008" value="Marvel Champions: The Card Game – Magneto Hero Pack" />
+  <link type="boardgameexpansion" id="368736" value="Marvel Champions: The Card Game – MojoMania Scenario Pack" />
+  <link type="boardgameexpansion" id="291432" value="Marvel Champions: The Card Game – Ms. Marvel Hero Pack" />
+  <link type="boardgameexpansion" id="363709" value="Marvel Champions: The Card Game – Mutant Genesis" />
+  <link type="boardgameexpansion" id="340900" value="Marvel Champions: The Card Game – Nebula Hero Pack" />
+  <link type="boardgameexpansion" id="383818" value="Marvel Champions: The Card Game – NeXt Evolution" />
+  <link type="boardgameexpansion" id="422976" value="Marvel Champions: The Card Game – Nightcrawler Hero Pack" />
+  <link type="boardgameexpansion" id="356075" value="Marvel Champions: The Card Game – Nova Hero Pack" />
+  <link type="boardgameexpansion" id="366645" value="Marvel Champions: The Card Game – Phoenix Hero Pack" />
+  <link type="boardgameexpansion" id="386959" value="Marvel Champions: The Card Game – Psylocke Hero Pack" />
+  <link type="boardgameexpansion" id="316694" value="Marvel Champions: The Card Game – Quicksilver Hero Pack" />
+  <link type="boardgameexpansion" id="374986" value="Marvel Champions: The Card Game – Rogue Hero Pack" />
+  <link type="boardgameexpansion" id="316695" value="Marvel Champions: The Card Game – Scarlet Witch Hero Pack" />
+  <link type="boardgameexpansion" id="477376" value="Marvel Champions: The Card Game – Shadowland Scenario Pack" />
+  <link type="boardgameexpansion" id="439508" value="Marvel Champions: The Card Game – Silk Hero Pack" />
+  <link type="boardgameexpansion" id="347813" value="Marvel Champions: The Card Game – Sinister Motives" />
+  <link type="boardgameexpansion" id="361485" value="Marvel Champions: The Card Game – SP//dr Hero Pack" />
+  <link type="boardgameexpansion" id="360060" value="Marvel Champions: The Card Game – Spider-Ham Hero Pack" />
+  <link type="boardgameexpansion" id="330615" value="Marvel Champions: The Card Game – Star-Lord Hero Pack" />
+  <link type="boardgameexpansion" id="370237" value="Marvel Champions: The Card Game – Storm Hero Pack" />
+  <link type="boardgameexpansion" id="453128" value="Marvel Champions: The Card Game – Synthezoid Smackdown Scenario Pack" />
+  <link type="boardgameexpansion" id="315896" value="Marvel Champions: The Card Game – The Galaxy's Most Wanted" />
+  <link type="boardgameexpansion" id="288794" value="Marvel Champions: The Card Game – The Green Goblin Scenario Pack" />
+  <link type="boardgameexpansion" id="343017" value="Marvel Champions: The Card Game – The Hood Scenario Pack" />
+  <link type="boardgameexpansion" id="339711" value="Marvel Champions: The Card Game – The Mad Titan's Shadow" />
+  <link type="boardgameexpansion" id="314028" value="Marvel Champions: The Card Game – The Once and Future Kang Scenario Pack" />
+  <link type="boardgameexpansion" id="306430" value="Marvel Champions: The Card Game – The Rise of Red Skull" />
+  <link type="boardgameexpansion" id="347812" value="Marvel Champions: The Card Game – The Vision Hero Pack" />
+  <link type="boardgameexpansion" id="294306" value="Marvel Champions: The Card Game – The Wrecking Crew Scenario Pack" />
+  <link type="boardgameexpansion" id="295782" value="Marvel Champions: The Card Game – Thor Hero Pack" />
+  <link type="boardgameexpansion" id="447650" value="Marvel Champions: The Card Game – Trickster Takeover Scenario Pack" />
+  <link type="boardgameexpansion" id="345587" value="Marvel Champions: The Card Game – Valkyrie Hero Pack" />
+  <link type="boardgameexpansion" id="335739" value="Marvel Champions: The Card Game – Venom Hero Pack" />
+  <link type="boardgameexpansion" id="342671" value="Marvel Champions: The Card Game – War Machine Hero Pack" />
+  <link type="boardgameexpansion" id="316696" value="Marvel Champions: The Card Game – Wasp Hero Pack" />
+  <link type="boardgameexpansion" id="446593" value="Marvel Champions: The Card Game – Winter Soldier Hero Pack" />
+  <link type="boardgameexpansion" id="369039" value="Marvel Champions: The Card Game – Wolverine Hero Pack" />
+  <link type="boardgameexpansion" id="463073" value="Marvel Champions: The Card Game – Wonder Man Hero Pack" />
+  <link type="boardgameexpansion" id="391675" value="Marvel Champions: The Card Game – X-23 Hero Pack" />
+  <link type="boardgameaccessory" id="334738" value="Marvel Champions: The Card Game – reDrewno Insert" />
+  <link type="boardgameaccessory" id="367230" value="Arkham Edge Laserox Organizer" />
+  <link type="boardgameaccessory" id="363007" value="Marvel Champions: GeekMod Box &amp; Insert" />
+  <link type="boardgameaccessory" id="308580" value="Marvel Champions: The Card Game – 1-4 Player Game Mat" />
+  <link type="boardgameaccessory" id="360155" value="Marvel Champions: The Card Game – 2020 First Story Kit" />
+  <link type="boardgameaccessory" id="360154" value="Marvel Champions: The Card Game – 2020 Open Play Kit: Season 1" />
+  <link type="boardgameaccessory" id="360157" value="Marvel Champions: The Card Game – 2021 Open Play Kit: Season 2" />
+  <link type="boardgameaccessory" id="386534" value="Marvel Champions: The Card Game – Board Bento Organizer" />
+  <link type="boardgameaccessory" id="306371" value="Marvel Champions: The Card Game – Broken Token Organizer" />
+  <link type="boardgameaccessory" id="360159" value="Marvel Champions: The Card Game – Fall 2021 Promos" />
+  <link type="boardgameaccessory" id="310079" value="Marvel Champions: The Card Game – Folded Space Insert" />
+  <link type="boardgameaccessory" id="413701" value="Marvel Champions: The Card Game – Gamegenic Art Sleeves" />
+  <link type="boardgameaccessory" id="423431" value="Marvel Champions: The Card Game – Gamegenic Prime Game Mat" />
+  <link type="boardgameaccessory" id="299546" value="Marvel Champions: The Card Game – Gen Con Alternate Art Promos" />
+  <link type="boardgameaccessory" id="306130" value="Marvel Champions: The Card Game – Laserox Champions Chest" />
+  <link type="boardgameaccessory" id="295292" value="Marvel Champions: The Card Game – Launch Kit Alternate Art Promos" />
+  <link type="boardgameaccessory" id="458307" value="Marvel Champions: The Card Game – Mutant Genesis Organized Play Kit" />
+  <link type="boardgameaccessory" id="458308" value="Marvel Champions: The Card Game – Next Evolution Organized Play Kit" />
+  <link type="boardgameaccessory" id="314737" value="Marvel Champions: The Card Game – Single Player Mat" />
+  <link type="boardgameaccessory" id="440120" value="Marvel Champions: The Card Game – The GiftForge Insert" />
+  <link type="boardgameaccessory" id="365820" value="Marvel Champions: The Card Game – Tower Rex Organizer" />
+  <link type="boardgameaccessory" id="440121" value="Marvel Champions: The Card Game expansions – The GiftForge Insert" />
+  <link type="boardgamedesigner" id="119800" value="Michael Boggs" />
+  <link type="boardgamedesigner" id="11655" value="Nate French" />
+  <link type="boardgamedesigner" id="69895" value="Caleb Grace" />
+  <link type="boardgamepublisher" id="17" value="Fantasy Flight Games" />
+  <link type="boardgamepublisher" id="23043" value="ADC Blackfire Entertainment" />
+  <link type="boardgamepublisher" id="32866" value="Kilogames" />
+  <link type="boardgamepublisher" id="8291" value="Korea Boardgames" />
+  <link type="boardgamepublisher" id="32395" value="NeoTroy Games" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="28605" />
+      <average value="8.10464" />
+      <bayesaverage value="7.78909" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="51" bayesaverage="7.78909" />
+        <rank type="family" id="4667" name="cgs" friendlyname="Customizable Rank" value="4" bayesaverage="7.90288" />
+      </ranks>
+      <stddev value="1.47393" />
+      <median value="0" />
+      <owned value="49617" />
+      <trading value="627" />
+      <wanting value="551" />
+      <wishing value="6698" />
+      <numcomments value="3894" />
+      <numweights value="902" />
+      <averageweight value="2.9701" />
+    </ratings>
+  </statistics>
+</item>

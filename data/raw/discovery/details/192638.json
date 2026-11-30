@@ -1,0 +1,37 @@
+{
+  "id": 192638,
+  "name": "Multiuniversum",
+  "description": "You&rsquo;re part of a team of brilliant scientists working on the super secret lab: CERN. While experimenting with teletransportation your team came across a wonderful discovery: portals to new dimensions!\n\nJust imagine! Once a portal is open a whole new magical dimension is suddenly very close. All you need to do is take one step forward and you're there.\n\nThe problem is... The crazy wild creatures from those other dimensions can now walk in.\n\nOh no.\n\nClose the portals NOW!\n\nMultiuniversum is a card game puzzle in which players use actions on their cards to do research, move between 5 modules of the Hadron Collider, preparing tools so they can close portals to alternative realities.\n\nEach player has 3 cards on hand and 3 actions to make during their turn. Using these cards players can:\n\n     do research (draw 2 cards)\n     prepare a tool\n     move to any machine module\n     close portal\n     use module ability\n\n\nWhen the player closes a portal they get a sample from this universe (allows player to get bonus points) and knowledge points - described on card.\n\nEach 5 modules open 5 portals. The game ends immediately when three portals piles have run out. The scientist who got the most knowledge points receive a Nobel prize and wins the game.\n\n",
+  "year": 2016,
+  "complexity": 1.8864,
+  "players": "1-5",
+  "bgg_rating": 6.50181,
+  "bayes_average": 5.87957,
+  "play_time": "20-40 min",
+  "min_age": 12,
+  "designer": "Manuel Correia",
+  "publisher": "Board&Dice, Boom Boom Games, Grey Fox Games, Last Level",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/eatXdaDkITjRMFipB_iHmQ__small/img/x3Y3EYbgDDZDTQ_ylXGMnF-HeTs=/fit-in/200x150/filters:strip_icc()/pic4167532.png",
+  "image": "https://cf.geekdo-images.com/eatXdaDkITjRMFipB_iHmQ__original/img/27hZHdzUJNztQSVFbP7HX3IJ4qw=/0x0/filters:format(png)/pic4167532.png",
+  "categories": [
+    "Card Game",
+    "Science Fiction"
+  ],
+  "mechanics": [
+    "Hand Management",
+    "Open Drafting",
+    "Pick-up and Deliver",
+    "Point to Point Movement",
+    "Set Collection"
+  ],
+  "reimplements": [
+    125833
+  ],
+  "reimplemented_by": [],
+  "num_ratings": 1569,
+  "owned": 3183,
+  "wishing": 222,
+  "trading": 149,
+  "wanting": 27
+}

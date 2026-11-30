@@ -1,0 +1,38 @@
+{
+  "id": 189932,
+  "name": "Tyrants of the Underdark",
+  "description": "Tyrants of the Underdark is a territory control game with a deck-building element.\n\nEach player leads a house of Drow in a section of the Underdark below the Sword Coast. The Drow house is represented by a deck of cards, with each card being a minion in that player's deck. Each minion belongs to one of five aspects of Drow society, and those aspects correspond to different strategies in the game, e.g., malice minions excel at assassinating opponents' troops, while ambition minions are best at recruiting additional minions and promoting minions to your \"inner circle\", which is a special zone that increases their value at the end of the game.\n\nWhen you set up the game, you create an 80-card deck by shuffling two 40-card half-decks together, with the half-decks being Drow, Dragons, Demons, and Elementals.\n\nA central marketplace has new minions that can be recruited through influence, one of two resources in the game; purchased cards are placed in your discard pile, then shuffled together with other cards in your deck when needed. The other resource is power, which allows you to place troops on the game board, expand your forces across the map of the Underdark, manipulate happenings in the city, and assassinate enemy troops.\n\nPlayers gain points by controlling sites, recruiting valuable minions, promoting minions to your inner circle, and assassinating troops, and whoever ends the game with the most points wins.\n\n",
+  "year": 2016,
+  "complexity": 2.564,
+  "players": "2-4",
+  "bgg_rating": 7.90976,
+  "bayes_average": 7.4182,
+  "play_time": "60 min",
+  "min_age": 14,
+  "designer": "Peter Lee, Rodney Thompson, Andrew Veen",
+  "publisher": "Gale Force Nine, LLC, Heidelberger Spieleverlag, Kronos Games (Krogam), Wizards of the Coast",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/F58jczp5xk9CYFimrytXaw__small/img/X2ur4XNMdPRURbaziJ8nQmioNGE=/fit-in/200x150/filters:strip_icc()/pic2801874.jpg",
+  "image": "https://cf.geekdo-images.com/F58jczp5xk9CYFimrytXaw__original/img/m0S3T9_YWM7VvTW1c3pl4tBiu2c=/0x0/filters:format(jpeg)/pic2801874.jpg",
+  "categories": [
+    "Fantasy",
+    "Fighting"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Connections",
+    "Deck, Bag, and Pool Building",
+    "Delayed Purchase",
+    "Open Drafting",
+    "Take That",
+    "Variable Set-up",
+    "Zone of Control"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 11100,
+  "owned": 12365,
+  "wishing": 3764,
+  "trading": 108,
+  "wanting": 490
+}

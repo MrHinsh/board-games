@@ -1,0 +1,39 @@
+{
+  "id": 133473,
+  "name": "Sushi Go!",
+  "description": "In the super-fast sushi card game Sushi Go!, you are eating at a sushi restaurant and trying to grab the best combination of sushi dishes as they whiz by. Score points for collecting the most sushi rolls or making a full set of sashimi. Dip your favorite nigiri in wasabi to triple its value! And once you've eaten it all, finish your meal with all the pudding you've got! But be careful which sushi you allow your friends to take; it might be just what they need to beat you!\n\nSushi Go! takes the card-drafting mechanism of Fairy Tale and 7 Wonders and distills it into a twenty-minute game that anyone can play. The dynamics of \"draft and pass\" are brought to the fore, while keeping the rules to a minimum. As you see the first few hands of cards, you must quickly assess the make-up of the round and decide which type of sushi you'll go for. Then, each turn you'll need to weigh which cards to keep and which to pass on. The different scoring combinations allow for some clever plays and nasty blocks. Round to round, you must also keep your eye on the goal of having the most pudding cards at the end of the game!\n\n",
+  "year": 2013,
+  "complexity": 1.1618,
+  "players": "2-5",
+  "bgg_rating": 6.97584,
+  "bayes_average": 6.86353,
+  "play_time": "15 min",
+  "min_age": 8,
+  "designer": "Phil Walker-Harding",
+  "publisher": "Adventureland Games, Gamewright, 64 Ounce Games, ADC Blackfire Entertainment, asmodee, AURUM, Inc., Boardgame Space, Brain Games, Broadway Toys LTD, Cocktail Games, Devir, Feelindigo, FoxMind Israel, Gameland 游戏大陆, Hemz Universal Games Co. Ltd., Kaissa Chess & Games, Kanga Games, Lautapelit.fi, Lifestyle Boardgames Ltd, MIPL, NeoTroy Games, Rebel Sp. z o.o., Reflexshop, uplay.it edizioni, White Goblin Games, Zoch Verlag",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/Fn3PSPZVxa3YurlorITQ1Q__small/img/6XF493O0tSyLyZP5ArlcZrOTMXQ=/fit-in/200x150/filters:strip_icc()/pic1900075.jpg",
+  "image": "https://cf.geekdo-images.com/Fn3PSPZVxa3YurlorITQ1Q__original/img/5vRsn2TT9eJmq27i9HtLWKpB_xs=/0x0/filters:format(jpeg)/pic1900075.jpg",
+  "categories": [
+    "Card Game",
+    "Party Game"
+  ],
+  "mechanics": [
+    "Closed Drafting",
+    "End Game Bonuses",
+    "Hand Management",
+    "Score-and-Reset Game",
+    "Set Collection",
+    "Simultaneous Action Selection"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    192291,
+    271869
+  ],
+  "num_ratings": 53587,
+  "owned": 100808,
+  "wishing": 3314,
+  "trading": 1295,
+  "wanting": 182
+}

@@ -1,0 +1,42 @@
+{
+  "id": 307002,
+  "name": "Regicide",
+  "description": "Regicide is a cooperative, fantasy card game for 1 to 4 players, played using a standard deck of cards.\n\nPlayers work together to defeat 12 powerful enemies. On their turn a player plays a card to the table to attack the enemy and once enough damage is dealt, the enemy is defeated. The players win when the last King is defeated. But beware! Each turn the enemy strikes back. Players will discard cards to satisfy the damage and if they can't discard enough, everyone loses.\n\nRich with tactical decisions and a deep heuristic tree, Regicide is a huge challenge for anyone who is brave enough to take it on.\n\n&mdash;description from the designer\n\nFor a dice-based, typo-inspired, April 1st-announced game from the same designers, try Regidice!\n\n",
+  "year": 2020,
+  "complexity": 1.9835,
+  "players": "1-4",
+  "bgg_rating": 7.38884,
+  "bayes_average": 6.97213,
+  "play_time": "10-30 min",
+  "min_age": 10,
+  "designer": "Paul Abrahams, Luke Badger, Andy Richdale",
+  "publisher": "Badgers from Mars, BoardM Factory, Devir, Gameplay Publishing ApS, Hobby Japan, IELLO",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/C9U2E51tkzLljewFEGQ74g__small/img/4KV3wj3NiJDgGTh3zmW0_8Ph3Zc=/fit-in/200x150/filters:strip_icc()/pic5837347.jpg",
+  "image": "https://cf.geekdo-images.com/C9U2E51tkzLljewFEGQ74g__original/img/Q-a5lAydzhwNLLhy8n326tlxuYE=/0x0/filters:format(jpeg)/pic5837347.jpg",
+  "categories": [
+    "Card Game",
+    "Fantasy",
+    "Fighting"
+  ],
+  "mechanics": [
+    "Card Play Conflict Resolution",
+    "Communication Limits",
+    "Cooperative Game",
+    "Hand Management",
+    "Solo / Solitaire Game",
+    "Sudden Death Ending",
+    "Variable Set-up"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    412963,
+    460930,
+    350604
+  ],
+  "num_ratings": 9842,
+  "owned": 17453,
+  "wishing": 3092,
+  "trading": 118,
+  "wanting": 252
+}

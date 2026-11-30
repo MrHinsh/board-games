@@ -1,0 +1,34 @@
+{
+  "id": 207062,
+  "name": "Dungeons & Dragons: Rock Paper Wizard",
+  "description": "In Dungeons & Dragons: Rock Paper Wizard, the dragon has been slain, leaving behind a treasure over which to fight, and the players are wizards who are fighting to claim the most gold from the dragon's pile.\n\nThe players have a shared \"spellbook\" of cards depicting various well-known D&D spells, and each card shows a unique hand gesture that the player must make to cast, while pointing at another player as the target of the spell. All players choose their spells simultaneously, and the spells can move the wizards closer or farther away from the treasure or affect the game state in other ways as well. It's a game of second-guessing, satisfying successes, and agonizing reversals as each spell cast potentially affects the outcomes of the following ones!\n\nThe first player to grab 25 gold pieces from the hoard wins.\n\n",
+  "year": 2016,
+  "complexity": 1.3226,
+  "players": "3-6",
+  "bgg_rating": 6.51427,
+  "bayes_average": 5.90695,
+  "play_time": "30 min",
+  "min_age": 14,
+  "designer": "Josh Cappel, Jay Cormier, Sen-Foong Lim",
+  "publisher": "WizKids (I), Broadway Toys LTD, Ghenos Games, Liam Games, Origames, SD Games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/f4semdquq7V6NkVs4cJCnw__small/img/bCMtSdozEKhfmeBqy_sF2ldxYKs=/fit-in/200x150/filters:strip_icc()/pic3148756.png",
+  "image": "https://cf.geekdo-images.com/f4semdquq7V6NkVs4cJCnw__original/img/_UpUt8_BFm8kXoARD1GIsv5xiyg=/0x0/filters:format(png)/pic3148756.png",
+  "categories": [
+    "Fantasy"
+  ],
+  "mechanics": [
+    "Simultaneous Action Selection",
+    "Take That"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    359827,
+    298190
+  ],
+  "num_ratings": 1735,
+  "owned": 3995,
+  "wishing": 361,
+  "trading": 87,
+  "wanting": 34
+}

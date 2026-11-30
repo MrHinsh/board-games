@@ -1,0 +1,38 @@
+{
+  "id": 4396,
+  "name": "Odin's Ravens",
+  "description": "Each morning, Odin sends the ravens Hugin and Munin to race over the world of Midgard and report back what they have seen. The first to return wins Odin's favor, but any cunning corvid has a few tricks in store, and these are the two most brilliant birds in Middle Earth.\n\nIn this two-player card game Odin's Ravens, two ravens race across separate tracks, the tracks comprising domino-style landscape cards that feature different types of land. Each player has their own deck of cards, which they use to match the land type in front of their raven in order to advance the raven toward the end of the flight path. Odin (Loki in Osprey Edition) cards allow a player to take special actions, such as rearranging the track of landscape cards or impeding the other player's raven.\n\nIn this first edition of Odin's Ravens, each player can create a personal auxiliary stack during play, playing cards from the hand now to set up plays in the future. The game lasts multiple rounds, with a round ending when a raven reaches the end of the flight path; that raven's player scores points equal to the distance separating the two ravens. There is also an Odin token that can slow down whichever raven it is in front of.  In addition, whoever has played more cards to the \"Magic Way\" during the round &ndash; a separate playing area in which players may play a particular type of card &ndash; wins three points. Once a player has accumulated twelve or more points, that player wins.\n\nThe Odin's Ravens (Second Edition) transforms the game into a single race across a longer landscape, with players drawing a limited number of cards each turn from either the Loki deck or the land deck and playing as many cards as they desire. Whoever reaches the end of the world first wins.\n\n",
+  "year": 2002,
+  "complexity": 1.6793,
+  "players": "2",
+  "bgg_rating": 6.64602,
+  "bayes_average": 6.19124,
+  "play_time": "30 min",
+  "min_age": 10,
+  "designer": "Thorsten Gimmler",
+  "publisher": "KOSMOS, Rio Grande Games, Tilsit",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/MMK-RVCagTxcGpwtn88akQ__small/img/7wywkrIGZiL145isAYAeSXz97Z0=/fit-in/200x150/filters:strip_icc()/pic63287.jpg",
+  "image": "https://cf.geekdo-images.com/MMK-RVCagTxcGpwtn88akQ__original/img/duUbJ5XMSzIW3OMSQlPHnDEpCJw=/0x0/filters:format(jpeg)/pic63287.jpg",
+  "categories": [
+    "Animals",
+    "Card Game",
+    "Mythology"
+  ],
+  "mechanics": [
+    "Hand Management",
+    "Map Addition",
+    "Race",
+    "Score-and-Reset Game",
+    "Track Movement"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    192074
+  ],
+  "num_ratings": 3972,
+  "owned": 5491,
+  "wishing": 822,
+  "trading": 190,
+  "wanting": 208
+}

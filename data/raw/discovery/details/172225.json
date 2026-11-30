@@ -1,0 +1,48 @@
+{
+  "id": 172225,
+  "name": "Exploding Kittens",
+  "description": "Exploding Kittens is a kitty-powered version of Russian Roulette. Players take turns drawing cards until someone draws an exploding kitten and loses the game. The deck is made up of cards that let you avoid exploding by peeking at cards before you draw, forcing your opponent to draw multiple cards, or shuffling the deck.\n\nThe game gets more and more intense with each card you draw because fewer cards left in the deck means a greater chance of drawing the kitten and exploding in a fiery ball of feline hyperbole.\n\n",
+  "year": 2015,
+  "complexity": 1.0786,
+  "players": "2-5",
+  "bgg_rating": 6.06914,
+  "bayes_average": 5.88513,
+  "play_time": "15 min",
+  "min_age": 7,
+  "designer": "Matthew Inman, Elan Lee, Shane Small",
+  "publisher": "Ad Magic, Inc. (AdMagic Games), Exploding Kittens, (Self-Published), ADC Blackfire Entertainment, Angry Lion Games, asmodee, Blackfire Games, Boardgame Space, CoolPlay, Da Vinci Board Game, Galápagos Jogos, Gémklub, GoKids 玩樂小子, HaKubia, Hobby Japan, Hobby World, KADABRA, Kaissa Chess & Games, Popcorn Games, Rebel Sp. z o.o., Rozum, Siam Board Games, Super Impulse",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/N8bL53-pRU7zaXDTrEaYrw__small/img/3tH4pIc1Udzkd0tXc6MgVQ59BC0=/fit-in/200x150/filters:strip_icc()/pic2691976.png",
+  "image": "https://cf.geekdo-images.com/N8bL53-pRU7zaXDTrEaYrw__original/img/0ciN1VZYifUd0qIDO0e8cGXmiss=/0x0/filters:format(png)/pic2691976.png",
+  "categories": [
+    "Animals",
+    "Card Game",
+    "Comic Book / Strip",
+    "Humor"
+  ],
+  "mechanics": [
+    "Hand Management",
+    "Hot Potato",
+    "Player Elimination",
+    "Push Your Luck",
+    "Set Collection",
+    "Take That"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    383201,
+    476165,
+    435944,
+    395906,
+    430593,
+    246398,
+    256804,
+    343282,
+    341164
+  ],
+  "num_ratings": 43156,
+  "owned": 97179,
+  "wishing": 1794,
+  "trading": 1250,
+  "wanting": 80
+}

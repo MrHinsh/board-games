@@ -1,0 +1,47 @@
+{
+  "id": 281258,
+  "name": "Sub Terra II: Inferno's Edge",
+  "description": "Sub Terra II: Inferno's Edge is a cooperative adventure board game. You and up to five friends must explore a tile-based volcano temple to steal a legendary artifact.  To get it, you must find the path to the inner sanctum, unlock the secrets within, then escape the way you came.\n\nThis is a dangerous place. You'll need to work as a team to avoid deadly traps, brave scorching lava and defeat the temple's mysterious guardians. Stick together to share your skills, or split up to cover more ground. But beware - the volcano stirs beneath you, and you're running out of time...\n\nIn Sub Terra II: Inferno's Edge, players will be progressively revealing new tiles, forming the board, mapping the volcanic temple from its sunlit entrance to its fiery core. As players explore through the temple, they will have to overcome obstacles, avoid hazardous terrain, and face the ferocious guardians of the 'artifact'. On each player's turn, after taking their actions, a random hazard will activate, making careful planning of actions essential to survival.\n\nPlayers must collectively locate and obtain 3 'keys', mysterious objects that are needed to gain entry to the chamber containing the legendary artifact. Your adventures must be quick, though, as the volcano stirs and as the game progresses you get closer to the volcano erupting, flipping tiles to completely inhospitable lava flows that will chase the adventurers from the cave.\n\n&mdash;description from the publisher\n\n",
+  "year": 2023,
+  "complexity": 2.1562,
+  "players": "1-6",
+  "bgg_rating": 7.47101,
+  "bayes_average": 6.13927,
+  "play_time": "45-75 min",
+  "min_age": 10,
+  "designer": "Tim Pinder",
+  "publisher": "Inside the Box Board Games LLP (ITB), Naylor Games, Nuts! Publishing, Schwerkraft-Verlag, Second Gate Games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/IPMyu6Yj1j-fuQt0hgHINw__small/img/u1T6wKdSvBjUYzgZm9wAL1Zrj5M=/fit-in/200x150/filters:strip_icc()/pic4933104.jpg",
+  "image": "https://cf.geekdo-images.com/IPMyu6Yj1j-fuQt0hgHINw__original/img/EJf4Ogge9qYHFLGzxcAAYTkGFhU=/0x0/filters:format(jpeg)/pic4933104.jpg",
+  "categories": [
+    "Adventure",
+    "Dice",
+    "Exploration",
+    "Fantasy",
+    "Horror",
+    "Mythology"
+  ],
+  "mechanics": [
+    "Action Points",
+    "Cooperative Game",
+    "Dice Rolling",
+    "Grid Movement",
+    "Map Addition",
+    "Modular Board",
+    "Network and Route Building",
+    "Pick-up and Deliver",
+    "Solo / Solitaire Game",
+    "Tile Placement",
+    "Variable Player Powers"
+  ],
+  "reimplements": [
+    204472
+  ],
+  "reimplemented_by": [],
+  "num_ratings": 1282,
+  "owned": 3026,
+  "wishing": 885,
+  "trading": 48,
+  "wanting": 110
+}

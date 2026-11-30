@@ -1,0 +1,39 @@
+{
+  "id": 173090,
+  "name": "The Game",
+  "description": "Players in The Game try to discard all 98 cards in the deck onto four discard piles in order to win, but they need to do so in the right ways.\n\nEach player starts with 6-8 cards in their hand depending on the number of players, and four discard pile prompt cards are on the table: two showing \"1\" and an up arrow and two showing \"100\" and a down arrow. On a turn, a player must discard at least two cards from their hand onto one or more discard piles, with cards on the 1 piles being placed in ascending order and cards on the 100 piles being placed in descending order. One tricky aspect of the game is that you can play a card exactly 10 higher/lower than the top card of a discard pile even when you would normally have to play in a descending/ascending order, e.g., if a 100 discard pile is topped with an 87, you can play any card lower than 87 or you can play the 97.\n\nAfter a player finishes their turn, they refill their hand from the deck. During play, players cannot reveal exact numbers in their hands, but they can warn others not to play on certain discard piles or otherwise make play suggestions.\n\nOnce the deck is emptied, players are required only to play at least one card on a turn. If you play all 98 cards, you win! If you get good, the rules suggest that you play at least three cards a turn to increase the challenge.\n\n",
+  "year": 2015,
+  "complexity": 1.238,
+  "players": "1-5",
+  "bgg_rating": 6.71179,
+  "bayes_average": 6.4995,
+  "play_time": "20 min",
+  "min_age": 8,
+  "designer": "Steffen Benndorf",
+  "publisher": "Nürnberger-Spielkarten-Verlag, Pandasaurus Games, Arclight Games, DV Games, FoxGames, Fractal Juegos, Galápagos Jogos, Game Factory, IDW Games, MINDOK, Morapiaf, Oya, Popcorn Games, Pravi Junak, Swan Panasia Co., Ltd., Vennerød Forlag AS, White Goblin Games, YellowBOX",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/g4pn1ieUKfIhERl5Ym6joQ__small/img/IRLfNA-yFg0etLOeNFp7QKFsea4=/fit-in/200x150/filters:strip_icc()/pic4203279.png",
+  "image": "https://cf.geekdo-images.com/g4pn1ieUKfIhERl5Ym6joQ__original/img/ZcwvBXraym0wfre1sm9t1d44BBA=/0x0/filters:format(png)/pic4203279.png",
+  "categories": [
+    "Card Game",
+    "Number"
+  ],
+  "mechanics": [
+    "Communication Limits",
+    "Cooperative Game",
+    "Hand Management",
+    "Solo / Solitaire Game"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    345283,
+    209325,
+    236461,
+    296512
+  ],
+  "num_ratings": 14163,
+  "owned": 26383,
+  "wishing": 1275,
+  "trading": 386,
+  "wanting": 83
+}

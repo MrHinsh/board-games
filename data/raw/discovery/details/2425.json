@@ -1,0 +1,50 @@
+{
+  "id": 2425,
+  "name": "Battleship",
+  "description": "Battleship was originally a pencil-and-paper public domain game known by different names, but Milton Bradley made it into the well known board game in 1967.  The pencil and paper grids were changed to plastic grids with holes that could hold plastic pegs used to record the guesses.\n\nEach player deploys his ships (of lengths varying from 2 to 5 squares) secretly on a square grid.  Then each player shoots at the other's grid by calling a location.  The defender responds by \"Hit!\" or \"Miss!\".  You try to deduce where the enemy ships are and sink them.  First to do so wins.\n\nThe Salvo variant listed in the rules allows each player to call out from 1 to 5 shots at a time depending on the amount of ships the player has left (IE: players each start off with 5 ships, so they start off with 5 shots.  As ships are sunk, the players gets fewer shots).  This version of the game is closer to the original pencil-and-paper public domain game.  Many versions of the pencil-and-paper game have different amounts of shots based on the ship (IE: Battleship: 5 shots. Destroyer: 3 Shots, Etc.).\n\n",
+  "year": 1931,
+  "complexity": 1.1987,
+  "players": "2",
+  "bgg_rating": 4.76828,
+  "bayes_average": 4.81109,
+  "play_time": "30 min",
+  "min_age": 8,
+  "designer": "Clifford Von Wickler",
+  "publisher": "(Unknown), 3M, Action Games and Toys Ltd, AG Müller (AGMüller), Alexander, Alga, The American Belt Company, Aristoplay, ASS Altenburger Spielkarten, BCF, Berliner Spielkarten, Bookmark Verlag, Brimtoy, Carlit, CBN Razor Company AB, CEFA (Celulosa Fabril S. A.), Chad Valley Co Ltd., CHH Games, Clementoni, Dal Negro, danspil, Dourios, Edition Michael Fischer GmbH (EMF Verlag), Enigma (Bergsala Enigma), Exclusive Toy Corp., Falomir Juegos, Fratelli Fabbri Editori  (Fabbri Editore), Games International BV, Gegu Spielwaren GmbH, Gherzi, Goldmerk, El Greco, Grow Jogos e Brinquedos, Guau, Hasbro, Heathside Trading Ltd, HEMA, House of Games, House of Marbles, Ideal, Inovac Rima SA, Invicta Games, John W. Hill & Co., Jouets Mont-Blanc, Kaywood Corp., King International, Klee, Korea Boardgames, Lakeside, Magic Box Int., Maple Toys, Marc Piqué Reg., Max Dähnert & Söhne, MB Giochi, MB Jeux, MB Juegos, MB Spellen, MB Spiele, Merit, Milton Bradley, Montitoys, Moscow Toy Factory, Mulder, Nilco S.A., Noris Spiele, Novedades Montecarlo, Nu-Bef, Pais e Filhos, Palet spil, Papita, Parker Brothers, Paul Lamond Games Ltd, Pavilion, Peri Spiele, Peter Pan Playthings, Piatnik, Playkar, PlayMonster, Poptoy, The Purple Cow, Ruibal Hermanos S.A., Saitek, Sala, Schmidt Spiele, Selecta Spielzeug, Smethport Specialty Co., Spear's Games, Starex Novelty Company Inc., Stellar Games, Super Impulse, Tactic, Tesco, Top That! Publishing PLC, Toy Place, ToyCo, Transogram, Trixy Games, Unikatoy, Vilpa, Whitman, Wilco Publishing, Winning Solutions (WS Game Company), ΕΠΑ (EPA), Ο.Β.Ε.Π.Κ.",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/oWcB33sfig9QF_KBEv7iLQ__small/img/qczOMhLMAddodKHspHSXyYqZ578=/fit-in/200x150/filters:strip_icc()/pic2439783.png",
+  "image": "https://cf.geekdo-images.com/oWcB33sfig9QF_KBEv7iLQ__original/img/retN48ZHxCC5YaECdlWjRdWHPGs=/0x0/filters:format(png)/pic2439783.png",
+  "categories": [
+    "Children's Game",
+    "Nautical",
+    "Wargame"
+  ],
+  "mechanics": [
+    "Deduction",
+    "Paper-and-Pencil",
+    "Secret Unit Deployment"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    24009,
+    400406,
+    300379,
+    327900,
+    309094,
+    448318,
+    6725,
+    40851,
+    320831,
+    462738,
+    4122,
+    6837,
+    4781,
+    16067,
+    65629
+  ],
+  "num_ratings": 12514,
+  "owned": 22114,
+  "wishing": 239,
+  "trading": 259,
+  "wanting": 18
+}

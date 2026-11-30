@@ -1,0 +1,35 @@
+{
+  "id": 253284,
+  "name": "Ticket to Ride: New York",
+  "description": "Ticket to Ride: New York features the familiar gameplay from the Ticket to Ride game series &mdash; collect cards, claim routes, draw tickets &mdash; but on a scaled-down map of Manhattan that allows you to complete a game in no more than 15 minutes.\n\nEach player starts with a supply of 15 taxis, two transportation cards in hand, and one or two destination tickets that show locations in Manhattan (and Brooklyn). On a turn, you either draw two transportation cards from the deck or the display of five face-up cards (or you take one face-up taxi, which counts as all six colors in the game); or you claim a route on the board by discarding cards that match the color of the route being claimed (with any set of cards allowing you to claim a gray route); or you draw two destination tickets and keep at least one of them.\n\nPlayers take turns until someone has no more than two taxis in their supply, then each player takes one final turn, including the player who triggered the end of the game. Players then sum their points, scoring points for the routes that they've claimed during the game, the destination tickets that they've completed (by connecting the two locations on a ticket by a continuous line of their taxis), and the tourist attractions that they've reached with their taxis. You lose points for any uncompleted destination tickets, then whoever has the high score wins!\n\n",
+  "year": 2018,
+  "complexity": 1.2681,
+  "players": "2-4",
+  "bgg_rating": 6.87867,
+  "bayes_average": 6.52372,
+  "play_time": "10-15 min",
+  "min_age": 8,
+  "designer": "Alan R. Moon",
+  "publisher": "Days of Wonder, ADC Blackfire Entertainment, Asterion Press, Edge Entertainment, Galápagos Jogos, Gémklub, Hobby Japan, Korea Boardgames, Rebel Sp. z o.o., Siam Board Games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/v0YHI6x4g8dJdtSqaxMdiA__small/img/wqM16CzK9QcarS8s6X6iAxvFe3Q=/fit-in/200x150/filters:strip_icc()/pic4132194.jpg",
+  "image": "https://cf.geekdo-images.com/v0YHI6x4g8dJdtSqaxMdiA__original/img/U0g-dhZFasfDloAJDxP1NT5ruDI=/0x0/filters:format(jpeg)/pic4132194.jpg",
+  "categories": [
+    "Trains"
+  ],
+  "mechanics": [
+    "Hand Management",
+    "Network and Route Building",
+    "Open Drafting",
+    "Set Collection"
+  ],
+  "reimplements": [
+    9209
+  ],
+  "reimplemented_by": [],
+  "num_ratings": 7887,
+  "owned": 18463,
+  "wishing": 606,
+  "trading": 281,
+  "wanting": 79
+}

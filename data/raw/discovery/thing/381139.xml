@@ -1,0 +1,132 @@
+<item type="boardgame" id="381139">
+  <thumbnail>https://cf.geekdo-images.com/878WThYdNlINGrHRVSORBQ__small/img/l3IN9pUSmR1ZXMrgb-QCFw18LE0=/fit-in/200x150/filters:strip_icc()/pic7546580.png</thumbnail>
+  <image>https://cf.geekdo-images.com/878WThYdNlINGrHRVSORBQ__original/img/Mz4praVU7blZq_Icr9MBEiidgOA=/0x0/filters:format(png)/pic7546580.png</image>
+  <name type="primary" sortindex="1" value="Dark Omen" />
+  <description>Dark Omen is a unique role playing board game. It brings together elements of your favourite games growing up, with game mechanics which the industry has never seen. Dark Omen immerses players in a tangible world with an enthralling story, epic characters, and stunning artwork.
+
+We call it an Adventure/Roll Playing game, but it is much more. Players set forth in a lost Nordic time, and are faced with strategic decision making, resources management, epic battles, and puzzle solving.
+
+It is a 1-4 player cooperative game, explored campaign style through a variety of quests.
+
+What makes Dark Omen special?
+Well, there are several mechanics, which are not found in any other game.
+
+The Unique Obstacle System:
+The Dark Omen board has several transparent, moveable layers underneath the main (top) board. These layers move independently. Each layers has markings on it which represent the obstacles, or maze-like walls, which dictate how players can move around the board. From the view of the top board, the Obstacles (or walls), move underneath. In essence, this means that the board state changes throughout the game, and no two play throughs are similar.
+
+The Rune Throw system:
+At intervals during the game, players reach into a bag of Runes (4 sided tokens), take 5 pieces (of 16 total), and drop them on the board. Since there are 64 total possible sides of Runes, no two Rune Throws are the same.
+Players then select a card from the Rune Cards, which correspond to the Runes which they have thrown.
+The Rune Cards are a powerful handicap system which effect players in significant ways. These effect movement, battle, resources management, and much more.
+The Rune effects stay in play for several Omens, so players need to adjust their strategies accordingly. Sometimes this can be a real pain, sometimes it makes things much easier. 
+This is a very dynamic system, and is individual for each Rune Throw, Omen, and play-through.
+
+Action Points:
+Players have 6 Action points each per turn, which they can use  to move on the board, for battle, and most other game activities. Players don't need to use all of their AP at once and can choose to alternate spending AP during the same turn.
+
+Morale Points:
+In addition, each player has a number of Morale Points, which are tracked on their character board. Morale Points are heavily integrated into battle, overcoming board obstacles, and solving puzzles.
+
+Battle:
+Battle in Dark Omen is done by dice rolling, and incorporating  weapon and armor buffs. Battle has two stages: 1) Attack Roll, where players roll their dice against the dice of the enemy. The outcome of the Attack Roll leads to the Damage Roll, where the winning player (or enemy) rolls for damage against the other. Ties normally lead to no Damage Roll, however many game elements lead to advantages for ties, and other battle situations.
+
+Win and Lose conditions:
+Dark Omen has 4 chapters, each with 5-6 Omens (Quests). The goal of the game is play through all of these adventures, without losing to the Darkness. Each failed or succeeded Omen affects the Darkness meter. If the players lose too many Omens, then the Darkness vanquished, and the game is lost. By completing Omens, players hold the Darkness at bay, and can even move the meter to the light.
+
+-description from publisher
+
+</description>
+  <yearpublished value="2026" />
+  <minplayers value="1" />
+  <maxplayers value="4" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="4">
+    <results numplayers="1">
+      <result value="Best" numvotes="1" />
+      <result value="Recommended" numvotes="1" />
+      <result value="Not Recommended" numvotes="2" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="3" />
+      <result value="Not Recommended" numvotes="1" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="1" />
+      <result value="Recommended" numvotes="3" />
+      <result value="Not Recommended" numvotes="0" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="2" />
+      <result value="Recommended" numvotes="0" />
+      <result value="Not Recommended" numvotes="2" />
+    </results>
+    <results numplayers="4+">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="0" />
+      <result value="Not Recommended" numvotes="1" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 3–4 players" />
+    <result name="recommmendedwith" value="Recommended with 2–3 players" />
+  </poll-summary>
+  <playingtime value="720" />
+  <minplaytime value="120" />
+  <maxplaytime value="720" />
+  <minage value="12" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="0">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="0" />
+      <result value="5" numvotes="0" />
+      <result value="6" numvotes="0" />
+      <result value="8" numvotes="0" />
+      <result value="10" numvotes="0" />
+      <result value="12" numvotes="0" />
+      <result value="14" numvotes="0" />
+      <result value="16" numvotes="0" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="1">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="0" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="0" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="0" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="1" />
+      <result level="5" value="Unplayable in another language" numvotes="0" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1022" value="Adventure" />
+  <link type="boardgamemechanic" id="2001" value="Action Points" />
+  <link type="boardgamemechanic" id="2023" value="Cooperative Game" />
+  <link type="boardgamemechanic" id="2072" value="Dice Rolling" />
+  <link type="boardgamemechanic" id="2822" value="Scenario / Mission / Campaign Game" />
+  <link type="boardgamefamily" id="66292" value="Crowdfunding: Gamefound" />
+  <link type="boardgamefamily" id="24281" value="Mechanism: Campaign Games" />
+  <link type="boardgamedesigner" id="177527" value="Lukas Hüttner" />
+  <link type="boardgamedesigner" id="177528" value="Errol Stryker" />
+  <link type="boardgameartist" id="177529" value="Maurice Mosqua" />
+  <link type="boardgamepublisher" id="55021" value="Dark Omen GmbH" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="51" />
+      <average value="7.16706" />
+      <bayesaverage value="5.5088" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="24039" bayesaverage="5.5088" />
+      </ranks>
+      <stddev value="2.64733" />
+      <median value="0" />
+      <owned value="195" />
+      <trading value="4" />
+      <wanting value="8" />
+      <wishing value="207" />
+      <numcomments value="32" />
+      <numweights value="4" />
+      <averageweight value="3.25" />
+    </ratings>
+  </statistics>
+</item>

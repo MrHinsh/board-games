@@ -1,0 +1,39 @@
+{
+  "id": 184151,
+  "name": "Legend of the Five Rings: The Card Game",
+  "description": "Description from the publisher:\n\nWelcome to the realm of Rokugan: a land of samurai and mystics, mad dragons and divine beings &mdash; a land where honor is stronger than steel. Here, the clans serve the Emperor and engage in courtly deceptions and power plays, even as they wage war against each other and the evil forces that plague their realm. This is the world of Legend of the Five Rings!\n\nLegend of the Five Rings: The Card Game is a Living Card Game set in the world of Rokugan, the original setting for the Legend of the Five Rings collectible card game. To play a Living Card Game, players create individual decks of cards from a base game with a fixed set of cards; they can then add supplemental card packs to this game world, with each pack also having a fixed set of cards, in order to vary their game experience.\n\nWhile the connection of Legend of the Five Rings: The Card Game to Rokugan and the Colonies &mdash; as well as its pervasive themes of honor, nobility, magic, intrigue, duty, and warfare &mdash; should carry over from the original L5R CCG, Legend of the Five Rings: The Card Game is not compatible with that original game and will feature significant changes in the game mechanisms.\n\n",
+  "year": 2017,
+  "complexity": 4.0141,
+  "players": "2",
+  "bgg_rating": 7.34348,
+  "bayes_average": 6.43535,
+  "play_time": "45-90 min",
+  "min_age": 14,
+  "designer": "Brad Andres, Erik Dahlman (I), Nate French, Tyler Parrott",
+  "publisher": "Fantasy Flight Games, asmodee, Emperor Penguin Games, Galakta, Galápagos Jogos",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/nuHQ7Yf8ykd2xUm_p0PD-w__small/img/VWVFu9qjH2wYy4r-yztVAkritQM=/fit-in/200x150/filters:strip_icc()/pic3763363.jpg",
+  "image": "https://cf.geekdo-images.com/nuHQ7Yf8ykd2xUm_p0PD-w__original/img/tywZJAf28E4gjG9iDn_F4NJCtZI=/0x0/filters:format(jpeg)/pic3763363.jpg",
+  "categories": [
+    "Card Game",
+    "Collectible Components",
+    "Fantasy"
+  ],
+  "mechanics": [
+    "Action Points",
+    "Deck Construction",
+    "Hand Management",
+    "Secret Unit Deployment",
+    "Simultaneous Action Selection",
+    "Variable Player Powers"
+  ],
+  "reimplements": [
+    1887
+  ],
+  "reimplemented_by": [],
+  "num_ratings": 3005,
+  "owned": 7586,
+  "wishing": 725,
+  "trading": 311,
+  "wanting": 61
+}

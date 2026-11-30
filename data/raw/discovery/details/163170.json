@@ -1,0 +1,33 @@
+{
+  "id": 163170,
+  "name": "Firefly: Shiny Dice",
+  "description": "Firefly: Shiny Dice lasts three rounds, and whoever has the most points after three rounds wins. In each round, each player takes one or more turns. On your first turn in a round, you roll all fifteen dice &mdash; seven crew dice (brown), three passenger dice (white), and five bad guy dice (black) &mdash; then place them in the appropriate places on your display. Crew members and passengers all have unique abilities, some of which involve the option of rerolling dice.\n\nAfter any rerolls, you reveal your mission for the round. If you have dice on your board that match the numbers given at the top of the mission, then you're unaffected by the bold line &mdash; Bushwhacked, Gorram, etc. &mdash; immediately underneath. Otherwise, you might be forced to end your go after the current turn, forced to take an additional turn, or affected in some other way. After revealing and resolving the mission, the bad guys strike:\n\n\n    Each Badger die holds one supply die.\n    Each Saffron die moves a crew/passenger die of your choice to the cargo hold.\n    If Niska dice are present, KO a crew/passenger die of your choice.\n\n\nAfter this, you then use any remaining crew and passenger dice to defeat the bad guys, which generally require one point of damage to defeat. Remove them all, and you score 1 VP for each type of bad guy defeated, with half-points for each supply delivered; fail to remove them, and you score no points for the defeated bad guys. If you clear the turn, you can opt to take another turn &mdash; rolling all the bad guy dice and all non-KOed crew and passenger dice &mdash; or end your turn. If you opt to continue, but then fail to defeat the bad guys, you lose all the VP that you earned previously on that turn.\n\nAfter three rounds, whoever has the most VPs wins.\n\n",
+  "year": 2015,
+  "complexity": 1.88,
+  "players": "1-5",
+  "bgg_rating": 5.45475,
+  "bayes_average": 5.47872,
+  "play_time": "30 min",
+  "min_age": 12,
+  "designer": "Scott Morris",
+  "publisher": "Upper Deck Entertainment",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/37jD0g6JMarys-Q_zszkdQ__small/img/o68MfZ9eysE8y5mUTpokrKZ6dK8=/fit-in/200x150/filters:strip_icc()/pic2578174.jpg",
+  "image": "https://cf.geekdo-images.com/37jD0g6JMarys-Q_zszkdQ__original/img/nrpa43-s9fjHRYWUHM64oyArvpA=/0x0/filters:format(jpeg)/pic2578174.jpg",
+  "categories": [
+    "Dice",
+    "Movies / TV / Radio theme",
+    "Science Fiction"
+  ],
+  "mechanics": [
+    "Dice Rolling",
+    "Push Your Luck"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 762,
+  "owned": 2577,
+  "wishing": 134,
+  "trading": 111,
+  "wanting": 16
+}

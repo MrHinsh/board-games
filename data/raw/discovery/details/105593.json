@@ -1,0 +1,33 @@
+{
+  "id": 105593,
+  "name": "Cheating Moth",
+  "description": "Cheating is forbidden? Not in this naughty game of cards &ndash; in fact, you'll probably have to cheat in order to win.\n\nIn Mogel Motte you want to get rid of all the cards in your hand before anyone else. Each player starts the round with a hand of eight cards, with one player (the oldest) receiving the guard bug &ndash; which stays on the table throughout the game &ndash; and one card being turnd face-up to start a discard pile. The cards are numbered 1-5, with the majority of them having only numbers; some cards have special abilities that come into play when added to the discard pile or in a player's hand.\n\nOn a turn, a player places one card from her hand onto the discard pile; that card must be numbered exactly one higher or lower than the card on top of the discard pile. (The numbers wrap, so a 1 can be played on a 5 and vice versa.) If a player can't play a card, she draws one from the deck and her turn ends.\n\nThere's another way to rid yourself of cards, though: cheating! Throughout the round, you can make cards disappear by dropping them on the floor, hiding them up your sleeve and so on. You must keep your hand of cards above the table at all times, you can't vanish more than one card at once, and you can't rid yourself of your final card this way. The player with the guard bug &ndash; and only him! &ndash; can call out other players for cheating, and no one can cheat while the accusation is being resolved. If the accusation was false, the Guard must draw a card; otherwise the cheating player takes back the card she tried to lose, is given a card from the Guard's hand as additional punishment, and becomes the new Guard.\n\nCheating is a necessity as the \"Cheating Moth\" cards can't be played onto the discard pile, but must be disappeared via cheating. (The Guard, however, can play these cards as the Guard is not allowed to cheat.)\n\nThe action cards work as follows:\n\n\n    Ant: After an ant is played, everyone but the active player must take a card from the draw pile.\n    Cockroach: After a cockroach is played, everyone races to play an identically-numbered card on top of it. Only the fastest player gets to leave her card in place.\n    Mosquito: After a mosquito is played, everyone but the active player must slap the pile of cards. Whoever is slowest receives a card from the hand of all other players.\n    Spider: After playing this, give a non-Cheating Moth card from your hand to another player.\n\n\nWhen one player has no cards in hand, the round ends. All other players score 10 points for each Cheating Moth in hand, 5 points for each action card, and 1 point for each number card. After a number of rounds equal to the number of players, the game ends and the player with the lowest score wins.\n\n",
+  "year": 2011,
+  "complexity": 1.1576,
+  "players": "3-5",
+  "bgg_rating": 6.38905,
+  "bayes_average": 6.09151,
+  "play_time": "30 min",
+  "min_age": 7,
+  "designer": "Emely Brand, Lukas Brand",
+  "publisher": "Drei Magier Spiele, 999 Games, ADC Blackfire Entertainment, Coiledspring Games, Devir, G3, Gémklub, Gigamic, Hachette Boardgames Benelux, Kaissa Chess & Games, Korea Boardgames, Lanlalen, Lion Rampant Imports, Nordic Games ehf, Swan Panasia Co., Ltd.",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/7w7ht4bmAnu0j-_qgcYPiQ__small/img/KgN5mpV6DK97ixi5jey_4vqvAss=/fit-in/200x150/filters:strip_icc()/pic2220182.jpg",
+  "image": "https://cf.geekdo-images.com/7w7ht4bmAnu0j-_qgcYPiQ__original/img/C1hf_pbsGvD5HP-N0iHME_HSH1E=/0x0/filters:format(jpeg)/pic2220182.jpg",
+  "categories": [
+    "Action / Dexterity",
+    "Card Game"
+  ],
+  "mechanics": [
+    "Hand Management"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    235944
+  ],
+  "num_ratings": 6891,
+  "owned": 17616,
+  "wishing": 688,
+  "trading": 198,
+  "wanting": 84
+}

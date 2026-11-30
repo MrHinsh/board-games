@@ -1,0 +1,41 @@
+{
+  "id": 244522,
+  "name": "That's Pretty Clever!",
+  "description": "Choose your dice cleverly in Ganz sch&ouml;n clever (German for \"That's Pretty Clever\") to enter them into the matching colored areas on your score sheet, putting together tricky chain-scoring opportunities, and racking up the points! The dice you don't use are as important as those you do, because every die with a lower value than the chosen one can be used by the other players, keeping everyone in the game at all times. The game lasts for 4-6 rounds depending on the number of players, and at the end of the game, the player with the most points wins.\n\n",
+  "year": 2018,
+  "complexity": 1.8516,
+  "players": "1-4",
+  "bgg_rating": 7.54611,
+  "bayes_average": 7.35755,
+  "play_time": "30 min",
+  "min_age": 8,
+  "designer": "Wolfgang Warsch",
+  "publisher": "Schmidt Spiele, 999 Games, Albi, Arclight Games, Brain Games, CMYK, Compaya.hu: Gamer Café Kft., Devir, G3, Kaissa Chess & Games, Korea Boardgames, Lautapelit.fi, Lavka Games, Stronghold Games, Swan Panasia Co., Ltd., Vennerød Forlag AS, YellowBOX",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/u1EZSUC5n8k4g4OFPkn3ow__small/img/mOfaidSnvnq2gHEQuAsYTLyIQQQ=/fit-in/200x150/filters:strip_icc()/pic8014078.jpg",
+  "image": "https://cf.geekdo-images.com/u1EZSUC5n8k4g4OFPkn3ow__original/img/e4QJiofBkd18ZffIURPyqNWrhxk=/0x0/filters:format(jpeg)/pic8014078.jpg",
+  "categories": [
+    "Dice",
+    "Number"
+  ],
+  "mechanics": [
+    "Dice Rolling",
+    "Highest-Lowest Scoring",
+    "Paper-and-Pencil",
+    "Re-rolling and Locking",
+    "Solo / Solitaire Game"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    454235,
+    366162,
+    316546,
+    354892,
+    269210
+  ],
+  "num_ratings": 28721,
+  "owned": 48320,
+  "wishing": 3486,
+  "trading": 320,
+  "wanting": 353
+}

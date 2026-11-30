@@ -1,0 +1,53 @@
+{
+  "id": 1219,
+  "name": "Labyrinth",
+  "description": "Labyrinth (formerly The aMAZEing Labyrinth) has spawned a whole line of Labyrinth games. The game board has a set of tiles fixed solidly onto it; the remaining tiles that make up the labyrinth slide in and out of the rows created by the tiles that are locked in place. One tile always remains outside the labyrinth, and players take turns taking this extra tile and sliding it into a row of the labyrinth, moving all those tiles and pushing one out the other side of the board; this newly removed tile becomes the piece for the next player to add to the maze.\n\nPlayers move around the shifting paths of the labyrinth in a race to collect various treasures. Whoever collects all of his treasures first and returns to his home space wins!\n\nLabyrinth is simple at first glance and an excellent puzzle-solving game for children; it can also be played by adults using more strategy and more of a cutthroat approach.\n\n",
+  "year": 1986,
+  "complexity": 1.3442,
+  "players": "2-4",
+  "bgg_rating": 6.40522,
+  "bayes_average": 6.23164,
+  "play_time": "20 min",
+  "min_age": 8,
+  "designer": "Max J. Kobbert",
+  "publisher": "Ravensburger AG, Discovery Toys, Elmark, Estrela, Grow Jogos e Brinquedos, Korea Boardgames, MoBi, Otto Maier Verlag, Ronda, VAKKO, Το Καλό Παιχνίδι Α.Ε.",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/qpL225YNN5iKRPotB7Q7MA__small/img/JZR5MVC8xYrboBrYMsZmWtjJTu0=/fit-in/200x150/filters:strip_icc()/pic6173371.jpg",
+  "image": "https://cf.geekdo-images.com/qpL225YNN5iKRPotB7Q7MA__original/img/5ZGo501PquASeGxpQLBIglcVSYs=/0x0/filters:format(jpeg)/pic6173371.jpg",
+  "categories": [
+    "Children's Game",
+    "Maze",
+    "Puzzle"
+  ],
+  "mechanics": [
+    "Map Deformation",
+    "Modular Board",
+    "Network and Route Building",
+    "Point to Point Movement",
+    "Slide / Push",
+    "Square Grid"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    274205,
+    130601,
+    103883,
+    319105,
+    1218,
+    433388,
+    440136,
+    364787,
+    368941,
+    8985,
+    437,
+    176193,
+    1217,
+    130600,
+    264968
+  ],
+  "num_ratings": 16580,
+  "owned": 35891,
+  "wishing": 1023,
+  "trading": 681,
+  "wanting": 67
+}

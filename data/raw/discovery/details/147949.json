@@ -1,0 +1,46 @@
+{
+  "id": 147949,
+  "name": "One Night Ultimate Werewolf",
+  "description": "No moderator, no elimination, ten-minute games.\n\nOne Night Ultimate Werewolf is a fast game for 3-10 players in which everyone gets a role: One of the dastardly Werewolves, the tricky Troublemaker, the helpful Seer, or one of a dozen different characters, each with a special ability. In the course of a single morning, your village will decide who is a werewolf...because all it takes is lynching one werewolf to win!\n\nBecause One Night Ultimate Werewolf is so fast, fun, and engaging, you'll want to play it again and again, and no two games are ever the same.\n\nThis game can be combined with One Night Ultimate Werewolf: Daybreak.\n\n",
+  "year": 2014,
+  "complexity": 1.3796,
+  "players": "3-10",
+  "bgg_rating": 7.02684,
+  "bayes_average": 6.84972,
+  "play_time": "10 min",
+  "min_age": 8,
+  "designer": "Ted Alspach, Akihisa Okui",
+  "publisher": "Bézier Games, GaGa Games, Games7Days, HaKubia, Kaissa Chess & Games, Lacerta, Outland, Playfun Games, Popcorn Games, Ravensburger AG, Rawstone, Reflexshop, Siam Board Games, UBO CnC, Viravi Edicions, White Goblin Games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/rqLju4uaZq-G9z4g91aPPQ__small/img/viW0s_SZmeEo53dKbM84WbVjIaY=/fit-in/200x150/filters:strip_icc()/pic8783294.png",
+  "image": "https://cf.geekdo-images.com/rqLju4uaZq-G9z4g91aPPQ__original/img/eOxUlbCuix0lOjuyBYpjtIXVihc=/0x0/filters:format(png)/pic8783294.png",
+  "categories": [
+    "Bluffing",
+    "Card Game",
+    "Deduction",
+    "Horror",
+    "Party Game"
+  ],
+  "mechanics": [
+    "Hidden Roles",
+    "Role Playing",
+    "Roles with Asymmetric Information",
+    "Traitor Game",
+    "Variable Player Powers",
+    "Voting"
+  ],
+  "reimplements": [
+    142503
+  ],
+  "reimplemented_by": [
+    368948,
+    176361,
+    339647,
+    471997
+  ],
+  "num_ratings": 31594,
+  "owned": 61057,
+  "wishing": 3628,
+  "trading": 998,
+  "wanting": 215
+}

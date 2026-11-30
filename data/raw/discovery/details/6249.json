@@ -1,0 +1,42 @@
+{
+  "id": 6249,
+  "name": "Alhambra",
+  "description": "Granada, 1278. At the foot of the Sierra Nevada mountains, one of the most exciting and interesting project of the Spanish Middle Ages begins: the construction of the ALHAMBRA.  The best master builders in the whole of Europe and Arabia want to demonstrate their skill.  Employ the most suitable teams of builders and make sure that you always have enough of the right currency.  Because no matter whether they are stonemasons from the north or horticulturalists from the south, they all want a proper wage and insist on their \"native\" currency.  With their help towers can be constructed, gardens laid out, pavilions and arcades erected and seraglios and chambers built.\n\nIn Alhambra, players are acquiring buildings to be placed within their Alhambra complex.\n\nThe money in Alhambra comes in four different currencies and is available in the open money market.  The 54 buildings of six types become available for purchase in the building market four at a time; one building is available in each of the four different currencies.  On a player's turn, a player may 1) take money from the open money market, 2) purchase a building from the building market and either place it in his Alhambra or reserve, or 3) engage in construction and re-construction projects with buildings that have been placed in the player's Alhambra or reserve. The game rewards efficiency, as when a player purchases a building from the market for the exact amount of money, the player may take another turn.\n\nPlayers with the most buildings in each of the six building types in his Alhambra score in each of the scoring phases, and points are awarded for players' longest external \"wall\" section within their complex. The game ends when the building market can no longer be replenished from the building tile supply, and there is a final scoring, whereupon the player with the highest score wins.\n\n",
+  "year": 2003,
+  "complexity": 2.0955,
+  "players": "2-6",
+  "bgg_rating": 7.03491,
+  "bayes_average": 6.90542,
+  "play_time": "45-60 min",
+  "min_age": 8,
+  "designer": "Dirk Henn",
+  "publisher": "Queen Games, Asterion Press, Boardgame Space, Corfix, Devir, Enigma (Bergsala Enigma), Evrikus, Flick Game Studio, G3, KADABRA, Kaissa Chess & Games, Korea Boardgames, Lautapelit.fi, Piatnik, Piatnik Distribution, Rebel Sp. z o.o., Tilsit, Überplay",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/OiqKsYDh7pqeRYKG__kMSw__small/img/Pj2FP8bV-BHofcDS0eGLh8gzTmI=/fit-in/200x150/filters:strip_icc()/pic4893652.jpg",
+  "image": "https://cf.geekdo-images.com/OiqKsYDh7pqeRYKG__kMSw__original/img/Oe2ZTGE2hUnyZQIEoIjM_zwYfcY=/0x0/filters:format(jpeg)/pic4893652.jpg",
+  "categories": [
+    "City Building",
+    "Medieval"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Hand Management",
+    "Open Drafting",
+    "Set Collection",
+    "Tile Placement"
+  ],
+  "reimplements": [
+    431
+  ],
+  "reimplemented_by": [
+    313274,
+    373915,
+    58099,
+    66190
+  ],
+  "num_ratings": 36073,
+  "owned": 46512,
+  "wishing": 4287,
+  "trading": 953,
+  "wanting": 469
+}

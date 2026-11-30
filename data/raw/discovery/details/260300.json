@@ -1,0 +1,36 @@
+{
+  "id": 260300,
+  "name": "Dungeon Mayhem",
+  "description": "In the action-packed Dungeons & Dragons card game Dungeon Mayhem, you win by being the last adventurer standing. Play as one of four brave, quirky characters &mdash; barbarian, paladin, rogue, or wizard &mdash; battling it out in a dungeon full of treasure! With magic missiles flinging, dual daggers slinging, and spiked shields dinging, it's up to you to prove your adventurer has the guts to bring home the glory!\n\nDungeon Mayhem is a free-for-all card battle for two to four players. Choose an opponent and play one or more cards from your hand by putting it onto the table.  Total the hit points against the defenders' defense points. If your hit points drop down to zero, you&rsquo;re knocked out. Be the last player left standing and you win!\n\nSometimes a card can knock out many players at the same time. If no players are left in the game, then it&rsquo;s a tie&mdash;so get ready to battle again!\n\n",
+  "year": 2018,
+  "complexity": 1.1441,
+  "players": "2-4",
+  "bgg_rating": 6.84904,
+  "bayes_average": 6.29706,
+  "play_time": "10 min",
+  "min_age": 8,
+  "designer": "Jordan Comar, Roscoe Wetlaufer",
+  "publisher": "Wizards of the Coast",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/faJfKYz6tG8JvDYqYHBjHg__small/img/JGJi0rrNusi2_aZ3d9SCN9wp4aw=/fit-in/200x150/filters:strip_icc()/pic5322689.jpg",
+  "image": "https://cf.geekdo-images.com/faJfKYz6tG8JvDYqYHBjHg__original/img/-DwgkWe6yIa2GAaf5VugWHMNrH4=/0x0/filters:format(jpeg)/pic5322689.jpg",
+  "categories": [
+    "Card Game",
+    "Fantasy",
+    "Fighting"
+  ],
+  "mechanics": [
+    "Card Play Conflict Resolution",
+    "Hand Management",
+    "Player Elimination",
+    "Take That",
+    "Variable Player Powers"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 4887,
+  "owned": 13636,
+  "wishing": 771,
+  "trading": 143,
+  "wanting": 42
+}

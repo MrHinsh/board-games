@@ -1,0 +1,40 @@
+{
+  "id": 143515,
+  "name": "Coal Baron",
+  "description": "Coal Baron &ndash; or Gl&uuml;ck Auf in German, after a greeting German miners use when wishing one another luck &ndash; has players sending miners underground to dig tunnels and acquire coal, which comes in four levels of quality and is used to fulfill contracts.\n\nThe game lasts three rounds, and in each round players take turns placing their workers on action spaces; you can place on a space occupied by another player, but you need to place additional workers in order to do so. Each player has an individual elevator shaft, and will need to use workers to extract coal and bring it to the surface, while also competing for contracts and scrounging for cash in order to do everything else that needs to be done!\n\n",
+  "year": 2013,
+  "complexity": 2.537,
+  "players": "2-4",
+  "bgg_rating": 7.264,
+  "bayes_average": 6.70627,
+  "play_time": "60-75 min",
+  "min_age": 10,
+  "designer": "Michael Kiesling, Wolfgang Kramer",
+  "publisher": "C and C Publishing, eggertspiele, Delta Vision Publishing, Gigamic, Lacerta, Ludonova, Passe Ton Tour Games, Pegasus Spiele, R&R Games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/7D9-gGeosFC8rsYQo2u3qg__small/img/5c0bcDM4FKEhHrl3RHl_jRP2V1k=/fit-in/200x150/filters:strip_icc()/pic7264142.jpg",
+  "image": "https://cf.geekdo-images.com/7D9-gGeosFC8rsYQo2u3qg__original/img/yXvsyL4AY3oB93qdwXQ3LwxJQ_k=/0x0/filters:format(jpeg)/pic7264142.jpg",
+  "categories": [
+    "Industry / Manufacturing",
+    "Trains",
+    "Transportation"
+  ],
+  "mechanics": [
+    "Action Points",
+    "Area Majority / Influence",
+    "Contracts",
+    "Pick-up and Deliver",
+    "Set Collection",
+    "Tile Placement",
+    "Worker Placement"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    192945
+  ],
+  "num_ratings": 5442,
+  "owned": 6479,
+  "wishing": 1367,
+  "trading": 132,
+  "wanting": 299
+}

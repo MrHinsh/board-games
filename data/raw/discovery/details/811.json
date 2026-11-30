@@ -1,0 +1,37 @@
+{
+  "id": 811,
+  "name": "Rummikub",
+  "description": "Rummikub is similar to several central European card games which are played with two decks of playing cards, including Machiavelli and Vatikan. Ephraim Hertzano invented the tile game Rummikub in the 1940s when card-playing was outlawed under the Communist regime. After World War II, Hertzano immigrated to British Mandate of Palestine (now Israel) and developed the first sets with his family. Over the years, the Hertzano family licensed it to other countries and Rummikub became Israel's best-selling export game.\n\nHertzano's Official Rummikub Book, published in 1978, describes three different versions of the game: American, Sabra, and International. Modern Rummikub sets include only the Sabra version rules, with no mention of the others, and there are variations in the rules between publishers.\n\nIn Turkey, the game is known as Okey and is widely played by families at gatherings or at local cafes.\n\nLike Rummy that you play with cards, you try to get rid of all your tiles by forming numbers into runs of 3 tiles or more, or 3 to 4 of a kind. The colors of the numbers on the tiles are like card suits. This game may start rather uneventfully, but when the players start putting more and more tiles in play, the options for your upcoming turns can become more complex, challenging, and exciting (from areyougame.com).\n\n",
+  "year": 1950,
+  "complexity": 1.7069,
+  "players": "2-4",
+  "bgg_rating": 6.53687,
+  "bayes_average": 6.34852,
+  "play_time": "60 min",
+  "min_age": 8,
+  "designer": "Ephraim Hertzano",
+  "publisher": "(Unknown), Alga, Aquamarine Games (COMPUDID), Arxon, Bello Games New York, Inc., BGA Plus, Boardgame Space, Bookmark Verlag, Brain Games Germany, Brio AB, Broadway Toys LTD, Cadaco, Cardinal, Carlit, Casper, Cayro, The Games, CBS Electronics, Clementoni, Coneways, Crown & Andrews Ltd., Dal Negro, danspil, Desyllas Games, Dujardin, Enigma (Bergsala Enigma), Espenlaub, F.X. Schmid, Falomir Juegos, Fame Products, Feelindigo, Fjarðarfell, Fortuna Games, Fotorama de México, Fun Connection, Game Design, Goliath Games, Grow Jogos e Brinquedos, H. I. T. INDUSTRIES, LTD., Hansa Toy Co., Hasbro, HEMA, Hertzano Ltd., Ideal, Intelli, IRWIN Games, John Adams (IDEAL), Joker, Jumbo, Kaissa Chess & Games, Kärnan, Kawada, Co. Ltd, Kingso Toys, Kingstone International, Kirjalito, Kod Kod, Korea Boardgames, Lamda Limited, Lastentuotetukku KY, Lemada Light Industries, Lifestyle Boardgames Ltd, Lifetime Educational Games, M & G Pacific Toys, Inc, Mar Lúdico, Masudaya Corp, MB Jeux, MB Juegos, Nordic Games ehf, Noris Spiele, One Moment Games, Orangutan Games, Otto Maier Verlag, Parker Brothers, Pavilion, Peri Spiele, Perner Produktions GmbH, Piatnik, Playtoy Industries, Pressman Toy Corp., Ravensburger AG, Schmidt International, Schmidt Spiele, Selchow & Righter, Selecta Spel en Hobby, Shelbud Products Corp., Spear's Games, Spin Master Ltd., Sterling Games, Studio100, Sundry Products, Tactic, TM Toys, TOMA Sp. z o.o., Tomy, Toy Club, Toy Place, University Games, Waddingtons, Weico Produkte GmbH, Western Publishing Company, Wood Expressions, Yangxin Industrial Company Limited, 놀이속의세상",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/LeaLDlTTmeN639MfuflcMw__small/img/CSPEyoFAcA3WwtzDekp3Mfepcek=/fit-in/200x150/filters:strip_icc()/pic2286966.jpg",
+  "image": "https://cf.geekdo-images.com/LeaLDlTTmeN639MfuflcMw__original/img/fusGQFpm4srwqhM8CDlEDzh0NyQ=/0x0/filters:format(jpeg)/pic2286966.jpg",
+  "categories": [
+    "Abstract Strategy",
+    "Card Game",
+    "Number"
+  ],
+  "mechanics": [
+    "Set Collection",
+    "Tile Placement"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    13169,
+    183233,
+    237792
+  ],
+  "num_ratings": 22738,
+  "owned": 51969,
+  "wishing": 733,
+  "trading": 438,
+  "wanting": 39
+}

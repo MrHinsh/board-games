@@ -1,0 +1,40 @@
+{
+  "id": 220792,
+  "name": "The Expanse Board Game",
+  "description": "The Expanse, a board game based on the Syfy television series of the same name, focuses on politics, conquest and intrigue similar to the board game Twilight Struggle, although with a shorter playing time. The card-driven game uses key images from the show, along with action points and events that allow players to move and place \"Fleets\" and \"Influence\".\n\nIn more detail, players represent Earth's UN forces, the military of Mars, the rebels of the O.P.A., and the mysterious corporation Protogen Inc. Each player has special abilities that must be maneuvered to gain advantage. Players increase their control over the solar system using characters and events from the universe of The Expanse.\n\n",
+  "year": 2017,
+  "complexity": 2.8036,
+  "players": "2-4",
+  "bgg_rating": 7.16433,
+  "bayes_average": 6.21788,
+  "play_time": "60 min",
+  "min_age": 14,
+  "designer": "Geoff Engelstein",
+  "publisher": "Pendragon Game Studio, WizKids (I)",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/fy2F4nH0TTGPbsoEx2tQrA__small/img/RwpM2998RdtWcqUEXFR77dzZGWY=/fit-in/200x150/filters:strip_icc()/pic3536365.jpg",
+  "image": "https://cf.geekdo-images.com/fy2F4nH0TTGPbsoEx2tQrA__original/img/EdVfLOnLkS_a86LYL503kaayRQI=/0x0/filters:format(jpeg)/pic3536365.jpg",
+  "categories": [
+    "Movies / TV / Radio theme",
+    "Novel-based",
+    "Science Fiction",
+    "Space Exploration"
+  ],
+  "mechanics": [
+    "Action / Event",
+    "Action Points",
+    "Area Majority / Influence",
+    "Campaign / Battle Card Driven",
+    "Catch the Leader",
+    "Take That",
+    "Variable Player Powers",
+    "Victory Points as a Resource"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 1878,
+  "owned": 3285,
+  "wishing": 1380,
+  "trading": 65,
+  "wanting": 301
+}

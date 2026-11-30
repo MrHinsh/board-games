@@ -1,0 +1,50 @@
+{
+  "id": 10630,
+  "name": "Memoir '44",
+  "description": "Memoir '44  is a historical boardgame where players face-off in stylized battles of some of the most famous historic battles of World War II including Omaha Beach, Pegasus Bridge, Operation Cobra and the Ardennes.\n\nMemoir '44 includes over 15 different battle scenarios and features a double-sided hex game board for both beach landings and countryside combat. Each scenario mimics the historical terrain, troop placements and objectives of each army. Commanders deploy troops through Command and Tactic cards, applying the unique skills of his units -- infantry, paratrooper, tank, artillery, and even resistance fighters -- to their greatest strength.\n\n\"By design, the game is not overly complex\", says Memoir '44 designer, Richard Borg. \"The game mechanics, although simple, still require strategic card play, timely dice rolling and an aggressive yet flexible battle plan to achieve victory.\" In addition to the large, double-sided gameboard, Memoir '44 includes 144 amazingly detailed army miniatures - including historically accurate infantry, tanks and artillery; 36 Obstacle pieces, 60 illustrated Command cards, 44 Special Terrain tiles, and 8 Custom Wooden dice.\n\nMemoir '44 is designed for 2 players but easily accommodates team play. With Memoir '44 Overlord scenarios, players can use multiple boards and up to 8 players to conduct large scale operations, experiencing the challenges of troop coordination and military chain of command on a large scale battlefield. Average game length is between 30 and 60 minutes, encouraging match play where players can command first one side and then the other.\n\nThe Memoir '44 series consists of the base game and a number of expansions.\n\nThis game is based upon Richard Borg's Command and Colors system.\n\n",
+  "year": 2004,
+  "complexity": 2.2718,
+  "players": "2-4",
+  "bgg_rating": 7.5275,
+  "bayes_average": 7.32482,
+  "play_time": "30-45 min",
+  "min_age": 8,
+  "designer": "Richard Borg",
+  "publisher": "Days of Wonder, ADC Blackfire Entertainment, Edge Entertainment, Galápagos Jogos, Rebel Sp. z o.o., Spielworxx",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/Ij9Zpnx1jVmtLtBD3DvLXQ__small/img/YvzL5r5jpC7tTYckNgTediSiiXU=/fit-in/200x150/filters:strip_icc()/pic9000036.png",
+  "image": "https://cf.geekdo-images.com/Ij9Zpnx1jVmtLtBD3DvLXQ__original/img/S5OMoCGqlYwZQWcnYRUvVmap2NE=/0x0/filters:format(png)/pic9000036.png",
+  "categories": [
+    "Miniatures",
+    "Wargame",
+    "World War II"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Campaign / Battle Card Driven",
+    "Command Cards",
+    "Dice Rolling",
+    "Die Icon Resolution",
+    "Grid Movement",
+    "Hand Management",
+    "Hexagon Grid",
+    "Line of Sight",
+    "Modular Board",
+    "Movement Points",
+    "Scenario / Mission / Campaign Game",
+    "Simulation",
+    "Team-Based Game",
+    "Variable Set-up"
+  ],
+  "reimplements": [
+    551
+  ],
+  "reimplemented_by": [
+    444481
+  ],
+  "num_ratings": 32315,
+  "owned": 44196,
+  "wishing": 6992,
+  "trading": 808,
+  "wanting": 910
+}

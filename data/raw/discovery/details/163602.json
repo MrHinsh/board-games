@@ -1,0 +1,37 @@
+{
+  "id": 163602,
+  "name": "XCOM: The Board Game",
+  "description": "Game description from the publisher:\n\nYou are humanity's last hope.\n\nIn XCOM: The Board Game, you and up to three friends assume the roles of the leaders of the elite, international organization known as XCOM. It is your job to defend humanity, quell the rising panic, and turn back the alien invasion.\n\nWhere the world's militaries have failed to stand against the alien invaders, you must succeed. To do so, you must make strategic use of the resources available to you. You must launch Interceptors to shoot down alien UFOs, assign soldiers to key missions, research alien technology, and use that technology to defend your base &mdash; all while trying to keep the world from collapsing just long enough that you can coordinate one final mission to repel the invaders for good.\n\nOne of the more notable aspects of XCOM: The Board Game is the way that it incorporates a free and innovative digital app into the core of its gameplay. This digital companion will be available both as a downloadable app and as an online tool.\n\nThe app's primary function is to coordinate the escalating alien invasion, randomly selecting from one of five different invasion plans. Each invasion plan represents a general outline that the alien commanders will use to coordinate the arrival of new UFOs, plan strikes against your base, and respond to your successes or failures as it seeks to conquer Earth. The app manages all of these tasks and heightens the game's tension as it forces you to respond in real-time. Then, after you move quickly to coordinate your response, you engage the enemy in the untimed resolution phase and feed the results to the app. Based upon these results, the app launches the invasion's next strikes.\n\nAdditionally, the app teaches you the rules, controls the information that your satellites provide you, and tracks the progress of your resistance efforts, even as it allows you to enjoy the game at any of three levels of difficulty: Easy, Normal, or Hard.\n\nThe use of this app does more than simply streamline your play experience and track your turns in real-time; it also permits a uniquely dynamic turn structure. While the variety of game phases remains the same from round to round, the order in which you and your friends must play through them may change, as may the number of a given phase. As a result, while you'll want to know where UFOs appear before you deploy your Interceptors, the alien invaders may be able to disrupt your satellite intel and force you to deploy your Interceptors on patrol with limited or no knowledge of the UFOs current whereabouts. Similarly, you may be forced to think about the costs of resolving the world&rsquo;s crises before you know how many troops you&rsquo;ll need to commit to your base defense.\n\nThe effect of the app is to immerse you deep into the dramatic tension at the core of XCOM: The Board Game, and it ensures that the game presents a challenging and cooperative (or solo) experience like no other. Just like the XCOM department heads that you represent, you'll need to keep cool heads in order to prevail.\n\n",
+  "year": 2015,
+  "complexity": 2.9069,
+  "players": "1-4",
+  "bgg_rating": 6.97341,
+  "bayes_average": 6.62537,
+  "play_time": "60-120 min",
+  "min_age": 14,
+  "designer": "Eric M. Lang",
+  "publisher": "Fantasy Flight Games, 2K Games, Inc., ADC Blackfire Entertainment, Edge Entertainment, Firaxis Games, Inc., Galakta, Galápagos Jogos, Giochi Uniti, Heidelberger Spieleverlag",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/1E7ghRKcegsb941W1QwrOw__small/img/OQe2YrchPfNyh_LvUx6vCEWGei4=/fit-in/200x150/filters:strip_icc()/pic2247621.jpg",
+  "image": "https://cf.geekdo-images.com/1E7ghRKcegsb941W1QwrOw__original/img/f73J1UFyuBzmOAU8Lt-hy0NkiKs=/0x0/filters:format(jpeg)/pic2247621.jpg",
+  "categories": [
+    "Real-time",
+    "Science Fiction",
+    "Video Game Theme"
+  ],
+  "mechanics": [
+    "Cooperative Game",
+    "Dice Rolling",
+    "Hand Management",
+    "Push Your Luck",
+    "Real-Time",
+    "Variable Player Powers"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 9504,
+  "owned": 15092,
+  "wishing": 2563,
+  "trading": 478,
+  "wanting": 287
+}

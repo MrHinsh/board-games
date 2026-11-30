@@ -1,0 +1,35 @@
+{
+  "id": 284616,
+  "name": "Small Samurai Empires",
+  "description": "Small Samurai Empires is an action-programming area-control game for 2-4 players, where players are fighting for control of Japan with their armies of Samurai!\n\nA game of Small Samurai Empires is played in 3 Eras, each consisting of 2 rounds. Each round, players will take turns placing order tokens facedown on one of the slots available in the 4 regions of Japan. When all players have placed their tokens and filled all the token slots, they will be revealed and resolved one by one by the owner of the token. These order tokens will enable the players to recruit mighty Samurai armies, move their armies to conquer provinces, build castles to defend and maintain control of their provinces and do other meaningful actions.\n\nAt the end of each of the three Eras, players will score points depending on the regions they control and their value, which can change during as the game progresses. Finally, the player with the most points at the end of the game is the winner!\n\n&mdash;description from the publisher\n\n",
+  "year": 2020,
+  "complexity": 2.75,
+  "players": "2-4",
+  "bgg_rating": 7.51617,
+  "bayes_average": 6.0814,
+  "play_time": "45-90 min",
+  "min_age": 13,
+  "designer": "Milan Tasevski",
+  "publisher": "Archona Games, Boardgames Invasion, CrowD Games, Joy Town Games, Légion Distribution",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/MY-qQfAo_fIndVmhZQGxCA__small/img/fRL-DNqxR-Y9bol0DNsTxzYuxI8=/fit-in/200x150/filters:strip_icc()/pic9863059.jpg",
+  "image": "https://cf.geekdo-images.com/MY-qQfAo_fIndVmhZQGxCA__original/img/6tQMfTuVhRmDK-2Y0klFpaYGh8Q=/0x0/filters:format(jpeg)/pic9863059.jpg",
+  "categories": [
+    "Abstract Strategy",
+    "Medieval"
+  ],
+  "mechanics": [
+    "Action Queue",
+    "Area Majority / Influence",
+    "Area Movement",
+    "End Game Bonuses",
+    "Order Counters"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 1023,
+  "owned": 2467,
+  "wishing": 522,
+  "trading": 45,
+  "wanting": 99
+}

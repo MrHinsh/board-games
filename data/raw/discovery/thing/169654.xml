@@ -1,0 +1,149 @@
+<item type="boardgame" id="169654">
+  <thumbnail>https://cf.geekdo-images.com/owyKXaa5SPB2HG9F_MueNQ__small/img/poEY0PMTpz4X_SOUaPjs6G7qr7o=/fit-in/200x150/filters:strip_icc()/pic3169827.png</thumbnail>
+  <image>https://cf.geekdo-images.com/owyKXaa5SPB2HG9F_MueNQ__original/img/gOmpUB3hM7Ap9o-kDsV8ZVBVYXA=/0x0/filters:format(png)/pic3169827.png</image>
+  <name type="primary" sortindex="1" value="Deep Sea Adventure" />
+  <name type="alternate" sortindex="1" value="Diepzee Avontuur" />
+  <name type="alternate" sortindex="1" value="Ponorka" />
+  <name type="alternate" sortindex="1" value="Tiefseeabenteuer" />
+  <name type="alternate" sortindex="1" value="Предельное погружение" />
+  <name type="alternate" sortindex="1" value="海底探険" />
+  <name type="alternate" sortindex="1" value="해저탐험" />
+  <description>A group of poor explorers hoping to get rich quickly heads out to recover treasures from some undersea ruins. They're all rivals, but their budgets force them all to share a single rented submarine. In the rented submarine, they all have to share a single tank of air, as well. If they don't get back to the sub before they run out of air, they'll drop all their treasure. Now it's time to see who can bring home the greatest riches.
+
+Game Objective
+The game takes place over 3 rounds, and the player to gain the most points over the 3 rounds is the winner. In order to gain points, you must bring the most ruins chips back to the submarine. You can only return to the submarine once per round, and you cannot progress more after returning. You cannot return to the submarine without bringing any ruins chips.
+
+Turn Progression
+On their turns, players conduct steps 1-4 listed below. Players take turns, going clockwise around the board, and the round ends when all players have returned to the submarine, or if the air runs out at the beginning of someone's turn.
+
+1) Declare if you will turn back or not.
+2) Reduce air.
+3) Roll the dice and advance your game piece.
+4) Search. (When you have stopped moving, select one of A-C below)
+     A) Do nothing.
+     B) Pick up ruins chip.
+     C) Place a ruins chip.
+
+</description>
+  <yearpublished value="2014" />
+  <minplayers value="2" />
+  <maxplayers value="6" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="299">
+    <results numplayers="1">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="3" />
+      <result value="Not Recommended" numvotes="213" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="2" />
+      <result value="Recommended" numvotes="114" />
+      <result value="Not Recommended" numvotes="126" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="60" />
+      <result value="Recommended" numvotes="170" />
+      <result value="Not Recommended" numvotes="22" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="184" />
+      <result value="Recommended" numvotes="81" />
+      <result value="Not Recommended" numvotes="3" />
+    </results>
+    <results numplayers="5">
+      <result value="Best" numvotes="108" />
+      <result value="Recommended" numvotes="112" />
+      <result value="Not Recommended" numvotes="16" />
+    </results>
+    <results numplayers="6">
+      <result value="Best" numvotes="50" />
+      <result value="Recommended" numvotes="113" />
+      <result value="Not Recommended" numvotes="60" />
+    </results>
+    <results numplayers="6+">
+      <result value="Best" numvotes="4" />
+      <result value="Recommended" numvotes="3" />
+      <result value="Not Recommended" numvotes="163" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 4 players" />
+    <result name="recommmendedwith" value="Recommended with 3–6 players" />
+  </poll-summary>
+  <playingtime value="30" />
+  <minplaytime value="30" />
+  <maxplaytime value="30" />
+  <minage value="8" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="90">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="1" />
+      <result value="5" numvotes="7" />
+      <result value="6" numvotes="31" />
+      <result value="8" numvotes="44" />
+      <result value="10" numvotes="5" />
+      <result value="12" numvotes="1" />
+      <result value="14" numvotes="0" />
+      <result value="16" numvotes="0" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="1" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="36">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="36" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="0" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="0" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="0" />
+      <result level="5" value="Unplayable in another language" numvotes="0" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1017" value="Dice" />
+  <link type="boardgamecategory" id="1020" value="Exploration" />
+  <link type="boardgamecategory" id="1008" value="Nautical" />
+  <link type="boardgamecategory" id="1030" value="Party Game" />
+  <link type="boardgamemechanic" id="2072" value="Dice Rolling" />
+  <link type="boardgamemechanic" id="2007" value="Pick-up and Deliver" />
+  <link type="boardgamemechanic" id="2661" value="Push Your Luck" />
+  <link type="boardgamemechanic" id="3141" value="Retirement" />
+  <link type="boardgamemechanic" id="2035" value="Roll / Spin and Move" />
+  <link type="boardgamemechanic" id="2939" value="Track Movement" />
+  <link type="boardgamefamily" id="104952" value="Digital Implementations: Apple App Store" />
+  <link type="boardgamefamily" id="77349" value="Digital Implementations: Steam" />
+  <link type="boardgamefamily" id="50007" value="Theme: Submarines" />
+  <link type="boardgamefamily" id="75775" value="Theme: Treasure Diving" />
+  <link type="boardgameexpansion" id="349150" value="Deep Sea Adventure: Expansion Dice" />
+  <link type="boardgamecompilation" id="427866" value="Deep Sea Adventure Boost" />
+  <link type="boardgameimplementation" id="427866" value="Deep Sea Adventure Boost" />
+  <link type="boardgameimplementation" id="330403" value="Moon Adventure" />
+  <link type="boardgamedesigner" id="50009" value="Jun Sasaki" />
+  <link type="boardgamedesigner" id="94723" value="Goro Sasaki" />
+  <link type="boardgameartist" id="50009" value="Jun Sasaki" />
+  <link type="boardgamepublisher" id="22649" value="Oink Games" />
+  <link type="boardgamepublisher" id="52588" value="4 Kavky" />
+  <link type="boardgamepublisher" id="4785" value="Ghenos Games" />
+  <link type="boardgamepublisher" id="50993" value="Hachette Boardgames UK" />
+  <link type="boardgamepublisher" id="34801" value="Lavka Games" />
+  <link type="boardgamepublisher" id="38846" value="PopcornEdu" />
+  <link type="boardgamepublisher" id="39774" value="Tower Tactic Games" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="21592" />
+      <average value="6.85553" />
+      <bayesaverage value="6.6801" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="961" bayesaverage="6.6801" />
+        <rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="316" bayesaverage="6.70736" />
+      </ranks>
+      <stddev value="1.30095" />
+      <median value="0" />
+      <owned value="38294" />
+      <trading value="480" />
+      <wanting value="280" />
+      <wishing value="3186" />
+      <numcomments value="3605" />
+      <numweights value="491" />
+      <averageweight value="1.1853" />
+    </ratings>
+  </statistics>
+</item>

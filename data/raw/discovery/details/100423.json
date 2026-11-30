@@ -1,0 +1,44 @@
+{
+  "id": 100423,
+  "name": "Elder Sign",
+  "description": "Game description from the publisher:\n\nIt is 1926, and the museum's extensive collection of exotic curios and occult artifacts poses a threat to the barriers between our world and the elder evils lurking between dimensions. Gates to the beyond begin to leak open, and terrifying creatures of increasing strength steal through them. Animals, the mad, and those of more susceptible minds are driven to desperation by the supernatural forces the portals unleash. Only a handful of investigators race against time to locate the eldritch symbols necessary to seal the portals forever. Only they can stop the Ancient One beyond from finding its way to Earth and reducing humanity to cinders.\n\nElder Sign is a fast-paced, cooperative dice game of supernatural intrigue for one to eight players by Richard Launius and Kevin Wilson, the designers of Arkham Horror. Players take the roles of investigators racing against time to stave off the imminent return of the Ancient One. Armed with tools, allies, and occult knowledge, investigators must put their sanity and stamina to the test as they adventure to locate Elder Signs, the eldritch symbols used to seal away the Ancient Ones and win the game.\n\nTo locate Elder Signs, investigators must successfully endure Adventures within the museum and its environs. A countdown mechanism makes an Ancient One appear if the investigators are not quick enough. The investigators must then battle the Ancient One. A clever and thematic dice mechanism pits their exploration against monsters and the sheer difficulty of staying sane and healthy, all within the standard game duration of one to two hours.\n\n",
+  "year": 2011,
+  "complexity": 2.342,
+  "players": "1-8",
+  "bgg_rating": 6.96759,
+  "bayes_average": 6.7729,
+  "play_time": "90 min",
+  "min_age": 13,
+  "designer": "Richard Launius, Kevin Wilson",
+  "publisher": "Fantasy Flight Games, ADC Blackfire Entertainment, Arclight Games, Delta Vision Publishing, Edge Entertainment, Galakta, Galápagos Jogos, Geekach LLC, Heidelberger Spieleverlag, Hobby World, Stratelibri, Wargames Club Publishing",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/wNCSCl961fMzDUhwetfjTg__small/img/sc0S7TSpC40Mg9EEmufj-XqXcBw=/fit-in/200x150/filters:strip_icc()/pic1236119.jpg",
+  "image": "https://cf.geekdo-images.com/wNCSCl961fMzDUhwetfjTg__original/img/H-iLs6JcceMk96bYON5c9PFUag8=/0x0/filters:format(jpeg)/pic1236119.jpg",
+  "categories": [
+    "Adventure",
+    "Card Game",
+    "Dice",
+    "Fantasy",
+    "Fighting",
+    "Horror",
+    "Novel-based"
+  ],
+  "mechanics": [
+    "Cooperative Game",
+    "Dice Rolling",
+    "Die Icon Resolution",
+    "Modular Board",
+    "Re-rolling and Locking",
+    "Solo / Solitaire Game",
+    "Variable Player Powers"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    315937
+  ],
+  "num_ratings": 26494,
+  "owned": 44633,
+  "wishing": 3604,
+  "trading": 974,
+  "wanting": 302
+}

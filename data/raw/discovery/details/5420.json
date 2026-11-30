@@ -1,0 +1,33 @@
+{
+  "id": 5420,
+  "name": "Assassin: The Final Game",
+  "description": "The object of the game is to arrange the assassination of all opposing players and thereby take control of world traffic \nin illegally obtained commodities (drugs, plutonium, munitions, oil, secrets, diamonds and gold).\n\nAs you move around the board, you can buy and sell the commodities as indicated in each city.  All cards cost the same but have varying resale values (some are even worthless).  Complete sets are worth more, and some commodities are worth more than others.\n\nAssassination can be attempted if you land on one of the two Assassination squares, on the same square as your victim, or once per go around the board if you have enough money (500 k$, forfeiting your turn to do so).  Hired Assassins come in three classes (A through C), the cheaper being less proficient in weaponry than the more expensive ones (A: five weapons; C: three weapons).\n\nAssassinations are resolved by drawing an Assassin card and comparing it with a Location card; each location lists permissible weapons --if the assassin isn't proficient with at least one of those, too bad.  If he is, you draw a Weapon card to see if he managed to find/smuggle one of the needed weapons.  Assuming the three cards show a match, the designated weapon(s) lists a number that needs to be matched on the dice.  An assassinated player is eliminated.\n\nTo defend, you may offer 1 M$ to the player who ordered the assassination just before the dice are rolled, or you may hire an assassin of your own as a bodyguard.\n\n",
+  "year": 1980,
+  "complexity": 1.5556,
+  "players": "2-4",
+  "bgg_rating": 4.963,
+  "bayes_average": 5.46828,
+  "play_time": "90 min",
+  "min_age": 12,
+  "designer": "Douglas Alan Byrne",
+  "publisher": "Alga, Southold Game Corp.",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/SH9fjqcU6vorYs-KKgtphA__small/img/1y7QEw0cu3MWpN-DrWBHYo0JT_0=/fit-in/200x150/filters:strip_icc()/pic227433.jpg",
+  "image": "https://cf.geekdo-images.com/SH9fjqcU6vorYs-KKgtphA__original/img/3LWaJjALC9p7Ld4tq5q_6BgoetI=/0x0/filters:format(jpeg)/pic227433.jpg",
+  "categories": [
+    "Murder / Mystery",
+    "Spies / Secret Agents"
+  ],
+  "mechanics": [
+    "Commodity Speculation",
+    "Pick-up and Deliver",
+    "Roll / Spin and Move"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 100,
+  "owned": 138,
+  "wishing": 18,
+  "trading": 11,
+  "wanting": 5
+}

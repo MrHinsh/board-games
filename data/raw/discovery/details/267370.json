@@ -1,0 +1,35 @@
+{
+  "id": 267370,
+  "name": "Cities: Skylines – The Board Game",
+  "description": "Cities: Skylines &ndash; The Board Game is a co-operative game based on the popular computer game of the same name by Paradox Interactive.\n\nGameplay starts with four land boards being visible, the exact number varying depending on the scenario. The goal is to finish a number of milestones and to make the inhabitants of your city happy. At the start of each milestone, one additional board is bought, flipped over from its nature side to its developed side. Players have personal cards that show what they can build, and ideally they discuss and plan with the other players how to best develop the city. The cards show what effects the building will have on the city, for example increasing the need for garbage collection, decreasing crime, or giving a bonus if placed next to a park.\n\nCardboard tiles represent residential, commercial, industrial, and other buildings, and they have varied base shapes that are placed on the developed boards on the grid.\n\nWhen the players have developed the city to the next milestone, they choose which new board to buy to expand the city, score their current happiness, and start a new milestone. When the last milestone is finished, the game ends, then the total happiness score is summed. There is only one city treasury, and all players add to it when they make money for the city and take money from it for building a hospital or buying a new board. Making sure you have enough money is an important aspect of the game for if you run out of money, you go bankrupt and lose.\n\nA series of scenarios teach the game in steps, with each new step introducing new parts of the game. The full game with News, Unique buildings, Policies and Roles vary greatly from game to game, as players are provided with new challenges by the emergent behavior of the city.\n\n",
+  "year": 2019,
+  "complexity": 2.3968,
+  "players": "1-4",
+  "bgg_rating": 6.48453,
+  "bayes_average": 5.87725,
+  "play_time": "70 min",
+  "min_age": 10,
+  "designer": "Rustan Håkansson",
+  "publisher": "KOSMOS, Ghenos Games, IELLO",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/6_OCm7GyUcpGMfxbBzEDPA__small/img/SA97UxxPgicU2zACFD7wXzLoASg=/fit-in/200x150/filters:strip_icc()/pic4792770.jpg",
+  "image": "https://cf.geekdo-images.com/6_OCm7GyUcpGMfxbBzEDPA__original/img/66NOJOkugCXZeZdaembNBI_iGFg=/0x0/filters:format(jpeg)/pic4792770.jpg",
+  "categories": [
+    "City Building",
+    "Video Game Theme"
+  ],
+  "mechanics": [
+    "Cooperative Game",
+    "Hand Management",
+    "Modular Board",
+    "Tile Placement",
+    "Variable Player Powers"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 1632,
+  "owned": 3192,
+  "wishing": 663,
+  "trading": 142,
+  "wanting": 66
+}

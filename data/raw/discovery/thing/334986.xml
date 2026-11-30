@@ -1,0 +1,145 @@
+<item type="boardgame" id="334986">
+  <thumbnail>https://cf.geekdo-images.com/YU8rm_FMnKHS2GPDFvLb6g__small/img/7Y2W9IVJ3_YmOQfaoZz8XVPoUM0=/fit-in/200x150/filters:strip_icc()/pic7068528.png</thumbnail>
+  <image>https://cf.geekdo-images.com/YU8rm_FMnKHS2GPDFvLb6g__original/img/6umYavtw4Iw41gTtBZhNS7LrKIA=/0x0/filters:format(png)/pic7068528.png</image>
+  <name type="primary" sortindex="1" value="Daybreak" />
+  <name type="alternate" sortindex="1" value="e-Mission" />
+  <name type="alternate" sortindex="1" value="eミッション" />
+  <name type="alternate" sortindex="3" value="A holnap társadalma" />
+  <name type="alternate" sortindex="1" value="Nowy świt" />
+  <name type="alternate" sortindex="1" value="Rozbřesk" />
+  <name type="alternate" sortindex="1" value="Рассвет" />
+  <name type="alternate" sortindex="1" value="曙光计划" />
+  <name type="alternate" sortindex="1" value="데이브레이크" />
+  <description>Daybreak is a co-operative game about climate action. Each player controls a world power, deploying policies and technologies to both dismantle the engine of global heating and to build resilient societies that protect people from life-threatening crises.
+
+If the global temperature gets too high, or if too many people from any world power are in crisis, everyone loses. But if you work together to draw down global emissions to net-zero, you all win!
+
+</description>
+  <yearpublished value="2023" />
+  <minplayers value="1" />
+  <maxplayers value="4" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="188">
+    <results numplayers="1">
+      <result value="Best" numvotes="33" />
+      <result value="Recommended" numvotes="76" />
+      <result value="Not Recommended" numvotes="21" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="61" />
+      <result value="Recommended" numvotes="81" />
+      <result value="Not Recommended" numvotes="3" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="43" />
+      <result value="Recommended" numvotes="80" />
+      <result value="Not Recommended" numvotes="6" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="58" />
+      <result value="Recommended" numvotes="61" />
+      <result value="Not Recommended" numvotes="18" />
+    </results>
+    <results numplayers="4+">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="4" />
+      <result value="Not Recommended" numvotes="86" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 2 players" />
+    <result name="recommmendedwith" value="Recommended with 1–4 players" />
+  </poll-summary>
+  <playingtime value="120" />
+  <minplaytime value="60" />
+  <maxplaytime value="120" />
+  <minage value="10" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="33">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="0" />
+      <result value="5" numvotes="0" />
+      <result value="6" numvotes="0" />
+      <result value="8" numvotes="4" />
+      <result value="10" numvotes="15" />
+      <result value="12" numvotes="13" />
+      <result value="14" numvotes="1" />
+      <result value="16" numvotes="0" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="15">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="0" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="0" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="7" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="6" />
+      <result level="5" value="Unplayable in another language" numvotes="2" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1002" value="Card Game" />
+  <link type="boardgamecategory" id="1021" value="Economic" />
+  <link type="boardgamecategory" id="1094" value="Educational" />
+  <link type="boardgamecategory" id="1084" value="Environmental" />
+  <link type="boardgamemechanic" id="2903" value="Automatic Resource Growth" />
+  <link type="boardgamemechanic" id="2023" value="Cooperative Game" />
+  <link type="boardgamemechanic" id="2856" value="Die Icon Resolution" />
+  <link type="boardgamemechanic" id="2850" value="Events" />
+  <link type="boardgamemechanic" id="2040" value="Hand Management" />
+  <link type="boardgamemechanic" id="3001" value="Layering" />
+  <link type="boardgamemechanic" id="2981" value="Melding and Splaying" />
+  <link type="boardgamemechanic" id="3099" value="Multi-Use Cards" />
+  <link type="boardgamemechanic" id="2004" value="Set Collection" />
+  <link type="boardgamemechanic" id="2070" value="Simulation" />
+  <link type="boardgamemechanic" id="2020" value="Simultaneous Action Selection" />
+  <link type="boardgamemechanic" id="2819" value="Solo / Solitaire Game" />
+  <link type="boardgamemechanic" id="3100" value="Tags" />
+  <link type="boardgamemechanic" id="2849" value="Tech Trees / Tech Tracks" />
+  <link type="boardgamemechanic" id="2015" value="Variable Player Powers" />
+  <link type="boardgamemechanic" id="2897" value="Variable Set-up" />
+  <link type="boardgamefamily" id="64952" value="Components: Map (Global Scale)" />
+  <link type="boardgamefamily" id="76292" value="Crowdfunding: BackerKit" />
+  <link type="boardgamefamily" id="70360" value="Digital Implementations: Board Game Arena" />
+  <link type="boardgamefamily" id="73596" value="Digital Implementations: TableTop Simulator Mod (TTS)" />
+  <link type="boardgamefamily" id="27646" value="Mechanism: Tableau Building" />
+  <link type="boardgamefamily" id="22811" value="Theme: Climate Change" />
+  <link type="boardgamefamily" id="76250" value="Theme: Environmental Protection / Degradation / Pollution" />
+  <link type="boardgamefamily" id="48871" value="Theme: Nature" />
+  <link type="boardgamefamily" id="66167" value="Theme: Science" />
+  <link type="boardgamefamily" id="103874" value="Theme: Solarpunk" />
+  <link type="boardgameaccessory" id="446795" value="Daybreak:  The GiftForge Insert" />
+  <link type="boardgamedesigner" id="378" value="Matt Leacock" />
+  <link type="boardgamedesigner" id="135581" value="Matteo Menapace" />
+  <link type="boardgameartist" id="102561" value="Mads Berg" />
+  <link type="boardgamepublisher" id="46474" value="CMYK" />
+  <link type="boardgamepublisher" id="157" value="asmodee" />
+  <link type="boardgamepublisher" id="8820" value="Gémklub" />
+  <link type="boardgamepublisher" id="4785" value="Ghenos Games" />
+  <link type="boardgamepublisher" id="1391" value="Hobby Japan" />
+  <link type="boardgamepublisher" id="18852" value="Hobby World" />
+  <link type="boardgamepublisher" id="8291" value="Korea Boardgames" />
+  <link type="boardgamepublisher" id="33626" value="Lucky Duck Games" />
+  <link type="boardgamepublisher" id="7992" value="MINDOK" />
+  <link type="boardgamepublisher" id="38" value="Schmidt Spiele" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="7115" />
+      <average value="7.66132" />
+      <bayesaverage value="7.07949" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="416" bayesaverage="7.07949" />
+        <rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="279" bayesaverage="7.16723" />
+      </ranks>
+      <stddev value="1.34189" />
+      <median value="0" />
+      <owned value="12569" />
+      <trading value="131" />
+      <wanting value="351" />
+      <wishing value="4293" />
+      <numcomments value="1272" />
+      <numweights value="232" />
+      <averageweight value="2.8836" />
+    </ratings>
+  </statistics>
+</item>

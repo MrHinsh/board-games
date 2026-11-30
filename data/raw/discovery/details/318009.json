@@ -1,0 +1,40 @@
+{
+  "id": 318009,
+  "name": "Dinosaur Island: Rawr 'n Write",
+  "description": "Dinosaur Island: Rawr 'n Write is a roll-and-write version of the critically-acclaimed game Dinosaur Island.\n\nDinosaur Island: Rawr &lsquo;n Write is a unique game in which players draft dice and then use those drafted dice as workers in a worker placement phase. Then, a fun polyomino puzzle ensues as you try and fit all your attractions and Dinosaurs into your park while buildings roads and routes to the exits for bonus points. At the end of the game, have more victory points than your opponents to win!\n\n",
+  "year": 2021,
+  "complexity": 2.8607,
+  "players": "1-4",
+  "bgg_rating": 7.64737,
+  "bayes_average": 6.8962,
+  "play_time": "30-45 min",
+  "min_age": 10,
+  "designer": "Brian Lewis, David McGregor, Marissa Misura",
+  "publisher": "Pandasaurus Games, Catch Up Games, MINDOK, Skellig Games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/xRP9jo5gfwhfFkgxQBgWTw__small/img/Ax_lCMYmPvnu1qYP0-nRAjcVBO8=/fit-in/200x150/filters:strip_icc()/pic5622932.png",
+  "image": "https://cf.geekdo-images.com/xRP9jo5gfwhfFkgxQBgWTw__original/img/h-5jmA7e2JrfO9DM9OKy0S2MDjw=/0x0/filters:format(png)/pic5622932.png",
+  "categories": [
+    "Animals",
+    "Dice",
+    "Science Fiction"
+  ],
+  "mechanics": [
+    "Connections",
+    "Dice Rolling",
+    "Grid Coverage",
+    "Network and Route Building",
+    "Open Drafting",
+    "Paper-and-Pencil",
+    "Worker Placement with Dice Workers"
+  ],
+  "reimplements": [
+    221194
+  ],
+  "reimplemented_by": [],
+  "num_ratings": 4808,
+  "owned": 11772,
+  "wishing": 1585,
+  "trading": 204,
+  "wanting": 168
+}

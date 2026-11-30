@@ -1,0 +1,38 @@
+{
+  "id": 140934,
+  "name": "Arboretum",
+  "description": "Arboretum is a strategy card game for 2-4 players, aged 10 and up, that combines set collection, tile-laying and hand management while playing in about 25 minutes. Players try to have the most points at the end of the game by creating beautiful garden paths for their visitors.\n\nThe deck has 80 cards in ten different colors, with each color featuring a different species of tree; each color has cards numbered 1 through 8, and the number of colors used depends on the number of players. Players start with a hand of seven cards. On each turn, a player draws two cards (from the deck or one or more of the discard piles), lays a card on the table as part of her arboretum, then discards a card to her personal discard pile.\n\nWhen the deck is exhausted, players compare the cards that remain in their hands to determine who can score each color. For each color, the player(s) with the highest value of cards in hand of that color scores for a path of trees in her arboretum that begins and ends with that color; a path is a orthogonally adjacent chain of cards with increasing values. For each card in a path that scores, the player earns one point; if the path consists solely of trees of the color being scored, the player scores two points per card. If a player doesn't have the most value for a color, she scores zero points for a path that begins and ends with that color. Whoever has the most points wins.\n\n",
+  "year": 2015,
+  "complexity": 2.1144,
+  "players": "2-4",
+  "bgg_rating": 7.23543,
+  "bayes_average": 7.05357,
+  "play_time": "30 min",
+  "min_age": 8,
+  "designer": "Dan Cassar",
+  "publisher": "Filosofia Éditions, Renegade Game Studios, Z-Man Games, ABACUSSPIELE, Ako Game, Banana Games, Conclave Editora, Fractal Juegos, Gen-X Games (GenX), Korea Boardgames, Lavka Games, MIPL, Raven Distribution, Rebel Sp. z o.o., TLAMA games, Vagabund, WoodCat",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/XYOn10oXBrDqHySf0jvnyQ__small/img/X6V1M2nZOinTgwE0KIBfup_QrCw=/fit-in/200x150/filters:strip_icc()/pic4172124.png",
+  "image": "https://cf.geekdo-images.com/XYOn10oXBrDqHySf0jvnyQ__original/img/RMi0pEsP8agfH-tgYkeRGilD3oo=/0x0/filters:format(png)/pic4172124.png",
+  "categories": [
+    "Card Game",
+    "Number"
+  ],
+  "mechanics": [
+    "Connections",
+    "Hand Management",
+    "Move Through Deck",
+    "Open Drafting",
+    "Ordering",
+    "Pattern Building",
+    "Set Collection",
+    "Square Grid"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 24372,
+  "owned": 43969,
+  "wishing": 6328,
+  "trading": 713,
+  "wanting": 525
+}

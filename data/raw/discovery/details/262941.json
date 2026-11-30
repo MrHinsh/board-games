@@ -1,0 +1,42 @@
+{
+  "id": 262941,
+  "name": "Dominant Species: Marine",
+  "description": "Sixty-Something Millions of Years Ago &mdash; A great ice age has ended. With massive warming altering the globe, another titanic struggle for supremacy has unwittingly commenced between the varying animal species.\n\nDominant Species: Marine is a game that abstractly recreates a small portion of ancient history: the ending of an onerous ice age and what that entails for the living creatures trying to adapt to the slowly-changing earth.\n\nEach player will assume the role of one of four major aquatic-based animal classes &mdash; reptiles, fish, cephalopod or crustacean. Each begins the game more or less in a state of natural balance in relation to one another. But that won&rsquo;t last: It is indeed &ldquo;survival of the fittest.&rdquo;\n\nThrough wily action pawn placement, you will attempt to thrive in as many different habitats as possible in order to claim powerful card effects. You will also want to propagate your individual species in order to earn victory points for your animal. You will be aided in these endeavors via speciation, migration and adaptation actions, among others.\n\nAll of this eventually leads to the end game &ndash; the final ascent of a vast tropical ocean and its shorelines &ndash; where the player having accumulated the most victory points will have their animal crowned the Dominant Species.\n\nBut somebody better become dominant quickly, because there&rsquo;s a large asteroid heading this way....\n\nGame Play\n\nThe large hexagonal tiles are used throughout the game to create an ever-expanding interpretation of the main ocean on earth as it might have appeared tens of millions of years ago. The smaller Hydrothermal Vent tiles will be placed atop some of the larger tiles throughout play, converting them into Vents in the process.\n\nThe action pawns drive the game. Each pawn allows a player to perform the various actions that can be taken&mdash;such as speciation, environmental change, migration or evolution. When placed on the action display, a pawn will immediately trigger that particular action for its owning player. Dominant Species: Marine includes new &ldquo;special&rdquo; pawns that can be acquired during the course of play. These special pawns have enhanced placement capabilities over the &ldquo;basic&rdquo; pawns that each player begins the game with.\n\nGenerally, players will be trying to enhance their own animal&rsquo;s survivability while simultaneously trying to hinder that of their opponents&rsquo;&mdash;hopefully collecting valuable victory points along the way. The various cards will aid in these efforts, giving players useful one-time abilities, ongoing benefits, or an opportunity for recurring VP gains.\n\nThroughout the game species cubes will be added to, moved about on, and removed from the tiles in play (&ldquo;earth&rdquo;). Element disks will be added to and removed from both animals and earth.\n\nWhen the game ends, players will conduct a final scoring of each tile and score their controlled special pawns&mdash;after which the player controlling the animal with the highest VP total wins the game.\n\nDominant Species Veterans\n\nFor players of the original Dominant Species, this iteration introduces several key evolutions to the system (pun definitely intended): \n\n     Actions are taken immediately whenever a pawn is placed instead of waiting to execute actions after all pawns are on the board. This gives players a bit more flexibility in their strategy, doesn&rsquo;t increase game time when more pawns are acquired by players, and lessens the brain-burn quite a bit since it alleviates the burden of having to plan out an entire turn in advance. \n     Domination is no longer on a per-tile basis, and is no longer &lsquo;competitive&rsquo; with other players. In this game you check dominance for each element type over the entire earth, and whether or not you dominate an element type is independent of whether one or more opponents also dominate it. Domination of an element is how you acquire &ndash; and try to maintain &ndash; control of the special pawns.\n     Animals no longer have default special abilities. Now, players are dealt 3 Trait cards during setup, choosing one to keep and putting the others back in the box. The chosen Trait gives their animal one of eighteen unique abilities spread amongst the Trait cards. \n     Acquiring special pawns through domination gives a player great flexibility in planning and executing a strategy. Special pawns can &lsquo;bump&rsquo; an opponent&rsquo;s basic pawn in order to take an action that would otherwise be blocked. They can be placed anywhere on the action display (where basic pawns must be placed in top-to-bottom order only). There are powerful action spaces where only a special pawn can be placed. And at the end of the game, each special pawn awards its owner VPs according to its highest achieved dominance value.\n\n\n&mdash;description from the publisher\n\n",
+  "year": 2021,
+  "complexity": 3.7099,
+  "players": "2-4",
+  "bgg_rating": 7.8403,
+  "bayes_average": 6.79264,
+  "play_time": "90-150 min",
+  "min_age": 14,
+  "designer": "Chad Jensen",
+  "publisher": "GMT Games, Banana Games, Board Game Rookie, Fox in the Box, GaGa Games, PHALANX, Udo Grebe Gamedesign, 狗吠火車",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/UTBiMz6852dq3K_yfpgpLQ__small/img/JNsz6atITE84iWPiiq7ki1LaSGY=/fit-in/200x150/filters:strip_icc()/pic5998666.jpg",
+  "image": "https://cf.geekdo-images.com/UTBiMz6852dq3K_yfpgpLQ__original/img/tDNHjJ6160FjCjpY8oJuaNPQ7_k=/0x0/filters:format(jpeg)/pic5998666.jpg",
+  "categories": [
+    "Animals",
+    "Environmental",
+    "Prehistoric"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Grid Movement",
+    "Hexagon Grid",
+    "Map Addition",
+    "Open Drafting",
+    "Tile Placement",
+    "Variable Phase Order",
+    "Variable Player Powers",
+    "Worker Placement"
+  ],
+  "reimplements": [
+    62219
+  ],
+  "reimplemented_by": [],
+  "num_ratings": 3068,
+  "owned": 5691,
+  "wishing": 1749,
+  "trading": 109,
+  "wanting": 238
+}

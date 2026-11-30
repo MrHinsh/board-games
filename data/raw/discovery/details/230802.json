@@ -1,0 +1,45 @@
+{
+  "id": 230802,
+  "name": "Azul",
+  "description": "Introduced by the Moors, azulejos (originally white and blue ceramic tiles) were fully embraced by the Portuguese when their king Manuel I, on a visit to the Alhambra palace in Southern Spain, was mesmerized by the stunning beauty of the Moorish decorative tiles. The king, awestruck by the interior beauty of the Alhambra, immediately ordered that his own palace in Portugal be decorated with similar wall tiles. As a tile-laying artist, you have been challenged to embellish the walls of the Royal Palace of Evora.\n\nIn the game Azul, players take turns drafting colored tiles from suppliers to their player board. Later in the round, players score points based on how they've placed their tiles to decorate the palace. Extra points are scored for specific patterns and completing sets; wasted supplies harm the player's score. The player with the most points at the end of the game wins.\n\n",
+  "year": 2017,
+  "complexity": 1.7747,
+  "players": "2-4",
+  "bgg_rating": 7.70829,
+  "bayes_average": 7.59974,
+  "play_time": "30-45 min",
+  "min_age": 8,
+  "designer": "Michael Kiesling",
+  "publisher": "Next Move Games, Plan B Games, Belleville (Бельвіль), Broadway Toys LTD, Da Vinci Board Game, Divercentro, Galápagos Jogos, Gémklub, Ghenos Games, Green Elephant Games, Hobby Japan, KADABRA, Kaissa Chess & Games, Korea Boardgames, Lacerta, Maldón, MINDOK, MIPL, Orangutan Games, Pegasus Spiele, Rebel Sp. z o.o., Tower Tactic Games, TWOPLUS Games, Zvezda",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/aPSHJO0d0XOpQR5X-wJonw__small/img/ccsXKrdGJw-YSClWwzVUwk5Nh9Y=/fit-in/200x150/filters:strip_icc()/pic6973671.png",
+  "image": "https://cf.geekdo-images.com/aPSHJO0d0XOpQR5X-wJonw__original/img/AkbtYVc6xXJF3c9EUrakklcclKw=/0x0/filters:format(png)/pic6973671.png",
+  "categories": [
+    "Abstract Strategy",
+    "Renaissance"
+  ],
+  "mechanics": [
+    "End Game Bonuses",
+    "Grid Coverage",
+    "Open Drafting",
+    "Pattern Building",
+    "Set Collection",
+    "Square Grid",
+    "Tile Placement",
+    "Turn Order: Claim Action"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    431038,
+    473359,
+    363247,
+    346965,
+    256226,
+    287954
+  ],
+  "num_ratings": 112354,
+  "owned": 191932,
+  "wishing": 16641,
+  "trading": 1115,
+  "wanting": 947
+}

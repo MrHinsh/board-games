@@ -1,0 +1,153 @@
+<item type="boardgame" id="223040">
+  <thumbnail>https://cf.geekdo-images.com/A7IOpPt-lHrMYsbRmxXWdQ__small/img/XoD3fXgApfY7-dfYyFeE6FVkbfY=/fit-in/200x150/filters:strip_icc()/pic6177962.jpg</thumbnail>
+  <image>https://cf.geekdo-images.com/A7IOpPt-lHrMYsbRmxXWdQ__original/img/kaYIVoFZkbWe0z80bvcqJdFCNlo=/0x0/filters:format(jpeg)/pic6177962.jpg</image>
+  <name type="primary" sortindex="1" value="Fantasy Realms" />
+  <name type="alternate" sortindex="1" value="Fantastische Reiche" />
+  <name type="alternate" sortindex="1" value="Fantastyczne światy" />
+  <name type="alternate" sortindex="1" value="Mesebeli Birodalmak" />
+  <name type="alternate" sortindex="1" value="Tajuplné říše" />
+  <name type="alternate" sortindex="1" value="Волшебные королевства" />
+  <name type="alternate" sortindex="1" value="Казкові Краї" />
+  <name type="alternate" sortindex="1" value="ファンタジー・レルムズ" />
+  <name type="alternate" sortindex="1" value="幻想國度" />
+  <name type="alternate" sortindex="1" value="판타지 왕국" />
+  <description>As ruler, it's up to you to build the mightiest realm in the world! Will you choose to follow military tactics and sweep away all in your path with a massive army? Will you turn towards sorcery and control an inaccessible island surrounded by impenetrable flames? The choice is yours, and no two realms will ever be the same in Fantasy Realms, a combo-licious card game.
+
+Fantasy Realms takes seconds to learn: Draw a card, discard a card &amp;mdash; though you can draw from the deck or the discard area!
+
+Make the best hand you can by making the best combos. The game ends when ten cards are in the discard area. Aim for the highest score to win!
+
+To make scoring easier, the WizKids Games Companion offers a scoring helper for Fantasy Realms! After your game is complete, input your cards into the app &amp; instantly see who won! Also a handy lookup of all cards! Available on iOS and Google Play.
+
+</description>
+  <yearpublished value="2017" />
+  <minplayers value="2" />
+  <maxplayers value="6" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="400">
+    <results numplayers="1">
+      <result value="Best" numvotes="3" />
+      <result value="Recommended" numvotes="26" />
+      <result value="Not Recommended" numvotes="202" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="203" />
+      <result value="Recommended" numvotes="124" />
+      <result value="Not Recommended" numvotes="34" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="196" />
+      <result value="Recommended" numvotes="137" />
+      <result value="Not Recommended" numvotes="4" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="120" />
+      <result value="Recommended" numvotes="155" />
+      <result value="Not Recommended" numvotes="28" />
+    </results>
+    <results numplayers="5">
+      <result value="Best" numvotes="38" />
+      <result value="Recommended" numvotes="130" />
+      <result value="Not Recommended" numvotes="90" />
+    </results>
+    <results numplayers="6">
+      <result value="Best" numvotes="8" />
+      <result value="Recommended" numvotes="85" />
+      <result value="Not Recommended" numvotes="143" />
+    </results>
+    <results numplayers="6+">
+      <result value="Best" numvotes="1" />
+      <result value="Recommended" numvotes="10" />
+      <result value="Not Recommended" numvotes="165" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 2–3 players" />
+    <result name="recommmendedwith" value="Recommended with 2–5 players" />
+  </poll-summary>
+  <playingtime value="20" />
+  <minplaytime value="20" />
+  <maxplaytime value="20" />
+  <minage value="14" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="78">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="0" />
+      <result value="5" numvotes="0" />
+      <result value="6" numvotes="0" />
+      <result value="8" numvotes="12" />
+      <result value="10" numvotes="40" />
+      <result value="12" numvotes="20" />
+      <result value="14" numvotes="6" />
+      <result value="16" numvotes="0" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="25">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="0" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="0" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="14" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="10" />
+      <result level="5" value="Unplayable in another language" numvotes="1" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1002" value="Card Game" />
+  <link type="boardgamecategory" id="1010" value="Fantasy" />
+  <link type="boardgamemechanic" id="2875" value="End Game Bonuses" />
+  <link type="boardgamemechanic" id="2040" value="Hand Management" />
+  <link type="boardgamemechanic" id="2041" value="Open Drafting" />
+  <link type="boardgamemechanic" id="2004" value="Set Collection" />
+  <link type="boardgamemechanic" id="3100" value="Tags" />
+  <link type="boardgamefamily" id="24439" value="Card Games: Draw and Discard" />
+  <link type="boardgamefamily" id="110262" value="Components: Scoring pad" />
+  <link type="boardgamefamily" id="7005" value="Creatures: Dragons" />
+  <link type="boardgamefamily" id="59705" value="Misc: LongPack Games" />
+  <link type="boardgameexpansion" id="232120" value="Fantasy Realms: Jester Promo Card" />
+  <link type="boardgameexpansion" id="347476" value="Fantasy Realms: Phoenix Promo Card" />
+  <link type="boardgameexpansion" id="315200" value="Fantasy Realms: The Cursed Hoard" />
+  <link type="boardgamecompilation" id="363289" value="Fantasy Realms: Deluxe Edition" />
+  <link type="boardgameimplementation" id="479039" value="Fantasy Realms: Egyptian Legends" />
+  <link type="boardgameimplementation" id="428664" value="Fantasy Realms: Greek Legends" />
+  <link type="boardgameimplementation" id="359152" value="Marvel: Remix" />
+  <link type="boardgameimplementation" id="459101" value="Marvel: Remix the Cosmos" />
+  <link type="boardgameimplementation" id="347117" value="Star Trek: Missions" />
+  <link type="boardgamedesigner" id="3440" value="Bruce Glassco" />
+  <link type="boardgameartist" id="16503" value="Anthony Cournoyer" />
+  <link type="boardgameartist" id="29250" value="Octographics" />
+  <link type="boardgamepublisher" id="221" value="WizKids (I)" />
+  <link type="boardgamepublisher" id="3475" value="Arclight Games" />
+  <link type="boardgamepublisher" id="25074" value="BoardM Factory" />
+  <link type="boardgamepublisher" id="9068" value="Broadway Toys LTD" />
+  <link type="boardgamepublisher" id="6194" value="Delta Vision Publishing" />
+  <link type="boardgamepublisher" id="27389" value="Don't Panic Games" />
+  <link type="boardgamepublisher" id="36981" value="Feelindigo" />
+  <link type="boardgamepublisher" id="15605" value="Galápagos Jogos" />
+  <link type="boardgamepublisher" id="8291" value="Korea Boardgames" />
+  <link type="boardgamepublisher" id="34801" value="Lavka Games" />
+  <link type="boardgamepublisher" id="25866" value="Looping Games" />
+  <link type="boardgamepublisher" id="7466" value="Rebel Sp. z o.o." />
+  <link type="boardgamepublisher" id="21053" value="Rexhry" />
+  <link type="boardgamepublisher" id="45845" value="Strohmann Games" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="18989" />
+      <average value="7.49576" />
+      <bayesaverage value="7.2375" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="273" bayesaverage="7.2375" />
+        <rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="53" bayesaverage="7.29443" />
+      </ranks>
+      <stddev value="1.24959" />
+      <median value="0" />
+      <owned value="29981" />
+      <trading value="356" />
+      <wanting value="285" />
+      <wishing value="3499" />
+      <numcomments value="2578" />
+      <numweights value="449" />
+      <averageweight value="1.8218" />
+    </ratings>
+  </statistics>
+</item>

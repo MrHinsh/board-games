@@ -1,0 +1,39 @@
+{
+  "id": 158600,
+  "name": "Hanamikoji",
+  "description": "Welcome to the most famed Geisha street in the old capital, Hanamikoji. Geishas are elegant and graceful women who are skilled in art, music, dance, and a variety of performances and ceremonies. Greatly respected and adored, Geishas are masters of entertainment.\n\nIn Hanamikoji, two players compete to earn the favor of seven illustrious Geishas by collecting each Geisha&rsquo;s preferred performance item. With careful speculation and a few bold moves, can you outsmart your opponent to win the favor of the most Geishas?\n\nJixia Academy features the same gameplay as Hanamikoji, but with different artwork.\n\nHanamikoji FAQ\n\n",
+  "year": 2013,
+  "complexity": 1.6718,
+  "players": "2",
+  "bgg_rating": 7.44512,
+  "bayes_average": 7.21758,
+  "play_time": "15 min",
+  "min_age": 10,
+  "designer": "Kota Nakayama (中山 宏太)",
+  "publisher": "EmperorS4, Takamagahara, 2Tomatoes Games, Bucaneiros Jogos, COLON ARC, Deep Water Games, Diversion (دایورژن), Geekach LLC, HANALL M&C, IELLO, KOSMOS, Ludicus Games, Ludopolis, Meanbook Games, MIPL, MS Edizioni, Nasza Księgarnia, PopcornEdu, Quick Simple Fun Games, Reflexshop, Taiwan Boardgame Design, White Goblin Games, Zvezda",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/uiVZ7QVfRFQx3EBG8eDU8w__small/img/SUy42NMiK5gx-kLqmV47drIxEU0=/fit-in/200x150/filters:strip_icc()/pic6339446.png",
+  "image": "https://cf.geekdo-images.com/uiVZ7QVfRFQx3EBG8eDU8w__original/img/tLBrF40IDpARzoiUor4wwUvWXgY=/0x0/filters:format(png)/pic6339446.png",
+  "categories": [
+    "Card Game",
+    "Medieval"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Force Commitment",
+    "Hand Management",
+    "I Cut, You Choose",
+    "Lane Battler",
+    "Open Drafting",
+    "Race"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    322339
+  ],
+  "num_ratings": 21964,
+  "owned": 36331,
+  "wishing": 4757,
+  "trading": 445,
+  "wanting": 472
+}

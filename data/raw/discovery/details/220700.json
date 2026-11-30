@@ -1,0 +1,33 @@
+{
+  "id": 220700,
+  "name": "Cobra Paw",
+  "description": "In Cobra Paw, players take turns rolling the dice &mdash; which feature six unique symbols &mdash; then race to grab the tile with the matching pattern before anyone else. Whoever grabs six tiles first wins!\n\n",
+  "year": 2017,
+  "complexity": 1,
+  "players": "2-6",
+  "bgg_rating": 6.26657,
+  "bayes_average": 5.7409,
+  "play_time": "5-15 min",
+  "min_age": 5,
+  "designer": "Derek Weston",
+  "publisher": "asmodee, Bananagrams, Inc., Game Factory, Magellan",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/4dwXEEXmCGd8JIiRg7njUA__small/img/CX4lWgoWwO_3mSa0q8yn8708UOc=/fit-in/200x150/filters:strip_icc()/pic5349983.png",
+  "image": "https://cf.geekdo-images.com/4dwXEEXmCGd8JIiRg7njUA__original/img/J4LBPDhe3dh70JfDpO7rwcBe7do=/0x0/filters:format(png)/pic5349983.png",
+  "categories": [
+    "Action / Dexterity",
+    "Children's Game",
+    "Real-time"
+  ],
+  "mechanics": [
+    "Dice Rolling",
+    "Pattern Recognition"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 1392,
+  "owned": 3966,
+  "wishing": 147,
+  "trading": 61,
+  "wanting": 13
+}

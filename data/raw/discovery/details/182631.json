@@ -1,0 +1,36 @@
+{
+  "id": 182631,
+  "name": "Star Realms: Colony Wars",
+  "description": "Colony Wars is a deckbuilding game in the Star Realms series which is both a standalone box set for two players (featuring an 80-card trade deck, as in the original) and an expansion for the base Star Realms set that allows it to be played as a four-player game.\n\nIn Colony Wars, as in Star Realms, players will start with a fleet (deck) of 10 basic ships, and can spend Trade to acquire more powerful ships and bases from a central trade row of 5 cards. This row is continuously replenished by random draws from the trade deck. Many ships and bases deal Combat damage which you can use to attack your opponent and/or destroy their bases. When you reduce your opponent's Authority to zero, you win.\n\n",
+  "year": 2015,
+  "complexity": 1.8742,
+  "players": "2",
+  "bgg_rating": 7.77313,
+  "bayes_average": 7.24381,
+  "play_time": "20 min",
+  "min_age": 12,
+  "designer": "Robert Dougherty, Darwin Kastle",
+  "publisher": "Wise Wizard Games, ADC Blackfire Entertainment GmbH, Broadway Toys LTD, Devir, Games Factory, Games Factory Publishing, Hobby World, IELLO, IUVI Games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/FKEjArvFzBTpPJRvU34t8A__small/img/v4xPFJ7qUbkc6f7Dpgsn21ZM5YQ=/fit-in/200x150/filters:strip_icc()/pic4324043.jpg",
+  "image": "https://cf.geekdo-images.com/FKEjArvFzBTpPJRvU34t8A__original/img/Ixujer_N-Ro0jFErjGdmCdo152k=/0x0/filters:format(jpeg)/pic4324043.jpg",
+  "categories": [
+    "Card Game",
+    "Fighting",
+    "Science Fiction"
+  ],
+  "mechanics": [
+    "Deck, Bag, and Pool Building",
+    "Delayed Purchase",
+    "Hand Management",
+    "Open Drafting",
+    "Take That"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 8940,
+  "owned": 20078,
+  "wishing": 899,
+  "trading": 221,
+  "wanting": 107
+}

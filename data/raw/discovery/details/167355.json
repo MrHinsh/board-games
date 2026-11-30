@@ -1,0 +1,51 @@
+{
+  "id": 167355,
+  "name": "Nemesis",
+  "description": "Playing Nemesis will take you into the heart of sci-fi survival horror in all its terror. A soldier fires blindly down a corridor, trying to stop the alien advance. A scientist races to find a solution in his makeshift lab. A traitor steals the last escape pod in the very last moment. Intruders you meet on the ship are not only reacting to the noise you make but also evolve as the time goes by. The longer the game takes, the stronger they become. During the game, you control one of the crew members with a unique set of skills, personal deck of cards, and individual starting equipment. These heroes cover all your basic SF horror needs. For example, the scientist is great with computers and research, but will have a hard time in combat. The soldier, on the other hand...\n\nNemesis is a semi-cooperative game in which you and your crewmates must survive on a ship infested with hostile organisms. To win the game, you have to complete one of the two objectives dealt to you at the start of the game and get back to Earth in one piece. You will find many obstacles on your way: swarms of Intruders (the name given to the alien organisms by the ship AI), the poor physical condition of the ship, agendas held by your fellow players, and sometimes just cruel fate.\n\nThe gameplay of Nemesis is designed to be full of climactic moments which, hopefully, you will find rewarding even when your best plans are ruined and your character meets a terrible fate.\n\n",
+  "year": 2018,
+  "complexity": 3.4925,
+  "players": "1-5",
+  "bgg_rating": 8.24003,
+  "bayes_average": 7.94485,
+  "play_time": "90-180 min",
+  "min_age": 12,
+  "designer": "Adam Kwapiński",
+  "publisher": "Awaken Realms, Rebel Sp. z o.o., Arclight Games, asmodee, Cranio Creations, Delta Vision Publishing, Funforge, Galápagos Jogos, Geekach LLC, Hobby World, Korea Boardgames, MINDOK",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/4KSmlm59w0GwLIlgDnJDAQ__small/img/P20AxSqNHOEM5qT_doqeeE7JAHQ=/fit-in/200x150/filters:strip_icc()/pic8211747.png",
+  "image": "https://cf.geekdo-images.com/4KSmlm59w0GwLIlgDnJDAQ__original/img/f0VmAKrPrMRQOUcOJHekRvuysDE=/0x0/filters:format(png)/pic8211747.png",
+  "categories": [
+    "Adventure",
+    "Horror",
+    "Miniatures",
+    "Science Fiction"
+  ],
+  "mechanics": [
+    "Action Points",
+    "Campaign / Battle Card Driven",
+    "Cooperative Game",
+    "Dice Rolling",
+    "Hand Management",
+    "Hidden Roles",
+    "Interrupts",
+    "Modular Board",
+    "Player Elimination",
+    "Scenario / Mission / Campaign Game",
+    "Semi-Cooperative Game",
+    "Solo / Solitaire Game",
+    "Team-Based Game",
+    "Traitor Game",
+    "Variable Player Powers"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    465821,
+    310100,
+    381248
+  ],
+  "num_ratings": 38775,
+  "owned": 52108,
+  "wishing": 16319,
+  "trading": 248,
+  "wanting": 1241
+}

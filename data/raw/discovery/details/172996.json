@@ -1,0 +1,43 @@
+{
+  "id": 172996,
+  "name": "The King Is Dead",
+  "description": "The King Is Dead is a board game of politics and power struggles set in Britain in the chaotic period following the death of King Arthur. For the good of the country, a leader must unite the Scots, Welsh, and Romano-British &mdash; not by conquest but by diplomacy.\n\nPlayers are members of King Arthur's court. Whether a loyal knight, a scheming lord, or an ambitious noblewoman, you all have one thing in common: power. As prospective leaders, each player uses their power to benefit the factions, gaining influence among their ranks. The player with the greatest influence over the most powerful faction is crowned the new ruler of Britain.\n\n",
+  "year": 2015,
+  "complexity": 2.4493,
+  "players": "2-4",
+  "bgg_rating": 7.09318,
+  "bayes_average": 6.21595,
+  "play_time": "30-50 min",
+  "min_age": 12,
+  "designer": "Peer Sylvester",
+  "publisher": "Osprey Games, Giochix.it",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/jsimXx5ON_6ukJyyYAAQlg__small/img/XQQacRgsEJIl4CQ6AFtGeog7LvE=/fit-in/200x150/filters:strip_icc()/pic2402804.jpg",
+  "image": "https://cf.geekdo-images.com/jsimXx5ON_6ukJyyYAAQlg__original/img/rrPuEEGxQlA2G7ocpocRYw1QYx0=/0x0/filters:format(jpeg)/pic2402804.jpg",
+  "categories": [
+    "Medieval",
+    "Political",
+    "Wargame"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Campaign / Battle Card Driven",
+    "Communication Limits",
+    "Hand Management",
+    "Map Reduction",
+    "Team-Based Game",
+    "Turn Order: Pass Order",
+    "Variable Set-up"
+  ],
+  "reimplements": [
+    29937
+  ],
+  "reimplemented_by": [
+    319966
+  ],
+  "num_ratings": 2007,
+  "owned": 2356,
+  "wishing": 780,
+  "trading": 104,
+  "wanting": 108
+}

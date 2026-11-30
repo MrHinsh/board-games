@@ -1,0 +1,49 @@
+{
+  "id": 54,
+  "name": "Tikal",
+  "description": "Tikal is a game of exploration within the Central American jungles in search of lost temples and the treasures within. Players send their team of explorers into the jungle, exposing more and more of the terrain.  Along the way, you find temples that require further uncovering and treasures.  Players attempt to score points for occupying temples and holding onto treasure.\n\nTikal is the first game of the Mask Trilogy.\n\nSequel:\n\n     Tikal II: The Lost Temple\n\n\n",
+  "year": 1999,
+  "complexity": 2.7783,
+  "players": "2-4",
+  "bgg_rating": 7.3167,
+  "bayes_average": 7.10493,
+  "play_time": "90 min",
+  "min_age": 10,
+  "designer": "Michael Kiesling, Wolfgang Kramer",
+  "publisher": "Ravensburger AG, Super Meeple, ABACUSSPIELE, CMON Global Limited, Conclave Editora, DV Games, Egmont Polska, Gémklub, Hobby Game Mall, Keep Exploring Games, Maldito Games, Rio Grande Games, Siam Board Games, YOKA Games, Zvezda",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/ajU3xzGDUKihjNdvjCR1Hw__small/img/pXR57sUMEJ-GJydf-yyAu0ZLgZw=/fit-in/200x150/filters:strip_icc()/pic3328391.jpg",
+  "image": "https://cf.geekdo-images.com/ajU3xzGDUKihjNdvjCR1Hw__original/img/6dCgK1EESbk9GNuCiwQ4XiqIW3Y=/0x0/filters:format(jpeg)/pic3328391.jpg",
+  "categories": [
+    "Adventure",
+    "Ancient",
+    "Exploration",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Action Points",
+    "Area Majority / Influence",
+    "Auction / Bidding",
+    "Events",
+    "Grid Movement",
+    "Hexagon Grid",
+    "Kill Steal",
+    "Layering",
+    "Map Addition",
+    "Modular Board",
+    "Set Collection",
+    "Tile Placement",
+    "Victory Points as a Resource",
+    "Zone of Control"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    325923,
+    426869
+  ],
+  "num_ratings": 21729,
+  "owned": 29788,
+  "wishing": 3846,
+  "trading": 728,
+  "wanting": 620
+}

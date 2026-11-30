@@ -1,0 +1,50 @@
+{
+  "id": 132531,
+  "name": "Roll for the Galaxy",
+  "description": "Game description from the publisher:\n\nRoll for the Galaxy is a dice game of building space empires for 2&ndash;5 players. Your dice represent your populace, whom you direct to develop new technologies, settle worlds, and ship goods. The player who best manages his workers and builds the most prosperous empire wins!\n\nThis dice version of Race for the Galaxy takes players on a new journey through the Galaxy, but with the feel of the original game.\n\n",
+  "year": 2014,
+  "complexity": 2.7875,
+  "players": "2-5",
+  "bgg_rating": 7.55863,
+  "bayes_average": 7.39711,
+  "play_time": "45 min",
+  "min_age": 13,
+  "designer": "Wei-Hwa Huang, Thomas Lehmann",
+  "publisher": "Rio Grande Games, CrowD Games, Devir, Games Factory Publishing, Gigamic, Hobby Japan, Korea Boardgames, Pegasus Spiele, Portal Games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/nhoyoLpYPC2b3UiJ5kJ0yg__small/img/KVmexHT6N_fquB1CQl9QRNYCvD0=/fit-in/200x150/filters:strip_icc()/pic1473629.jpg",
+  "image": "https://cf.geekdo-images.com/nhoyoLpYPC2b3UiJ5kJ0yg__original/img/LoETJCbq1HpSlhPLdci3qJekpwA=/0x0/filters:format(jpeg)/pic1473629.jpg",
+  "categories": [
+    "Civilization",
+    "Dice",
+    "Economic",
+    "Science Fiction",
+    "Space Exploration"
+  ],
+  "mechanics": [
+    "Action Retrieval",
+    "Contracts",
+    "Deck, Bag, and Pool Building",
+    "Dice Rolling",
+    "Die Icon Resolution",
+    "Follow",
+    "Hand Management",
+    "Race",
+    "Simultaneous Action Selection",
+    "Tags",
+    "Tile Placement",
+    "Variable Phase Order",
+    "Variable Player Powers",
+    "Variable Set-up",
+    "Worker Placement with Dice Workers"
+  ],
+  "reimplements": [
+    28143
+  ],
+  "reimplemented_by": [],
+  "num_ratings": 33948,
+  "owned": 41470,
+  "wishing": 8187,
+  "trading": 705,
+  "wanting": 1064
+}

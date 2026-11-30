@@ -1,0 +1,42 @@
+{
+  "id": 269595,
+  "name": "Copenhagen",
+  "description": "The Danish city of Copenhagen is traversed by canals and harbors, and part of it &mdash; \"Nyhavn\" (New Harbor) &mdash; is famous for the colorful gabled houses along the water.\n\nIn Copenhagen, players design new fa&ccedil;ades for these houses so that they fit seamlessly into this beautiful harbor setting. On a turn, a player may choose to take two adjacent cards from the display (they may never hold more than 7 cards), or use cards to buy facade tiles in various shapes and colors. Any tile may be purchased, but you get a discount if you place a tile touching another one of the same color. Building over certain spaces or completing designated rows grants the players new abilities to make their job easier. Finishing a row or column will award the player points (doubled if it is all windows), and the game is a race to 12 points.\n\nCopenhagen comes in several versions. The current in print versions are a Base Game with cardboard tiles, and a Deluxe edition (2022 printing) with: an alternative cover, laser cut acrylic tiles with transparent windows, and the \"Nyhavn\" and \"New Facades\" Queenies (expansion modules). These queenies were previously released separately and may be purchased in cardboard as the Copenhagen Queenie Box.\n\nEditions No Longer Available:\nThe original Kickstarter included a Deluxe edition (same cover as base game with a \"Deluxe edition\" stamp) with acrylic tiles but no Queenies, and a Collectors Edition that came with the base game and a Queenie set.\n\n",
+  "year": 2019,
+  "complexity": 1.6774,
+  "players": "2-4",
+  "bgg_rating": 6.91332,
+  "bayes_average": 6.40992,
+  "play_time": "20-40 min",
+  "min_age": 8,
+  "designer": "Asger Aleksandrov Granerud, Daniel Skjold Pedersen",
+  "publisher": "Queen Games, Devil Dice Games, Devir, Lautapelit.fi, Piatnik Distribution",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/9rxcvgJyZ4_gJ651hMBU_A__small/img/05JsAezAZt6d8p8tWbePI_gycZU=/fit-in/200x150/filters:strip_icc()/pic4518807.jpg",
+  "image": "https://cf.geekdo-images.com/9rxcvgJyZ4_gJ651hMBU_A__original/img/cdlFURn_ypiHLQ8vreUtbSFODTE=/0x0/filters:format(jpeg)/pic4518807.jpg",
+  "categories": [
+    "City Building",
+    "Puzzle"
+  ],
+  "mechanics": [
+    "Connections",
+    "Contracts",
+    "Grid Coverage",
+    "Hand Management",
+    "Open Drafting",
+    "Pattern Building",
+    "Set Collection",
+    "Square Grid",
+    "Tile Placement"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    282463,
+    363351
+  ],
+  "num_ratings": 4587,
+  "owned": 5620,
+  "wishing": 1324,
+  "trading": 105,
+  "wanting": 196
+}

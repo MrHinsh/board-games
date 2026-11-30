@@ -1,0 +1,38 @@
+{
+  "id": 245654,
+  "name": "Railroad Ink: Deep Blue Edition",
+  "description": "In the multiplayer puzzle game Railroad Ink, your goal is to connect as many exits on your board as possible. Each round, a set of dice are rolled in the middle of the table, determining which kind of road and railway routes are available to all players. You have to draw these routes on your erasable boards to create transport lines and connect your exits, trying to optimize the available symbols better than your opponents.\n\nThe more exits you connect, the more points you score at the end of the game, but you lose points for each incomplete route, so plan carefully! Will you press your luck and try to stretch your transportation network to the next exit, or will you play it safe and start a new, simpler to manage route?\n\nRailroad Ink comes in two versions, each one including two expansions with additional dice sets that add new special rules to your games. The Deep Blue Edition includes the Rivers and Lakes expansions. Increase the difficulty by adding the River route into the mix, or use the Lakes to connect your networks by ferry. These special rules can spice up things and make each game play and feel different. Each box allows you to play from 1 to 6 players, and if you combine more boxes, you can play with up to 12 players (or more). The only limit to the number of players is the number of boards you have!\n\n",
+  "year": 2018,
+  "complexity": 1.4691,
+  "players": "1-6",
+  "bgg_rating": 7.13711,
+  "bayes_average": 6.88444,
+  "play_time": "20-30 min",
+  "min_age": 8,
+  "designer": "Hjalmar Hach, Lorenzo Silva",
+  "publisher": "Horrible Guild, Albi, Angry Lion Games, asmodee, CMON Global Limited, Delta Vision Publishing, Divercentro, Edge Entertainment, FoxGames, Furinkazan board game, GaGa Games, Galápagos Jogos, Ghenos Games, Hobby Japan, InterHit, Kilogames, White Goblin Games, Zito! Ώρα για παιχνίδι",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/x3hjEgkxZE9M96o6wgj6Tw__small/img/idn6fyLMcqvmxqKXU57rAuLgMvg=/fit-in/200x150/filters:strip_icc()/pic4097632.png",
+  "image": "https://cf.geekdo-images.com/x3hjEgkxZE9M96o6wgj6Tw__original/img/aLU9rLTBaZhBK_U6YMUY8mmJnrM=/0x0/filters:format(png)/pic4097632.png",
+  "categories": [
+    "Dice",
+    "Trains"
+  ],
+  "mechanics": [
+    "Bingo",
+    "Connections",
+    "Dice Rolling",
+    "Line Drawing",
+    "Network and Route Building",
+    "Paper-and-Pencil",
+    "Simultaneous Action Selection",
+    "Solo / Solitaire Game"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 15188,
+  "owned": 24145,
+  "wishing": 3238,
+  "trading": 296,
+  "wanting": 262
+}

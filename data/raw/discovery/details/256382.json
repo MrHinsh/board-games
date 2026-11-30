@@ -1,0 +1,45 @@
+{
+  "id": 256382,
+  "name": "Disney Villainous: The Worst Takes it All",
+  "description": "In Villainous, each player takes control of one of six Disney characters, each one a villain in a different Disney movie. Each player has their own villain deck, fate deck, player board, and 3D character.\n\nOn a turn, the active player moves their character to a different location on their player board, takes one or more of the actions visible on that space (often by playing cards from their hand), then refills their hand to four cards. Cards are allies, items, effects, conditions, and (for some characters) curses. You need to use your cards to fulfill your unique win condition.\n\nOne of the actions allows you to choose another player, draw two cards from that player's fate deck, then play one of them on that player's board, covering two of the four action spaces on one of that player's locations. The fate deck contains heroes, items, and effects from that villain's movie, and these cards allow other players to mess with that particular villain.\n\n",
+  "year": 2018,
+  "complexity": 2.4765,
+  "players": "2-6",
+  "bgg_rating": 6.89881,
+  "bayes_average": 6.6693,
+  "play_time": "45-120 min",
+  "min_age": 10,
+  "designer": "Aaron Donogh, Prospero Hall, Brian Kirk",
+  "publisher": "Ravensburger AG, Wonder Forge",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/7Ej5V5Dq92QdvVFvISfl_A__small/img/8tU6KCVSI5dlcibYTT6mq3K9ljk=/fit-in/200x150/filters:strip_icc()/pic4216110.jpg",
+  "image": "https://cf.geekdo-images.com/7Ej5V5Dq92QdvVFvISfl_A__original/img/XHykA7cqZ0F4tYiKXw095TvHRno=/0x0/filters:format(jpeg)/pic4216110.jpg",
+  "categories": [
+    "Card Game",
+    "Fantasy",
+    "Medieval",
+    "Movies / TV / Radio theme",
+    "Mythology",
+    "Novel-based",
+    "Pirates"
+  ],
+  "mechanics": [
+    "Hand Management",
+    "Take That",
+    "Variable Player Powers"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    391561,
+    302336,
+    335528,
+    379056,
+    369671,
+    358800
+  ],
+  "num_ratings": 23415,
+  "owned": 55859,
+  "wishing": 3205,
+  "trading": 962,
+  "wanting": 163
+}

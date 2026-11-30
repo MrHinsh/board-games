@@ -1,0 +1,34 @@
+{
+  "id": 180040,
+  "name": "Villages of Valeria",
+  "description": "A village-building card game set in the world of Valeria. Establish resources, construct buildings, and attract adventurers to your Village to be crowned the next capitol city.\n\nEach player takes a turn taking one action from the following list and all other players may follow the action but with fewer rewards:\n\nTax: Take 1 Gold and Draw 1 Card. (Follow: Draw 1 card.)\nHarvest: Draw 3 Cards. (Follow: Draw 1 card.)\nDevelop: Discard 1 card to add a Resource to your village. (Follow: Discard 2 cards to add a Resource to your village.)\nBuild: Add a building to your village. Draw a card. (Follow: Add a building to your village, but do not draw a card.)\nRecruit: Pay 1 Gold to add an Adventurer to your village. (Follow: Pay 2 Gold to add an Adventurer to your village.)\n\nBuilding cards can be used for 2 reasons. 1) Pay resources to add it to your village as a building and gain its benefit and VP. 2) Develop it as a Resource and place it under your Castle card.\n\nWhen building, use resources you have developed or pay another player 1 Gold to use their resource.\n\nThe game ends when a player has built or recruited 10 buildings/Adventurers.\n\n",
+  "year": 2017,
+  "complexity": 2.3068,
+  "players": "1-5",
+  "bgg_rating": 6.96501,
+  "bayes_average": 6.33193,
+  "play_time": "30-60 min",
+  "min_age": 14,
+  "designer": "Rick Holzgrafe, Isaias Vallejo",
+  "publisher": "Daily Magic Games, Games Factory, Games Factory Publishing",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/Gm6traEMnsTZfiDsHl-pIg__small/img/4nlEty-IOzj6bJ0UFeUbgMHI-RY=/fit-in/200x150/filters:strip_icc()/pic3503838.jpg",
+  "image": "https://cf.geekdo-images.com/Gm6traEMnsTZfiDsHl-pIg__original/img/jGvirdfVJOw43aWMeL-FBi0WZ0Q=/0x0/filters:format(jpeg)/pic3503838.jpg",
+  "categories": [
+    "Card Game",
+    "City Building",
+    "Fantasy"
+  ],
+  "mechanics": [
+    "Follow",
+    "Hand Management",
+    "Open Drafting"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 3320,
+  "owned": 6005,
+  "wishing": 557,
+  "trading": 239,
+  "wanting": 80
+}

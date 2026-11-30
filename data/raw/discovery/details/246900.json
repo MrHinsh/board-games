@@ -1,0 +1,50 @@
+{
+  "id": 246900,
+  "name": "Eclipse: Second Dawn for the Galaxy",
+  "description": "A game of Eclipse places you in control of a vast interstellar civilization, competing for success with its rivals. You explore new star systems, research technologies, and build spaceships with which to wage war. There are many potential paths to victory, so you need to plan your strategy according to the strengths and weaknesses of your species, while paying attention to the other civilizations' endeavors.\n\nEclipse: Second Dawn for the Galaxy is a revised and upgraded version of the Eclipse base game that debuted in 2011 that features:\n\n\n    New graphic design, while maintaining the acclaimed symbology of the first edition \n    A full line of Ship Pack 1 miniatures\n    New miniatures for ancients, GCDS, orbitals, and more\n    Custom plastic inlays\n    Custom combat dice\n    Fine-tuned gameplay\n\n\n",
+  "year": 2020,
+  "complexity": 3.6682,
+  "players": "2-6",
+  "bgg_rating": 8.37639,
+  "bayes_average": 7.95456,
+  "play_time": "60-200 min",
+  "min_age": 14,
+  "designer": "Touko Tahkokallio",
+  "publisher": "Lautapelit.fi, Arclight Games, CrowD Games, Maldito Games, Matagot, MeepleBR, Pegasus Spiele, sternenschimmermeer, Surfin' Meeple China, uplay.it edizioni",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/Oh3kHw6lweg6ru71Q16h2Q__small/img/e9XZdQe1ZcPpaq4Gy31OoWBB_V0=/fit-in/200x150/filters:strip_icc()/pic5235277.jpg",
+  "image": "https://cf.geekdo-images.com/Oh3kHw6lweg6ru71Q16h2Q__original/img/yW7d4RNfU1ndISCaPlfGYUyxnRU=/0x0/filters:format(jpeg)/pic5235277.jpg",
+  "categories": [
+    "Civilization",
+    "Exploration",
+    "Science Fiction",
+    "Space Exploration",
+    "Territory Building",
+    "Wargame"
+  ],
+  "mechanics": [
+    "Alliances",
+    "Area Majority / Influence",
+    "Area-Impulse",
+    "Dice Rolling",
+    "Grid Movement",
+    "Hexagon Grid",
+    "Hidden Victory Points",
+    "Hot Potato",
+    "Income",
+    "Map Addition",
+    "Modular Board",
+    "Tech Trees / Tech Tracks",
+    "Turn Order: Pass Order",
+    "Variable Player Powers"
+  ],
+  "reimplements": [
+    72125
+  ],
+  "reimplemented_by": [],
+  "num_ratings": 18151,
+  "owned": 22771,
+  "wishing": 9294,
+  "trading": 145,
+  "wanting": 980
+}

@@ -1,0 +1,51 @@
+{
+  "id": 342942,
+  "name": "Ark Nova",
+  "description": "In Ark Nova, you will plan and design a modern, scientifically managed zoo. With the ultimate goal of owning the most successful zoological establishment, you will build enclosures, accommodate animals, and support conservation projects all over the world. Specialists and unique buildings will help you in achieving this goal.\n\nEach player has a set of five action cards to manage their gameplay, and the power of an action is determined by the slot the card currently occupies. The cards in question are:\n\n\n    CARDS: Allows you to gain new zoo cards (animals, sponsors, and conservation project cards).\n    BUILD: Allows you to build standard or special enclosures, kiosks, and pavilions.\n    ANIMALS: Allows you to accommodate animals in your zoo.\n    ASSOCIATION: Allows your association workers to carry out different tasks.\n    SPONSORS: Allows you to play a sponsor card in your zoo or to raise money.\n\n\n255 cards featuring animals, specialists, special enclosures, and conservation projects, each with a special ability, are at the heart of Ark Nova. Use them to increase the appeal and scientific reputation of your zoo and collect conservation points.\n\n&mdash;description from the publisher\n\n",
+  "year": 2021,
+  "complexity": 3.7992,
+  "players": "1-4",
+  "bgg_rating": 8.53858,
+  "bayes_average": 8.35617,
+  "play_time": "90-150 min",
+  "min_age": 14,
+  "designer": "Mathias Wigge",
+  "publisher": "Feuerland Spiele, Capstone Games, CMON Global Limited, Cranio Creations, Game Harbor, Gémklub, Grok Games, IGAMES, Korea Boardgames, Lautapelit.fi, Ludofy Creative, Maldito Games, MINDOK, MIPL, Portal Games, Regatul Jocurilor, Super Meeple, テンデイズゲームズ (TendaysGames), Tower Tactic Games, White Goblin Games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/SoU8p28Sk1s8MSvoM4N8pQ__small/img/4KuHNTWSMPf8vTNDKSRMMI3oOv8=/fit-in/200x150/filters:strip_icc()/pic6293412.jpg",
+  "image": "https://cf.geekdo-images.com/SoU8p28Sk1s8MSvoM4N8pQ__original/img/g4S18szTdrXCdIwVKzMKrZrYAcM=/0x0/filters:format(jpeg)/pic6293412.jpg",
+  "categories": [
+    "Animals",
+    "Environmental"
+  ],
+  "mechanics": [
+    "Auction: Dutch",
+    "Contracts",
+    "End Game Bonuses",
+    "Events",
+    "Expiring Actions",
+    "Grid Coverage",
+    "Hand Management",
+    "Hexagon Grid",
+    "Income",
+    "Increase Value of Unchosen Resources",
+    "Open Drafting",
+    "Race",
+    "Set Collection",
+    "Solo / Solitaire Game",
+    "Tags",
+    "Tile Placement",
+    "Track Movement",
+    "Variable Player Powers",
+    "Variable Set-up"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    441696
+  ],
+  "num_ratings": 64295,
+  "owned": 93707,
+  "wishing": 18701,
+  "trading": 477,
+  "wanting": 1062
+}

@@ -1,0 +1,125 @@
+<item type="boardgame" id="269511">
+  <thumbnail>https://cf.geekdo-images.com/YDY6ZHqdRyDMvpfQO_jV7A__small/img/AJf9NTVOgyXyntg2jjZW1FuR9aM=/fit-in/200x150/filters:strip_icc()/pic4853982.jpg</thumbnail>
+  <image>https://cf.geekdo-images.com/YDY6ZHqdRyDMvpfQO_jV7A__original/img/A11s0hdDTIG32lwT3d_7NLMHmM0=/0x0/filters:format(jpeg)/pic4853982.jpg</image>
+  <name type="primary" sortindex="1" value="Cooper Island" />
+  <name type="alternate" sortindex="1" value="クーパー・アイランド" />
+  <description>In the age of exploration the players arrive at a new home far away from their homeland. They try to settle the big island and each player tries to explore one part of it by placing landscape tiles. Landscape tiles grant resources and those are used to erect buildings with special abilities. Barriers on the island have to be removed in order to explore the island even further. Players build valuable statues and supply ships get them the supplies from the old world they need to be a successful settler on Cooper Island.
+
+The special thing about Cooper Island is the way the players mark their victory points. They sail with ships around the island to show their progress. On their way around the island they find smaller islands inshore that grant valuable benefits. After five rounds, a game of Cooper Island ends and the player who developed the best and went on furthest with their ships will win.
+
+&amp;bull;&amp;bull;&amp;bull;
+
+The second printing of the German and English versions of the game, along with the Spanish version of the game, include the Solo Against Cooper expansion that was originally available separately as a bonus item.
+
+&amp;mdash;description from the publisher
+
+</description>
+  <yearpublished value="2019" />
+  <minplayers value="1" />
+  <maxplayers value="4" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="153">
+    <results numplayers="1">
+      <result value="Best" numvotes="13" />
+      <result value="Recommended" numvotes="49" />
+      <result value="Not Recommended" numvotes="28" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="51" />
+      <result value="Recommended" numvotes="64" />
+      <result value="Not Recommended" numvotes="5" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="59" />
+      <result value="Recommended" numvotes="41" />
+      <result value="Not Recommended" numvotes="5" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="19" />
+      <result value="Recommended" numvotes="42" />
+      <result value="Not Recommended" numvotes="35" />
+    </results>
+    <results numplayers="4+">
+      <result value="Best" numvotes="2" />
+      <result value="Recommended" numvotes="1" />
+      <result value="Not Recommended" numvotes="51" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 3 players" />
+    <result name="recommmendedwith" value="Recommended with 1–4 players" />
+  </poll-summary>
+  <playingtime value="120" />
+  <minplaytime value="60" />
+  <maxplaytime value="120" />
+  <minage value="12" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="23">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="0" />
+      <result value="5" numvotes="0" />
+      <result value="6" numvotes="0" />
+      <result value="8" numvotes="0" />
+      <result value="10" numvotes="0" />
+      <result value="12" numvotes="4" />
+      <result value="14" numvotes="19" />
+      <result value="16" numvotes="0" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="11">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="0" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="11" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="0" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="0" />
+      <result level="5" value="Unplayable in another language" numvotes="0" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1020" value="Exploration" />
+  <link type="boardgamecategory" id="1008" value="Nautical" />
+  <link type="boardgamemechanic" id="2902" value="Income" />
+  <link type="boardgamemechanic" id="3001" value="Layering" />
+  <link type="boardgamemechanic" id="2002" value="Tile Placement" />
+  <link type="boardgamemechanic" id="2829" value="Turn Order: Claim Action" />
+  <link type="boardgamemechanic" id="2082" value="Worker Placement" />
+  <link type="boardgamemechanic" id="2933" value="Worker Placement, Different Worker Types" />
+  <link type="boardgamefamily" id="57679" value="Game: Cooper Island" />
+  <link type="boardgamefamily" id="5549" value="History: Age of Discovery" />
+  <link type="boardgamefamily" id="65851" value="Players: Games with expansions that add solo play" />
+  <link type="boardgamefamily" id="21622" value="Theme: Colonial" />
+  <link type="boardgameexpansion" id="289650" value="Cooper Island: New boats" />
+  <link type="boardgameexpansion" id="289648" value="Cooper Island: Solo Against Cooper" />
+  <link type="boardgameexpansion" id="349093" value="Cooper Island: The Skilled Workers" />
+  <link type="boardgamedesigner" id="70144" value="Andreas Odendahl" />
+  <link type="boardgameartist" id="85375" value="Javier González Cava" />
+  <link type="boardgamepublisher" id="29895" value="Frosted Games" />
+  <link type="boardgamepublisher" id="3475" value="Arclight Games" />
+  <link type="boardgamepublisher" id="36401" value="Arrakis Games" />
+  <link type="boardgamepublisher" id="30958" value="Capstone Games" />
+  <link type="boardgamepublisher" id="32591" value="MeepleBR" />
+  <link type="boardgamepublisher" id="39" value="Pegasus Spiele" />
+  <link type="boardgamepublisher" id="2726" value="Portal Games" />
+  <link type="boardgamepublisher" id="17786" value="uplay.it edizioni" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="4583" />
+      <average value="7.54405" />
+      <bayesaverage value="6.82046" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="740" bayesaverage="6.82046" />
+        <rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="417" bayesaverage="6.97344" />
+      </ranks>
+      <stddev value="1.3315" />
+      <median value="0" />
+      <owned value="8077" />
+      <trading value="204" />
+      <wanting value="231" />
+      <wishing value="1833" />
+      <numcomments value="916" />
+      <numweights value="338" />
+      <averageweight value="4.1657" />
+    </ratings>
+  </statistics>
+</item>

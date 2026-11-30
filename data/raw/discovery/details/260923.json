@@ -1,0 +1,34 @@
+{
+  "id": 260923,
+  "name": "Titan",
+  "description": "Titan is a network construction game set in the distant future, in which you play as employees of Stardrill, an interstellar mining corporation. Stardrill has acquired the mining rights to Saturn&rsquo;s largest moon &ndash; Titan - and is sending in a team to strip it of its resources.\n\nYour task is to fill the hold of your ship with as many units of valuable resources from Titan as possible, in order to earn the most Credits by the end of the game.\n\nTo help its teams with their task, Stardrill has supplied a number of Extraction Plants - buildings which can be placed anywhere on the map. These extraction plants will allow you to obtain different types of resources. As you&rsquo;re all employees of Stardrill, once placed these buildings can be accessed and used by any player!\n\nPlace pipes branching out from your main base to create the extraction network that will bring resources into the hold of your cargo ship. Each time you integrate an extraction plant into your network by joining a section of pipe to it, it activates, gaining you a unit of the resource of the building&rsquo;s type.\n\nOnce obtained, these resources will have to be managed carefully, as you only have a limited amount of space in your hold! When full, no more resources can be added without spending or jettisoning others first. \nSome resources have value during the game and can be spent to free up space in your hold, while others can only score points at the end of the game - so you&rsquo;ll need to keep an eye on the space you have, and time your activations carefully.\n\nThere are 6 resources available on Titan: Deuterium, Hydrocarbons, Silicium, Titanium, Water, and Tholin.\n\nHowever, not all of these resources are desirable. Titan hosts large quantities of Tholin, an organic substance which could potentially cause you to lose Credits at the end of your mission. Picking some of it up is impossible to avoid as you dig deeper into the centre of Titan, but don&rsquo;t let it get out of control &ndash; as well as losing you Credits, if you take Tholins into your hold when it is already full, some of your precious cargo will be contaminated!\n\nStardrill has also supplied you with a team of trusty drones that will lend you on claw on your mission. As well as transporting valuable resources and moving Tholins away from your network, Drones can dock to an Extraction Plant to increase its yield or make it less costly to upgrade. These handy machines can also use Titanium to destroy pipe sections, either in another players network, or even your own!\n\nEarn Credits during the game by placing and upgrading Extraction plants, completing Stardrill&rsquo;s special Objectives, and fulfilling Planetary Orders.\n\nAt the end of the game, you&rsquo;ll score Credits depending on the contents of your hold! The more Deuterium you have, the better, as long as it hasn&rsquo;t been contaminated&hellip;\n\nThe Employee with the most Credits at the end of the game becomes Stardrill Employee of the Month!\n\n",
+  "year": 2022,
+  "complexity": 3.5,
+  "players": "2-4",
+  "bgg_rating": 6.93214,
+  "bayes_average": 5.59445,
+  "play_time": "60-120 min",
+  "min_age": 14,
+  "designer": "Matthieu Podevin",
+  "publisher": "Holy Grail Games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/2AFuzGXFxQfKQc689lLuZA__small/img/0i_pUcOE9OPxcDyPXIf0UwkhnCI=/fit-in/200x150/filters:strip_icc()/pic6936988.jpg",
+  "image": "https://cf.geekdo-images.com/2AFuzGXFxQfKQc689lLuZA__original/img/ua2STbhwr_a0JpF15V-79BZBk1Q=/0x0/filters:format(jpeg)/pic6936988.jpg",
+  "categories": [
+    "Industry / Manufacturing",
+    "Science Fiction",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Network and Route Building",
+    "Take That",
+    "Worker Placement"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 209,
+  "owned": 539,
+  "wishing": 310,
+  "trading": 12,
+  "wanting": 34
+}

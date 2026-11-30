@@ -1,0 +1,44 @@
+{
+  "id": 156009,
+  "name": "Port Royal",
+  "description": "The merchant players in Port Royal, which won the Austrian Game Designers Competition under the title H&auml;ndler der Karibik, are trying to earn as much as they can out of the Caribbean Sea, but if they set their goals too high, they might take home nothing for the day.\n\nThe 120-card deck depicts a coin on the back of each card &mdash; with players earning and paying coins throughout the game &mdash; and different items on the card fronts. On a turn, a player can first draw as many cards as he likes, one at a time from the deck, placing them in the harbor (an area near the deck). Each card shows one of the following:\n\n\n     Person, who stays in a face-up row next to deck.\n     Ship, which the player can attack immediately if he has enough swords on his people cards, after which the ship is discarded; otherwise, the ship stays in the harbor.\n     Expedition, which remains above the harbor until a player fulfills it by discarding people who have the items required for the expedition.\n     Tax Increase, which forces everyone with twelve or more coins to discard half their money, after which the card is discarded.\n\n\nIf the player draws a ship with the same name as a ship already in the harbor, he's spent too much time dilly-dallying and his turn ends (after using the ship to attack, if possible), with all the cards in the harbor being discarded. Otherwise, the player can stop whenever he likes, then use/acquire one card if three or fewer ships are in the harbor, two cards if four ships are present, and three cards if five ships are present. Players rob ships, collecting the number of coins shown on them, then discarding the card, while they hire people, paying the number of coins depicted. After the active player takes his 1-3 cards, each other player may pay the active player one coin in order to take one card in the same way.\n\nWhen one player has at least twelve influence points &mdash; which are on both people and expedition cards &mdash; the game is played to the end of the round, giving everyone the same number of turns, then the player with the most influence points wins.\n\n&bull; Port Royal differs from H&auml;ndler der Karibik in that it includes ten more cards to allow for play with up to five players and players can win without fulfilling an expedition.\n\n",
+  "year": 2014,
+  "complexity": 1.6362,
+  "players": "2-5",
+  "bgg_rating": 7.09914,
+  "bayes_average": 6.88522,
+  "play_time": "20-50 min",
+  "min_age": 8,
+  "designer": "Alexander Pfister",
+  "publisher": "Pegasus Spiele, 999 Games, Bard Centrum Gier, Brain Games, cutia.ro, Ediciones MasQueOca, Fantasmagoria, Hobby Japan, Hobby World, HomoLudicus, Kaissa Chess & Games, Lautapelit.fi, Matagot, MINDOK, PaperGames (III), Piatnik Distribution, Popcorn Games, Pridemage Games, Steve Jackson Games, Swan Panasia Co., Ltd.",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/9lQIIxg_l6G-ZWmTqEHlOA__small/img/uiCYTRqVF3TMqfpFGM-O0az_Q4A=/fit-in/200x150/filters:strip_icc()/pic1949286.jpg",
+  "image": "https://cf.geekdo-images.com/9lQIIxg_l6G-ZWmTqEHlOA__original/img/NglW8f48YV2Guo7yAcHjPc-wKMM=/0x0/filters:format(jpeg)/pic1949286.jpg",
+  "categories": [
+    "Card Game",
+    "Economic",
+    "Nautical",
+    "Pirates"
+  ],
+  "mechanics": [
+    "Contracts",
+    "Events",
+    "Income",
+    "Move Through Deck",
+    "Open Drafting",
+    "Ownership",
+    "Push Your Luck",
+    "Race",
+    "Set Collection",
+    "Tags"
+  ],
+  "reimplements": [
+    147999
+  ],
+  "reimplemented_by": [],
+  "num_ratings": 19460,
+  "owned": 29097,
+  "wishing": 2172,
+  "trading": 481,
+  "wanting": 271
+}

@@ -1,0 +1,42 @@
+{
+  "id": 224783,
+  "name": "Vindication",
+  "description": "Vindication (formerly Epoch: The Awakening) is a highly strategic, fantasy-based tabletop journey for 2-5 players. Play time is 15-30 minutes per player.\n\nThrown overboard for a life of wretchedness, you wash ashore a hostile island ruins &mdash; completely alone with nothing except the breath in your lungs and an undaunted spirit.\n\nThrough your advanced resource management, area control tactics, and freeform action selection, you&rsquo;ll add companions to your party, acquire bizarre relics, attain potent character traits, and defeat a host of unusual monsters in the ultimate goal of mastering heroic attributes &mdash; and regaining honor.\n\nYou may perform 3 actions on each turn in the order you feel is most advantageous that turn:  activate a companion, travel to a new location, and interact with a map tile. Many actions require the the use of your influence to gain attributes in a one-of-a-kind heroic attribute alchemy system, which is leveraged to gain the game's most powerful rewards. For example, you can meditate at a spire to gain inspiration. You can train at a fort to gain strength. But then you can combine your inspiration and strength to gain the courage (inspired strength) which allows you to perform a bounty hunt.\n\nThere are distinctive end-game triggers that can be affected through game play, over 72 unique card abilities that can be merged in unusual ways for potent combinations, and fresh tile placement each game for high replayability.\n\n",
+  "year": 2018,
+  "complexity": 3.1029,
+  "players": "2-5",
+  "bgg_rating": 7.74992,
+  "bayes_average": 7.19553,
+  "play_time": "45-150 min",
+  "min_age": 14,
+  "designer": "Marc Neidlinger",
+  "publisher": "Orange Nebula, LLC, Lucky Duck Games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/8kEIlWY3rg27NgmVBZkFyg__small/img/NYzya2nOQJaZolgQGxKXiBd_O6g=/fit-in/200x150/filters:strip_icc()/pic4101638.jpg",
+  "image": "https://cf.geekdo-images.com/8kEIlWY3rg27NgmVBZkFyg__original/img/LgCwqEKxO2mpOzXf5_6z_pt6vz0=/0x0/filters:format(jpeg)/pic4101638.jpg",
+  "categories": [
+    "Exploration",
+    "Fantasy"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Dice Rolling",
+    "End Game Bonuses",
+    "Hexagon Grid",
+    "Map Addition",
+    "Modular Board",
+    "Open Drafting",
+    "Ownership",
+    "Variable Phase Order",
+    "Worker Placement"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    429895
+  ],
+  "num_ratings": 8492,
+  "owned": 11985,
+  "wishing": 3665,
+  "trading": 237,
+  "wanting": 470
+}

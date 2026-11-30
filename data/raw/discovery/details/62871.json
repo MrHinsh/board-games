@@ -1,0 +1,42 @@
+{
+  "id": 62871,
+  "name": "Zombie Dice",
+  "description": "Eat brains. Don't get shotgunned.\n\nIn Zombie Dice, you are a zombie. You want braaains &ndash; more brains than any of your zombie buddies. The 13 custom dice are your victims. Push your luck to eat their brains, but stop rolling before the shotgun blasts end your turn! Whoever collects 13 brains first wins. Each game takes 10 to 20 minutes and can be taught in a single round.\n\nEach turn, you take three dice from the box and roll them. A brain symbol is worth one point at the end of the round, while footsteps allow you to reroll this particular dice. Shotgun blasts on the other hand are rather bad, cause if you collect three shotgun blasts during your turn, it is over for you and you get no points. After rolling three dice, you may decide if you want to score your current brain collection or if you want to push your luck by grabbing new dice so you have three again and roll once more.\n\n",
+  "year": 2010,
+  "complexity": 1.0919,
+  "players": "2-99",
+  "bgg_rating": 6.22931,
+  "bayes_average": 6.0764,
+  "play_time": "10-20 min",
+  "min_age": 10,
+  "designer": "Steve Jackson (I)",
+  "publisher": "Steve Jackson Games, Black Monk, Edge Entertainment, Galápagos Jogos, Hobby World, Pegasus Spiele",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/iPy584JMAJYrupqRdQp8gA__small/img/0qjQ2T0wXNZDVvMie54bEVmKeT8=/fit-in/200x150/filters:strip_icc()/pic4991962.jpg",
+  "image": "https://cf.geekdo-images.com/iPy584JMAJYrupqRdQp8gA__original/img/zPbWjPYgLscrjd96Uitf3GTPb34=/0x0/filters:format(jpeg)/pic4991962.jpg",
+  "categories": [
+    "Dice",
+    "Horror",
+    "Humor",
+    "Party Game",
+    "Zombies"
+  ],
+  "mechanics": [
+    "Dice Rolling",
+    "Die Icon Resolution",
+    "Push Your Luck",
+    "Re-rolling and Locking"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    204175,
+    125368,
+    155119,
+    102940
+  ],
+  "num_ratings": 19426,
+  "owned": 38407,
+  "wishing": 1209,
+  "trading": 532,
+  "wanting": 73
+}

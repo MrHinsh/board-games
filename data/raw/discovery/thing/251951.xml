@@ -1,0 +1,50 @@
+<item type="rpgitem" id="251951">
+  <thumbnail>https://cf.geekdo-images.com/FYB944sL4v1AT36YL4xiNQ__small/img/diMqyLp8po1AsNzujC-S0xA6GZs=/fit-in/200x150/filters:strip_icc()/pic4104415.jpg</thumbnail>
+  <image>https://cf.geekdo-images.com/FYB944sL4v1AT36YL4xiNQ__original/img/gfEalFa0fuNEG3Yzl-9wRU1FPjk=/0x0/filters:format(jpeg)/pic4104415.jpg</image>
+  <name type="primary" sortindex="1" value="Great Rift Adventure 2: Deepnight Endeavour" />
+  <link type="rpg" id="39931" value="Traveller (Mongoose 2nd Edition)" />
+  <description>From publisher's website:
+
+Great Rift Adventure 2: Deepnight Endeavour takes place aboard a derelict exploration vessel which the Travellers must enter to locate fuel. With no way to get home, they discover there are survivors, and that the ship has taken aboard a malevolent entity seeking to reach an inhabited planet. The Travellers might simply try to escape or they could attempt to destroy the entity, but they will face opposition from the original crew as well as the entity itself.
+
+This adventure includes full deck plans and descriptions of the massive exploration ship, the Deepnight Endeavour, along with factions of surviving crew members, and the horrifying alien presence that has infected the vessel&amp;hellip;
+
+</description>
+  <yearpublished value="2018" />
+  <link type="rpggenre" id="183" value="Science Fiction" />
+  <link type="rpgsetting" id="1640" value="The Third Imperium" />
+  <seriescode value="" />
+  <link type="rpgcategory" id="2084" value="Scenario / Adventure / Module" />
+  <link type="rpgmechanic" id="2101" value="Attribute/Stat Based (STR, CON, PER, etc)" />
+  <link type="rpgmechanic" id="2112" value="Dice (Primarily d6)" />
+  <link type="rpgmechanic" id="2124" value="Lifepath Character Generation (Character starts at birth)" />
+  <link type="rpgmechanic" id="2100" value="Point Based (allocate points to get skills, powers, etc)" />
+  <link type="rpgmechanic" id="2134" value="Random Attribute Generation (during Character Creation)" />
+  <link type="rpgmechanic" id="2094" value="Skill Based (buy or gain skills)" />
+  <link type="rpgpublisher" id="2826" value="Mongoose Publishing" />
+  <link type="rpgdesigner" id="15138" value="Martin Dougherty" />
+  <link type="rpgartist" id="97822" value="Anderson Maia" />
+  <link type="rpgartist" id="68639" value="Amy Perret" />
+  <link type="rpgartist" id="50005" value="ShenFei" />
+  <link type="rpgartist" id="15071" value="Sandrine Thirache" />
+  <link type="rpgproducer" id="4207" value="Matthew Sprange" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="0" />
+      <average value="0" />
+      <bayesaverage value="0" />
+      <ranks>
+        <rank type="subtype" id="16" name="rpgitem" friendlyname="RPG Item Rank" value="Not Ranked" bayesaverage="Not Ranked" />
+      </ranks>
+      <stddev value="0" />
+      <median value="0" />
+      <owned value="54" />
+      <trading value="0" />
+      <wanting value="1" />
+      <wishing value="2" />
+      <numcomments value="0" />
+      <numweights value="0" />
+      <averageweight value="0" />
+    </ratings>
+  </statistics>
+</item>

@@ -1,0 +1,37 @@
+{
+  "id": 302520,
+  "name": "Hues and Cues",
+  "description": "What hue do you think of when we say &ldquo;apple&rdquo;? Hues and Cues is a vibrant game of colorful communication where players are challenged to make connections to colors with words. Using only one and two-word cues, players try to get others to guess a specific hue from the 480 colors on the game board. The closer the guesses are to the target, the more points you earn. Since everyone imagines colors differently, connecting colors and clues has never been this much fun!\n\nGather around with three to ten people to play a quick and simple game with a prism of possibilities! First, a &ldquo;cue giver&rdquo; hides a specific color they&rsquo;ve chosen out of a deck of cards. There are 480 shades on the board in front of you! After getting one- and two-word cues, everyone places their marker on which color they think is being described. &ldquo;Coffee.&rdquo; Is it dark brown, as in freshly brewed? &ldquo;Au lait.&rdquo; With milk. That means I should pick a lighter shade!\n\nUse examples from everyday life, from nature to pop culture, or materials and moods. Everyone around the table gets a turn to give cues and guess. The better your hints or guesses, the more points you earn. Play off others' experiences to narrow down what they have in mind!\n\n&mdash;description from the publisher\n\n",
+  "year": 2020,
+  "complexity": 1.0611,
+  "players": "3-10",
+  "bgg_rating": 6.40854,
+  "bayes_average": 6.14527,
+  "play_time": "30 min",
+  "min_age": 8,
+  "designer": "Scott Brady",
+  "publisher": "The Op Games, Buró, CMON Global Limited, Grok Games, Korea Boardgames, Lanlalen, Ludopolis, MIPL, Piatnik, Regatul Jocurilor",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/jdR8WW75HkaoHGMTCIx9lA__small/img/EJ5gcczwsYvSavYuO4UoNPS45vo=/fit-in/200x150/filters:strip_icc()/pic5390676.jpg",
+  "image": "https://cf.geekdo-images.com/jdR8WW75HkaoHGMTCIx9lA__original/img/i8nlw_c9CYgJMzixadYVh7GTTPc=/0x0/filters:format(jpeg)/pic5390676.jpg",
+  "categories": [
+    "Deduction",
+    "Party Game"
+  ],
+  "mechanics": [
+    "Communication Limits",
+    "Deduction",
+    "Score-and-Reset Game",
+    "Targeted Clues",
+    "Turn Order: Progressive"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    479174
+  ],
+  "num_ratings": 8587,
+  "owned": 19787,
+  "wishing": 1849,
+  "trading": 169,
+  "wanting": 95
+}

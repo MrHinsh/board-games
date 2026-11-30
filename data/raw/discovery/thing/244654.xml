@@ -1,0 +1,122 @@
+<item type="boardgame" id="244654">
+  <thumbnail>https://cf.geekdo-images.com/WX004-Z0fA065Fk7QDcAsA__small/img/ucs0OJM31SfPTZMqN1VWbni3Kbg=/fit-in/200x150/filters:strip_icc()/pic3983952.jpg</thumbnail>
+  <image>https://cf.geekdo-images.com/WX004-Z0fA065Fk7QDcAsA__original/img/DOFu-Y5lCffAt042mEhghDzZ6EM=/0x0/filters:format(jpeg)/pic3983952.jpg</image>
+  <name type="primary" sortindex="1" value="Wildlands" />
+  <description>The great evil has fallen, and has taken the capital with it. Where once there was a kingdom, there is now only the Wildlands. In a lawless fantasy world, you must band together for survival, treasure, or maybe even glory. Players control rival factions, each with a unique deck of cards dictating their abilities across the battlefield. Some focus on ranged prowess, some on raw strength, and others on the bond between characters, offering a wide range of playstyles to explore.
+
+Created by award-winning game designer Martin Wallace, this miniatures board game contains everything you need to dive straight into the dynamic fantasy world of Wildlands. Simple enough to pick up and play, but packed with tactical nuances that will keep you coming back for more, it is the perfect approachable skirmish game with endless replayability.
+
+&amp;mdash;description from the publisher
+
+</description>
+  <yearpublished value="2018" />
+  <minplayers value="2" />
+  <maxplayers value="4" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="104">
+    <results numplayers="1">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="3" />
+      <result value="Not Recommended" numvotes="51" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="12" />
+      <result value="Recommended" numvotes="44" />
+      <result value="Not Recommended" numvotes="24" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="26" />
+      <result value="Recommended" numvotes="50" />
+      <result value="Not Recommended" numvotes="6" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="65" />
+      <result value="Recommended" numvotes="19" />
+      <result value="Not Recommended" numvotes="6" />
+    </results>
+    <results numplayers="4+">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="4" />
+      <result value="Not Recommended" numvotes="34" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 4 players" />
+    <result name="recommmendedwith" value="Recommended with 2–4 players" />
+  </poll-summary>
+  <playingtime value="60" />
+  <minplaytime value="30" />
+  <maxplaytime value="60" />
+  <minage value="14" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="13">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="0" />
+      <result value="5" numvotes="1" />
+      <result value="6" numvotes="0" />
+      <result value="8" numvotes="3" />
+      <result value="10" numvotes="5" />
+      <result value="12" numvotes="3" />
+      <result value="14" numvotes="1" />
+      <result value="16" numvotes="0" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="7">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="7" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="0" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="0" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="0" />
+      <result level="5" value="Unplayable in another language" numvotes="0" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1010" value="Fantasy" />
+  <link type="boardgamecategory" id="1046" value="Fighting" />
+  <link type="boardgamecategory" id="1047" value="Miniatures" />
+  <link type="boardgamemechanic" id="2046" value="Area Movement" />
+  <link type="boardgamemechanic" id="2040" value="Hand Management" />
+  <link type="boardgamemechanic" id="2837" value="Interrupts" />
+  <link type="boardgamemechanic" id="2871" value="Kill Steal" />
+  <link type="boardgamemechanic" id="2016" value="Secret Unit Deployment" />
+  <link type="boardgamemechanic" id="2015" value="Variable Player Powers" />
+  <link type="boardgamefamily" id="22783" value="Admin: Better Description Needed!" />
+  <link type="boardgamefamily" id="25158" value="Components: Miniatures" />
+  <link type="boardgamefamily" id="57008" value="Game: Wildlands" />
+  <link type="boardgamefamily" id="65851" value="Players: Games with expansions that add solo play" />
+  <link type="boardgamefamily" id="113768" value="Players: Games with expansions that change player count" />
+  <link type="boardgameexpansion" id="256951" value="Brettspiel Adventskalender 2018" />
+  <link type="boardgameexpansion" id="264820" value="Wildlands: Map Pack 1 – The Warlock's Tower &amp; The Crystal Canyons" />
+  <link type="boardgameexpansion" id="279492" value="Wildlands: Map Pack 2 – The Fall of the Dark House" />
+  <link type="boardgameexpansion" id="254381" value="Wildlands: The Adventuring Party" />
+  <link type="boardgameexpansion" id="295284" value="Wildlands: The Ancients" />
+  <link type="boardgameexpansion" id="266543" value="Wildlands: The Hagmoles" />
+  <link type="boardgameexpansion" id="264044" value="Wildlands: The Thorns &amp; the Roses" />
+  <link type="boardgameexpansion" id="246783" value="Wildlands: The Unquiet Dead" />
+  <link type="boardgameimplementation" id="275034" value="Judge Dredd: Helter Skelter" />
+  <link type="boardgamedesigner" id="6" value="Martin Wallace" />
+  <link type="boardgameartist" id="64026" value="Alyn Spiller" />
+  <link type="boardgameartist" id="25205" value="Yann Tisseron" />
+  <link type="boardgamepublisher" id="29313" value="Osprey Games" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="3836" />
+      <average value="7.24762" />
+      <bayesaverage value="6.53247" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="1274" bayesaverage="6.53247" />
+        <rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="733" bayesaverage="6.65255" />
+      </ranks>
+      <stddev value="1.35412" />
+      <median value="0" />
+      <owned value="5640" />
+      <trading value="168" />
+      <wanting value="249" />
+      <wishing value="1967" />
+      <numcomments value="841" />
+      <numweights value="146" />
+      <averageweight value="2.2466" />
+    </ratings>
+  </statistics>
+</item>

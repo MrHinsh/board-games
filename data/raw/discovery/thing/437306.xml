@@ -1,0 +1,162 @@
+<item type="boardgame" id="437306">
+  <thumbnail>https://cf.geekdo-images.com/hHnw1JGLaEkJXaOv8bm6YQ__small/img/VueCGH75QOD4dv0yeaKqQZgTqMo=/fit-in/200x150/filters:strip_icc()/pic8660069.jpg</thumbnail>
+  <image>https://cf.geekdo-images.com/hHnw1JGLaEkJXaOv8bm6YQ__original/img/ptOJJyJ1acojUJIbEJ7zobysPzw=/0x0/filters:format(jpeg)/pic8660069.jpg</image>
+  <name type="primary" sortindex="1" value="Parks (Second Edition)" />
+  <name type="alternate" sortindex="1" value="Parks (Seconda Edizione)" />
+  <name type="alternate" sortindex="1" value="Parks (Segunda Edição)" />
+  <name type="alternate" sortindex="1" value="Parky (Druhá edice)" />
+  <name type="alternate" sortindex="1" value="Парки (Второе издание)" />
+  <name type="alternate" sortindex="1" value="Парки (Друге видання)" />
+  <name type="alternate" sortindex="1" value="パークス" />
+  <name type="alternate" sortindex="1" value="国家公园 第二版" />
+  <name type="alternate" sortindex="1" value="파크스(Second edition)" />
+  <description>Welcome to Parks, where every trail leads to new marvels, every stream runs with new life, every sun sets over a new memory, and every mountain looms with new possibility as you explore the stunning beauty and wild wonders of the 63 U.S. National Parks.
+
+This expanded, enhanced second edition of the best-selling game features all-new illustrations by artists Josh Emrich and Lisk Feng, offers new gameplay elements from designer Henry Audubon, and incorporates the most interesting ideas from each of the Parks games and expansions: the additional camping module from Parks: Nightfall, the animal integrations from Parks: Wildlife, and a comprehensive selection of players&amp;rsquo; favorite gear, challenges, and mechanics from the five-year history of Parks (along with some new surprises).
+
+Over the course of three rounds (called Seasons), your two hikers will make their way along the path, stopping at trail sites, collecting resources to visit parks, taking photos of beautiful vistas, and encountering wildlife. Along the way, you&amp;rsquo;ll get gear to upgrade your experience, spend a night at a campsite, fill your canteen for special bonuses, and indulge your unique passion for the outdoors.
+
+At the end of the third Season, the hike (and the game) is over! Count up your points and see who had the greatest experience in Acadia, Grand Teton, Mount Rainier, Crater Lake, Everglades, Denali, Canyonlands, and all the rest of our national parks.
+
+Grab your pack and lace up your boots. The trail awaits!
+
+&amp;mdash;description from the publisher
+
+</description>
+  <yearpublished value="2025" />
+  <minplayers value="1" />
+  <maxplayers value="5" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="52">
+    <results numplayers="1">
+      <result value="Best" numvotes="2" />
+      <result value="Recommended" numvotes="24" />
+      <result value="Not Recommended" numvotes="6" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="16" />
+      <result value="Recommended" numvotes="21" />
+      <result value="Not Recommended" numvotes="3" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="30" />
+      <result value="Recommended" numvotes="9" />
+      <result value="Not Recommended" numvotes="0" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="7" />
+      <result value="Recommended" numvotes="25" />
+      <result value="Not Recommended" numvotes="1" />
+    </results>
+    <results numplayers="5">
+      <result value="Best" numvotes="1" />
+      <result value="Recommended" numvotes="10" />
+      <result value="Not Recommended" numvotes="19" />
+    </results>
+    <results numplayers="5+">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="0" />
+      <result value="Not Recommended" numvotes="23" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 3 players" />
+    <result name="recommmendedwith" value="Recommended with 1–4 players" />
+  </poll-summary>
+  <playingtime value="60" />
+  <minplaytime value="30" />
+  <maxplaytime value="60" />
+  <minage value="10" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="14">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="0" />
+      <result value="5" numvotes="0" />
+      <result value="6" numvotes="1" />
+      <result value="8" numvotes="1" />
+      <result value="10" numvotes="11" />
+      <result value="12" numvotes="1" />
+      <result value="14" numvotes="0" />
+      <result value="16" numvotes="0" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="8">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="2" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="5" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="1" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="0" />
+      <result level="5" value="Unplayable in another language" numvotes="0" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1089" value="Animals" />
+  <link type="boardgamecategory" id="1084" value="Environmental" />
+  <link type="boardgamecategory" id="1020" value="Exploration" />
+  <link type="boardgamecategory" id="1097" value="Travel" />
+  <link type="boardgamemechanic" id="2912" value="Contracts" />
+  <link type="boardgamemechanic" id="2875" value="End Game Bonuses" />
+  <link type="boardgamemechanic" id="2850" value="Events" />
+  <link type="boardgamemechanic" id="2819" value="Solo / Solitaire Game" />
+  <link type="boardgamemechanic" id="2939" value="Track Movement" />
+  <link type="boardgamemechanic" id="2829" value="Turn Order: Claim Action" />
+  <link type="boardgamemechanic" id="2897" value="Variable Set-up" />
+  <link type="boardgamemechanic" id="2082" value="Worker Placement" />
+  <link type="boardgamefamily" id="64990" value="Components: Meeples (Animal) / Animeeples" />
+  <link type="boardgamefamily" id="68769" value="Components: Wooden pieces &amp; boards" />
+  <link type="boardgamefamily" id="14835" value="Country: USA" />
+  <link type="boardgamefamily" id="70360" value="Digital Implementations: Board Game Arena" />
+  <link type="boardgamefamily" id="78680" value="Misc: Made by Panda" />
+  <link type="boardgamefamily" id="5666" value="Players: Games with Solitaire Rules" />
+  <link type="boardgamefamily" id="59819" value="Series: PARKS" />
+  <link type="boardgamefamily" id="73007" value="Theme: Hiking" />
+  <link type="boardgamefamily" id="48871" value="Theme: Nature" />
+  <link type="boardgamefamily" id="61439" value="Theme: US National Parks" />
+  <link type="boardgameexpansion" id="444067" value="Parks (Second Edition): Haleakalā National Park Promo Card" />
+  <link type="boardgameexpansion" id="453049" value="Parks (Second Edition): World Championship Promo Pack" />
+  <link type="boardgameaccessory" id="464333" value="Parks (Second Edition): Glacier National Park" />
+  <link type="boardgameaccessory" id="464334" value="Parks (Second Edition): Grand Canyon National Park" />
+  <link type="boardgameaccessory" id="457745" value="Parks (Second Edition): Indiana Dunes National Park Promo Card" />
+  <link type="boardgameaccessory" id="451802" value="Parks (Second Edition): Voyageurs National Park" />
+  <link type="boardgameaccessory" id="463624" value="Parks (Second Edition): Yellowstone National Park" />
+  <link type="boardgameaccessory" id="444064" value="Parks (Second Edition): Yosemite National Park" />
+  <link type="boardgameimplementation" id="458651" value="Parks Europe" />
+  <link type="boardgameimplementation" id="266524" value="Parks" inbound="true" />
+  <link type="boardgameimplementation" id="298729" value="Parks: Nightfall" inbound="true" />
+  <link type="boardgameimplementation" id="358854" value="Parks: Wildlife" inbound="true" />
+  <link type="boardgamedesigner" id="107084" value="Henry Audubon" />
+  <link type="boardgameartist" id="99270" value="Josh Emrich" />
+  <link type="boardgameartist" id="170094" value="Lisk Feng" />
+  <link type="boardgamepublisher" id="31523" value="Keymaster Games" />
+  <link type="boardgamepublisher" id="4304" value="Albi" />
+  <link type="boardgamepublisher" id="3475" value="Arclight Games" />
+  <link type="boardgamepublisher" id="157" value="asmodee" />
+  <link type="boardgamepublisher" id="22380" value="Feuerland Spiele" />
+  <link type="boardgamepublisher" id="48438" value="Games7Days" />
+  <link type="boardgamepublisher" id="4785" value="Ghenos Games" />
+  <link type="boardgamepublisher" id="34801" value="Lavka Games" />
+  <link type="boardgamepublisher" id="46431" value="MTS Games" />
+  <link type="boardgamepublisher" id="36763" value="Surfin' Meeple China" />
+  <link type="boardgamepublisher" id="30091" value="Tranjis Games" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="2527" />
+      <average value="7.92273" />
+      <bayesaverage value="6.67015" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="981" bayesaverage="6.67015" />
+        <rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="216" bayesaverage="6.84804" />
+      </ranks>
+      <stddev value="1.22733" />
+      <median value="0" />
+      <owned value="5953" />
+      <trading value="39" />
+      <wanting value="195" />
+      <wishing value="2211" />
+      <numcomments value="446" />
+      <numweights value="62" />
+      <averageweight value="2.2742" />
+    </ratings>
+  </statistics>
+</item>

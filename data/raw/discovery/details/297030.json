@@ -1,0 +1,37 @@
+{
+  "id": 297030,
+  "name": "Tekhenu: Obelisk of the Sun",
+  "description": "Four millennia ago on the eastern bank of the Nile river was laid the foundation of the Temple of Amun-Ra. Over the course of two thousand years, the temple complex was gradually expanded and became widely known as \"The Most Select of Places\" (Ipet-Isut), boasting the largest religious building in the world. Today, the site is known as Karnak, located at Luxor in modern-day Egypt.\n\nJoin ancient Pharaohs in creating and growing one of the most impressive sites the world has seen, honoring the Egyptian gods Horus, Ra, Hathor, Bastet, Thoth, and Osiris. You must carefully manage the balance of your actions, preparing for the reckoning by the goddess Maat.\n\nThe game board in Tekhenu: Obelisk of the Sun is divided into six sections, each associated with an Egyptian god: Horus, Ra, Hathor, Bastet, Thoth, and Osiris. In the center stands an impressive obelisk (Tekhenu) that casts its shadow onto different parts of the board. As a result, the area around the obelisk is divided into sunny, shaded, and dark sections, depending on how the obelisk casts its shadow at that particular moment. As the game progresses, the sun's rotation alters which sections are sunny, shaded, or dark.\n\nThe game takes place over multiple rounds. Each round, players draft dice and perform actions associated with the value of the die and the section from which the die was drafted. Dice come in five colors, and each die is considered Pure, Tainted, or Forbidden depending on the color of the die and the position of the obelisk's shadow. While you may never draft Forbidden dice, you are free to draft any other die, whether Pure or Tainted.\n\nAs you draft the dice, you must consider not only the general availability of dice &mdash; if no dice are available in a given section, then you cannot readily perform the action associated with that section &mdash; but also which value die to draft. You must also consider the purity of the dice to draft, as you must balance your Pure and Tainted actions if you want to have a more favorable position in turn order.\n\nWhen you draft a die, you can perform an action depending on the section you took the die from. Each of the actions corresponds to a different Egyptian god: Horus, Ra, Hathor, Bastet, Thoth and Osiris. Instead of a god action, you can choose to produce, generating resources based on the color and value of the die, but beware of producing in excess of your production capacity, as this is Greed and adds Taint to your balance!\n\nTwo scoring phases occur during the game, during which players earn victory points based on the workshops, quarries, buildings, statues and pillars they have built, as well as the happiness of their people and production capacity of their resources. However, players must also keep a healthy amount of resources around to sustain their population or they suffer negative consequences.\n\n",
+  "year": 2020,
+  "complexity": 4.0713,
+  "players": "1-4",
+  "bgg_rating": 7.65899,
+  "bayes_average": 7.06426,
+  "play_time": "60-120 min",
+  "min_age": 14,
+  "designer": "Daniele Tascini, Dávid Turczi",
+  "publisher": "Board&Dice, BoardM Factory, CMON Global Limited, CrowD Games, Giant Roc, Giochix.it, Maldito Games, Mosaico Jogos, Pixie Games, Portal Games, Rawstone",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/CBLtzgG8zsqDkUZ_hN5-ew__small/img/QaUXxrgmXFrlNADgPeGhY5F538g=/fit-in/200x150/filters:strip_icc()/pic5313583.jpg",
+  "image": "https://cf.geekdo-images.com/CBLtzgG8zsqDkUZ_hN5-ew__original/img/jEL4WHl98vZHaZFcw9hDXxsxjSo=/0x0/filters:format(jpeg)/pic5313583.jpg",
+  "categories": [
+    "Ancient",
+    "Dice",
+    "Mythology"
+  ],
+  "mechanics": [
+    "Action Drafting",
+    "Income",
+    "Open Drafting",
+    "Pattern Building",
+    "Turn Order: Stat-Based",
+    "Variable Set-up"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 6880,
+  "owned": 12877,
+  "wishing": 2176,
+  "trading": 300,
+  "wanting": 254
+}

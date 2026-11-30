@@ -1,0 +1,43 @@
+{
+  "id": 107529,
+  "name": "Kingdom Builder",
+  "description": "In Kingdom Builder, the players create their own kingdoms by skillfully building their settlements, aiming to earn the most gold at the end of the game.\n\nNine different kinds of terrain are on the variable game board, including locations and castles. During his turn, a player plays his terrain card and builds three settlements on three hexes of this kind. If possible, a new settlement must be built next to one of that player&rsquo;s existing settlements. When building next to a location, the player may seize an extra action tile that he may use from his next turn on. These extra actions allow extraordinary actions such as moving your settlements.\n\nBy building next to a castle, the player will earn gold at the end of the game, but the most gold will be earned by meeting the conditions of the three Kingdom Builder cards; these three cards (from a total of ten in the game) specify the conditions that must be met in order to earn the much-desired gold, such as earning gold for your settlements built next to water hexes or having the majority of settlements in a sector of the board.\n\nEach game, players will use a random set of Kingdom Builder cards (3 of 10), special actions (4 of 8), and terrain sectors to build the map (4 of 8), ensuring you won't play the same game twice!\n\n",
+  "year": 2011,
+  "complexity": 2.073,
+  "players": "2-4",
+  "bgg_rating": 6.93207,
+  "bayes_average": 6.77847,
+  "play_time": "45 min",
+  "min_age": 8,
+  "designer": "Donald X. Vaccarino",
+  "publisher": "Queen Games, Devir, Enigma (Bergsala Enigma), Evrikus, Lautapelit.fi, Rebel Sp. z o.o.",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/kJOP_BICVX-88sKqFRh9PQ__small/img/KwrWpSRncnCE0cEldldyVQ-0Cdk=/fit-in/200x150/filters:strip_icc()/pic1152359.jpg",
+  "image": "https://cf.geekdo-images.com/kJOP_BICVX-88sKqFRh9PQ__original/img/2m6YJhA3JbYe1cNhybRtFJrRECw=/0x0/filters:format(jpeg)/pic1152359.jpg",
+  "categories": [
+    "Medieval",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Chaining",
+    "Enclosure",
+    "Grid Movement",
+    "Hexagon Grid",
+    "Modular Board",
+    "Network and Route Building",
+    "Pattern Building",
+    "Tile Placement",
+    "Variable Set-up"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    443710,
+    303554
+  ],
+  "num_ratings": 25194,
+  "owned": 32137,
+  "wishing": 3678,
+  "trading": 893,
+  "wanting": 389
+}

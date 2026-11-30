@@ -1,0 +1,41 @@
+{
+  "id": 269210,
+  "name": "Twice as Clever!",
+  "description": "Doppelt so clever follows the model of 2018's Ganz schön clever. Each turn the active player rolls six dice, chooses one of them to mark off a space on their scoring grid, places any dice with lower numbers aside, then re-rolls any remaining dice. The white die is a joker and can be used as any one of the other five colors. After the active player chooses at most three dice, then the other players each choose one of the set-aside dice for use on their scoring sheet.\n\nDoppelt so clever has five new dice-marking challenges and a new action beyond the re-roll and \"use one more die\" actions of the earlier game.\n\n",
+  "year": 2019,
+  "complexity": 2.2714,
+  "players": "1-4",
+  "bgg_rating": 7.40686,
+  "bayes_average": 7.02839,
+  "play_time": "30 min",
+  "min_age": 10,
+  "designer": "Wolfgang Warsch",
+  "publisher": "Schmidt Spiele, 999 Games, CMYK, Compaya.hu: Gamer Café Kft., Devir, G3, Games4you, Korea Boardgames, Lavka Games, Stronghold Games, Swan Panasia Co., Ltd.",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/5F4jkBIAbtkLJXOtvBjh3g__small/img/1wKiUIxUBZpJaDRiRwHPCUrGZdk=/fit-in/200x150/filters:strip_icc()/pic8014068.jpg",
+  "image": "https://cf.geekdo-images.com/5F4jkBIAbtkLJXOtvBjh3g__original/img/wnrJkPHJDbaT5nDbpjCxGIN5ZZE=/0x0/filters:format(jpeg)/pic8014068.jpg",
+  "categories": [
+    "Dice",
+    "Number"
+  ],
+  "mechanics": [
+    "Dice Rolling",
+    "Highest-Lowest Scoring",
+    "Paper-and-Pencil",
+    "Re-rolling and Locking",
+    "Solo / Solitaire Game"
+  ],
+  "reimplements": [
+    244522
+  ],
+  "reimplemented_by": [
+    366162,
+    316546,
+    407180
+  ],
+  "num_ratings": 10483,
+  "owned": 20202,
+  "wishing": 1135,
+  "trading": 176,
+  "wanting": 145
+}

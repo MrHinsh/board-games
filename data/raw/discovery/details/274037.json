@@ -1,0 +1,34 @@
+{
+  "id": 274037,
+  "name": "Solar Storm",
+  "description": "In Solar Storm, you are crew members on board a ship that has had its energy core taken out by solar flares. Even worse, the ship is caught in the sun&rsquo;s gravitational pull which is causing even more damage. It is only a matter of time before you and the rest of the crew perish.\n\nYou and the other crew members must repair the ship whilst using resources to divert what little power is left, back to the energy core. You must work together if you have any hope of survival. Get moving. You have limited resources and more solar flares are continuously causing more damage. Can you survive this Solar Storm, or will you perish in the burning abyss?\n\nOn a player&rsquo;s turn, they may take up to 3 of the following actions; move, use resources to repair an area of the ship, use resources to divert power from an area back to the energy core, scavenge for resources, share resources, or strategically save actions for later in the game.\n\nAt the end of each player&rsquo;s turn, the ship will take more damage. The level of damage will increase as the game goes on. Players win if they can direct power from all areas back to the energy core. However, players will lose if an area takes too much damage or if the resource deck runs dry.\n\nSolar Storm will give players a unique game every time they play due to the ship&rsquo;s areas being laid out randomly at the start of each game. In Solar Storm, cooperative play is essential as players cannot win on their own.\n\n&mdash;description from designer\n\n",
+  "year": 2020,
+  "complexity": 2.0667,
+  "players": "1-4",
+  "bgg_rating": 6.935,
+  "bayes_average": 5.97769,
+  "play_time": "30-60 min",
+  "min_age": 10,
+  "designer": "Ayden Lowther",
+  "publisher": "Dranda Games, GaGa Games, Giochix.it, Maldito Games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/irErlpcjcOjOdRc7a5ftqA__small/img/mJziTE2wwMju6KcbJc2wQI4F96w=/fit-in/200x150/filters:strip_icc()/pic4608845.jpg",
+  "image": "https://cf.geekdo-images.com/irErlpcjcOjOdRc7a5ftqA__original/img/WF5KMUGIkgicPG_FbGanMfC21dM=/0x0/filters:format(jpeg)/pic4608845.jpg",
+  "categories": [
+    "Card Game",
+    "Science Fiction"
+  ],
+  "mechanics": [
+    "Action Points",
+    "Cooperative Game",
+    "Hand Management",
+    "Solo / Solitaire Game"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 1374,
+  "owned": 2776,
+  "wishing": 500,
+  "trading": 56,
+  "wanting": 51
+}

@@ -1,0 +1,132 @@
+<item type="boardgame" id="428440">
+  <thumbnail>https://cf.geekdo-images.com/i8ohLkXX_9a7uTWZ7l7Kqw__small/img/rzLUb9DW7cT08eLQwF1i9GClnB8=/fit-in/200x150/filters:strip_icc()/pic8418427.jpg</thumbnail>
+  <image>https://cf.geekdo-images.com/i8ohLkXX_9a7uTWZ7l7Kqw__original/img/c31fP3gybQhdurmnwK4730KGmoE=/0x0/filters:format(jpeg)/pic8418427.jpg</image>
+  <name type="primary" sortindex="1" value="Shallow Sea" />
+  <name type="alternate" sortindex="1" value="Aguas Rasas" />
+  <name type="alternate" sortindex="1" value="Korallzátony" />
+  <name type="alternate" sortindex="1" value="Pod hladinou" />
+  <name type="alternate" sortindex="1" value="Riffwelten" />
+  <name type="alternate" sortindex="1" value="Коралловое море" />
+  <name type="alternate" sortindex="1" value="섈로우 씨" />
+  <description>In Shallow Sea, a multi-layered puzzle board game inspired by the breathtaking beauty of the Great Barrier Reef, players create their own vivid ocean landscapes by strategically arranging an array of marine life, colorful fish, and corals. Unlike typical puzzle games in which pieces merely stack up, the elements in Shallow Sea can activate, deactivate, and even move, creating exciting combos and thought-provoking dilemmas that keep you on your toes.
+
+On your turn, choose tiles showing fish, coral, or sea life, and place them on an empty space on your board. When fish surround a coral of the same color, you flip over the completed coral, which becomes a home for fish. Choose which fish will inhabit the coral, keeping the puzzle and ecosystem cards in mind. Use seashells to lure fish and move them, ideally completing multiple coral at once if you build them strategically.
+
+Invite other creatures to enrich your ocean, trying to match the distinct scoring requirements of the ecosystem cards in order to score the most points.
+
+</description>
+  <yearpublished value="2025" />
+  <minplayers value="1" />
+  <maxplayers value="4" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="58">
+    <results numplayers="1">
+      <result value="Best" numvotes="6" />
+      <result value="Recommended" numvotes="28" />
+      <result value="Not Recommended" numvotes="5" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="33" />
+      <result value="Recommended" numvotes="9" />
+      <result value="Not Recommended" numvotes="0" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="17" />
+      <result value="Recommended" numvotes="18" />
+      <result value="Not Recommended" numvotes="4" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="3" />
+      <result value="Recommended" numvotes="21" />
+      <result value="Not Recommended" numvotes="14" />
+    </results>
+    <results numplayers="4+">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="0" />
+      <result value="Not Recommended" numvotes="22" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 2 players" />
+    <result name="recommmendedwith" value="Recommended with 1–4 players" />
+  </poll-summary>
+  <playingtime value="45" />
+  <minplaytime value="30" />
+  <maxplaytime value="45" />
+  <minage value="14" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="9">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="0" />
+      <result value="5" numvotes="0" />
+      <result value="6" numvotes="1" />
+      <result value="8" numvotes="2" />
+      <result value="10" numvotes="4" />
+      <result value="12" numvotes="2" />
+      <result value="14" numvotes="0" />
+      <result value="16" numvotes="0" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="3">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="3" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="0" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="0" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="0" />
+      <result level="5" value="Unplayable in another language" numvotes="0" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1089" value="Animals" />
+  <link type="boardgamecategory" id="1028" value="Puzzle" />
+  <link type="boardgamemechanic" id="2875" value="End Game Bonuses" />
+  <link type="boardgamemechanic" id="2978" value="Grid Coverage" />
+  <link type="boardgamemechanic" id="2041" value="Open Drafting" />
+  <link type="boardgamemechanic" id="2048" value="Pattern Building" />
+  <link type="boardgamemechanic" id="2004" value="Set Collection" />
+  <link type="boardgamemechanic" id="2819" value="Solo / Solitaire Game" />
+  <link type="boardgamemechanic" id="2002" value="Tile Placement" />
+  <link type="boardgamemechanic" id="2897" value="Variable Set-up" />
+  <link type="boardgamefamily" id="57261" value="Animals: Coral / Jellyfish / Anemones" />
+  <link type="boardgamefamily" id="7975" value="Animals: Fish / Fishes" />
+  <link type="boardgamefamily" id="8374" value="Crowdfunding: Kickstarter" />
+  <link type="boardgamefamily" id="70948" value="Digital Implementations: Tabletopia" />
+  <link type="boardgamefamily" id="68809" value="Region: Coral Sea" />
+  <link type="boardgamefamily" id="21418" value="Region: Oceania" />
+  <link type="boardgamefamily" id="111925" value="Theme: Sealife, Seas, and Oceans" />
+  <link type="boardgameexpansion" id="468635" value="Shallow Sea: Fish Duo Ecosystem Card" />
+  <link type="boardgameexpansion" id="431701" value="Shallow Sea: Nesting Season" />
+  <link type="boardgameexpansion" id="431700" value="Shallow Sea: Rare Fish Mini-Expansion" />
+  <link type="boardgamedesigner" id="156167" value="Yeom.C.W" />
+  <link type="boardgameartist" id="116462" value="Sophia Kang" />
+  <link type="boardgamepublisher" id="41895" value="Bad Comet" />
+  <link type="boardgamepublisher" id="54949" value="DSV Games" />
+  <link type="boardgamepublisher" id="29194" value="GaGa Games" />
+  <link type="boardgamepublisher" id="8820" value="Gémklub" />
+  <link type="boardgamepublisher" id="44349" value="Mosaico Jogos" />
+  <link type="boardgamepublisher" id="29487" value="Ogry Games" />
+  <link type="boardgamepublisher" id="21053" value="Rexhry" />
+  <link type="boardgamepublisher" id="45845" value="Strohmann Games" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="2015" />
+      <average value="7.88208" />
+      <bayesaverage value="6.54342" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="1245" bayesaverage="6.54342" />
+        <rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="654" bayesaverage="6.72316" />
+        <rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="285" bayesaverage="6.75615" />
+      </ranks>
+      <stddev value="1.11873" />
+      <median value="0" />
+      <owned value="4551" />
+      <trading value="32" />
+      <wanting value="185" />
+      <wishing value="1568" />
+      <numcomments value="397" />
+      <numweights value="75" />
+      <averageweight value="2.28" />
+    </ratings>
+  </statistics>
+</item>

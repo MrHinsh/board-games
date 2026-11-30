@@ -1,0 +1,33 @@
+{
+  "id": 270314,
+  "name": "Ohanami",
+  "description": "Ohanami consists of a deck of 120 cards that are numbered from 1-120, with each card having one of four symbols on it. The game lasts three rounds, with players scoring at the end of each round, in addition to bonus scoring at the end of the game.\n\nAt the start of a round, each player receives a hand of ten cards. Each player chooses two cards, then passes the remaining cards to the left. All players reveal their cards at the same time, then decide whether to use 0, 1, or 2 of them in personal rows of cards. When you start a row, you can use any card; to add a card to an existing row, that card must be higher than the row's highest card or lower than the lowest one. A player can have at most three rows of cards. Discard any cards you don't use.\n\nPlayers repeat this drafting, passing, and playing process until they have played ten cards. The first round ends, and players now receive 3 points for each blue card in their rows.\n\nPlayers then receive a new hand of ten cards to start round 2, once again choosing two cards and passing the rest, but now to the right. Players continue building on the rows that they already have, scoring 3 points for each blue card and 4 points for each green card at the end of round two.\n\nFor round three, players have ten more cards and pass cards to the left once again. At the end of this round, players once again score for their blue and green cards, while also receiving 7 points for each gray card in their rows. Additionally, each player scores for their pink cherry blossom cards, with these cards having a pyramidal scoring structure: one card = 1 point, two cards = 3, three cards = 6, etc. Whoever has the highest total score wins!\n\n",
+  "year": 2019,
+  "complexity": 1.16,
+  "players": "2-4",
+  "bgg_rating": 7.25672,
+  "bayes_average": 6.65896,
+  "play_time": "20 min",
+  "min_age": 8,
+  "designer": "Steffen Benndorf",
+  "publisher": "Nürnberger-Spielkarten-Verlag, Arclight Games, FunMill.ru, Kaissa Chess & Games, Mercurio, Mnogoknig Games, Oya, Pandasaurus Games, Popcorn Games, Pravi Junak, White Goblin Games, Нескучные игры",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/U05-_kgQMravE5OLGuYRnw__small/img/eIwj7bu5oPWzswDzGfm73GHaPak=/fit-in/200x150/filters:strip_icc()/pic5591129.png",
+  "image": "https://cf.geekdo-images.com/U05-_kgQMravE5OLGuYRnw__original/img/2FfV1ZZsBm6rmQrzwmPoCFS2P-I=/0x0/filters:format(png)/pic5591129.png",
+  "categories": [
+    "Card Game",
+    "Number"
+  ],
+  "mechanics": [
+    "Closed Drafting",
+    "Ordering",
+    "Set Collection"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 4893,
+  "owned": 9647,
+  "wishing": 1395,
+  "trading": 108,
+  "wanting": 157
+}

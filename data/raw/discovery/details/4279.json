@@ -1,0 +1,32 @@
+{
+  "id": 4279,
+  "name": "Flux",
+  "description": "Players are wizards competing against one another for the title of Master of Wizards.  Spells can be cast to summon creatures to fight or to create new terrain features.  Creatures can also destroy opposing terrain markers.\n\nAs a wizard's terrain encircles more and more flux globes, his ability to cast spells increases.\n\nAfter 10 turns, the wizards with the most Flux in his domain is declared the winner.\n\nFlux is a very simple game, maybe 3 pages of rules.  Creatures have a combat strength and movement value.  To fight just roll a die and add your combat strength.  High total wins.  Spell casting is equally simple, just based on the range of the spell instead.\n\nFlux is a nice, no-brainer way to end an evening.\n\n",
+  "year": 1986,
+  "complexity": 1.3846,
+  "players": "2-6",
+  "bgg_rating": 5.458,
+  "bayes_average": 5.48731,
+  "play_time": "90 min",
+  "min_age": 12,
+  "designer": "Julian Musgrave",
+  "publisher": "Lancelot Games, Laurin Verlag, Oriflam, Wotan Games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/f_TwXEmDLw3fQPiYhF6JHg__small/img/454bs5n4vOQRK60eLUvY7ORAW8E=/fit-in/200x150/filters:strip_icc()/pic15764.jpg",
+  "image": "https://cf.geekdo-images.com/f_TwXEmDLw3fQPiYhF6JHg__original/img/t2cTqg60I2rqHbzNVbj_N3l6wAI=/0x0/filters:format(jpeg)/pic15764.jpg",
+  "categories": [
+    "Fantasy",
+    "Fighting",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Hexagon Grid"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 300,
+  "owned": 776,
+  "wishing": 26,
+  "trading": 23,
+  "wanting": 5
+}

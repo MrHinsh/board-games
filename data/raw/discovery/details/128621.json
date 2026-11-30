@@ -1,0 +1,38 @@
+{
+  "id": 128621,
+  "name": "Viticulture",
+  "description": "In Viticulture, the players find themselves in the roles of people in rustic, pre-modern Tuscany who have inherited meager vineyards. They have a few plots of land, an old crushpad, a tiny cellar, and three workers. They each have a dream of being the first to call their winery a true success.\n\nThe players are in the position of determining how they want to allocate their workers throughout the year. Every season is different on a vineyard, so the workers have different tasks they can take care of in the summer and winter. There's competition over those tasks, and often the first worker to get to the job has an advantage over subsequent workers.\n\nFortunately for the players, people love to visit wineries, and it just so happens that many of those visitors are willing to help out around the vineyard when they visit as long as you assign a worker to take care of them. Their visits (in the form of cards) are brief but can be very helpful.\n\nUsing those workers and visitors, players can expand their vineyards by building structures, planting vines (vine cards), and filling wine orders (wine order cards). Players work towards the goal of running the most successful winery in Tuscany.\n\n",
+  "year": 2013,
+  "complexity": 2.9488,
+  "players": "2-6",
+  "bgg_rating": 7.46712,
+  "bayes_average": 7.17669,
+  "play_time": "90 min",
+  "min_age": 13,
+  "designer": "Jamey Stegmaier, Alan Stone",
+  "publisher": "Stonemaier Games, One Moment Games, Regatul Jocurilor",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/WrnWFA1Sysm3-nQyBe1sUA__small/img/udscIXtuApQ6rFYHjfAM5zMKfFs=/fit-in/200x150/filters:strip_icc()/pic2619743.jpg",
+  "image": "https://cf.geekdo-images.com/WrnWFA1Sysm3-nQyBe1sUA__original/img/cGg9S0AH41VxczdybvFsb81AKWw=/0x0/filters:format(jpeg)/pic2619743.jpg",
+  "categories": [
+    "Economic",
+    "Farming"
+  ],
+  "mechanics": [
+    "Contracts",
+    "Hand Management",
+    "Income",
+    "Race",
+    "Turn Order: Progressive",
+    "Worker Placement"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    183394
+  ],
+  "num_ratings": 15875,
+  "owned": 13519,
+  "wishing": 4264,
+  "trading": 122,
+  "wanting": 456
+}

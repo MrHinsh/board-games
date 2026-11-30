@@ -1,0 +1,35 @@
+{
+  "id": 230251,
+  "name": "Mint Delivery",
+  "description": "Mint Delivery is a mint tin-sized, pick-up-and-deliver board game designed to be quick-to-play and easy-to-learn.\n\nIn the game, players take the role of a mint delivery truck driver, driving around the area taking orders for mints, then delivering them. Each player has two actions on their turn, such as moving, loading their truck, and upgrading the mints they are carrying.\n\nOnce enough orders have been fulfilled, the game ends. Whoever has fulfilled the highest value of orders will be deemed the employee of the month and win.\n\n",
+  "year": 2017,
+  "complexity": 1.6379,
+  "players": "1-5",
+  "bgg_rating": 6.15189,
+  "bayes_average": 5.81577,
+  "play_time": "15-30 min",
+  "min_age": 13,
+  "designer": "Justin Blaske",
+  "publisher": "Five24 Labs, Poketto, 17wanzy (Yihu BG), funbot, Lucky Duck Games, Maldito Games, Pixie Games, Raven Distribution",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/bVaQt6bySelGamGztEGnMQ__small/img/WlghGu6_EfKQRvqS6_fTRt9YCXs=/fit-in/200x150/filters:strip_icc()/pic3634430.png",
+  "image": "https://cf.geekdo-images.com/bVaQt6bySelGamGztEGnMQ__original/img/hVNm0XaTvqD9KdnaFQpdtgNx1n8=/0x0/filters:format(png)/pic3634430.png",
+  "categories": [
+    "Economic",
+    "Industry / Manufacturing"
+  ],
+  "mechanics": [
+    "Action Points",
+    "Contracts",
+    "Increase Value of Unchosen Resources",
+    "Pick-up and Deliver",
+    "Point to Point Movement"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 2586,
+  "owned": 8879,
+  "wishing": 287,
+  "trading": 368,
+  "wanting": 22
+}

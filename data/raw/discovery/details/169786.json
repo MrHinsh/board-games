@@ -1,0 +1,51 @@
+{
+  "id": 169786,
+  "name": "Scythe",
+  "description": "It is a time of unrest in 1920s Europa. The ashes from the first great war still darken the snow. The capitalistic city-state known simply as &ldquo;The Factory&rdquo;, which fueled the war with heavily armored mechs, has closed its doors, drawing the attention of several nearby countries.\n\nScythe is an engine-building game set in a 1920s era, alternate-history. It is a time of farming and war, broken hearts and rusted gears, innovation and valor. In Scythe, each player controls one of five factions of Eastern Europe, all of which are attempting to earn their fortunes and claim their stakes in the land around the mysterious Factory. Players conquer territory, enlist new recruits, reap resources, gain villagers, build structures, and activate monstrous mechs.\n\nEach player begins the game with different resources (power, coins, combat acumen, and popularity), a different starting location, and a hidden goal. Starting positions are specially calibrated to contribute to each faction&rsquo;s uniqueness and the asymmetrical nature of the game (each faction always starts in the same place). Scythe uses a streamlined action-selection mechanism (no rounds or phases) to keep gameplay moving at a brisk pace and reduce downtime between turns. While there is plenty of direct conflict for players who seek it, there is no player elimination.\n\nScythe gives players almost complete control over their fate. Other than each player&rsquo;s individual hidden objective card, the only elements of luck or variability are &ldquo;encounter&rdquo; cards that players will draw as they interact with the citizens of newly explored lands. Each encounter card provides the player with several options, allowing them to mitigate the luck of the draw through their selection. Combat is also driven by choices, not luck or randomness. Every part of Scythe has an aspect of engine-building to it. Players can upgrade actions to become more efficient, build structures that improve their position on the map, enlist new recruits to enhance character abilities, activate mechs to deter opponents from invading, and expand their borders to reap greater types and quantities of resources. These engine-building aspects create a sense of momentum and progress throughout the game. The order in which players improve their engines adds to the unique feel of each game, even if having played one faction multiple times.\n\n",
+  "year": 2016,
+  "complexity": 3.4507,
+  "players": "1-5",
+  "bgg_rating": 8.09111,
+  "bayes_average": 7.93536,
+  "play_time": "115 min",
+  "min_age": 14,
+  "designer": "Jamey Stegmaier",
+  "publisher": "Stonemaier Games, Albi, Angry Lion Games, Arclight Games, CrowD Games, Delta Vision Publishing, Feuerland Spiele, Fire on Board Jogos, Galápagos Jogos, Geekach LLC, Ghenos Games, Korea Boardgames, Ludofy Creative, Maldito Games, Matagot, Morning, PHALANX, Planeta Igor, Playfun Games, Surfin' Meeple China",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/7k_nOxpO9OGIjhLq2BUZdA__small/img/eQ69OEDdjYjfKg6q5Navee87skU=/fit-in/200x150/filters:strip_icc()/pic3163924.jpg",
+  "image": "https://cf.geekdo-images.com/7k_nOxpO9OGIjhLq2BUZdA__original/img/HlDb9F365w0tSP8uD1vf1pfniQE=/0x0/filters:format(jpeg)/pic3163924.jpg",
+  "categories": [
+    "Economic",
+    "Fighting",
+    "Science Fiction",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Card Play Conflict Resolution",
+    "Contracts",
+    "End Game Bonuses",
+    "Force Commitment",
+    "Grid Movement",
+    "Hexagon Grid",
+    "King of the Hill",
+    "Movement Points",
+    "Narrative Choice / Paragraph",
+    "Solo / Solitaire Game",
+    "Take That",
+    "Tech Trees / Tech Tracks",
+    "Variable Player Powers",
+    "Variable Set-up",
+    "Victory Points as a Resource",
+    "Zone of Control"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    226320
+  ],
+  "num_ratings": 95337,
+  "owned": 131442,
+  "wishing": 27130,
+  "trading": 1079,
+  "wanting": 1792
+}

@@ -1,0 +1,40 @@
+{
+  "id": 402676,
+  "name": "Cities",
+  "description": "You've been tasked by the city council to put together a plan to transform a whole neighborhood in the city. You have the opportunity to build new housing, office buildings, parks, and leisure areas near the waterfront. It is in your hands to make the city a better place.\n\nCities is a city-building game in which you draft the best projects and arrange them in your own playing area. With action and resource draft mechanisms, it will give you the opportunity to visit the cities of Sydney, Venice, New York, Barcelona, Rio de Janeiro, Lisbon, Mexico City, and Buenos Aires. Can you design the most magnificent neighborhood?\n\nThe game is played over eight rounds (or four rounds in a two-player game). Each round, players use their workers to collect 1 scoring card, 1 city tile, 1-2 feature tiles, and 2-4 building pieces. City tiles are made up of park spaces, water spaces, and building spaces. Building pieces are placed on building spaces of the same color to form buildings, which can be 1-4 stories high. Whenever a player fulfills an achievement, they place one of their discs on the achievement board. At the end of the game, players add up the points they have gained from all of their scoring cards and achievements.\n\n&mdash;description from the publisher\n\n",
+  "year": 2024,
+  "complexity": 1.9079,
+  "players": "2-4",
+  "bgg_rating": 7.26032,
+  "bayes_average": 6.68057,
+  "play_time": "45 min",
+  "min_age": 14,
+  "designer": "Steve Finn, Phil Walker-Harding",
+  "publisher": "Devir, 999 Games, Arclight Games, asmodee, GaGa Games, Game Harbor, IELLO, KOSMOS, MINDOK, Nasza Księgarnia, Vagabund",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/jJsq3gVshPzWL9MJnhmO_A__small/img/1a_eu28Vr0EZZkW5XoL_7YPwqHw=/fit-in/200x150/filters:strip_icc()/pic7977800.jpg",
+  "image": "https://cf.geekdo-images.com/jJsq3gVshPzWL9MJnhmO_A__original/img/axK1CrNKWxZgxJHOApHbV9H0qy4=/0x0/filters:format(jpeg)/pic7977800.jpg",
+  "categories": [
+    "City Building"
+  ],
+  "mechanics": [
+    "Closed Drafting",
+    "Contracts",
+    "Open Drafting",
+    "Pattern Building",
+    "Set Collection",
+    "Tile Placement",
+    "Turn Order: Claim Action",
+    "Variable Set-up",
+    "Worker Placement"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    457571
+  ],
+  "num_ratings": 5468,
+  "owned": 10104,
+  "wishing": 1660,
+  "trading": 141,
+  "wanting": 178
+}

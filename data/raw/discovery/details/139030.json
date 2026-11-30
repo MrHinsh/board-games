@@ -1,0 +1,37 @@
+{
+  "id": 139030,
+  "name": "Mascarade",
+  "description": "Who are you in Mascarade? Whoever you want to be... at least until someone else calls you out on it!\n\nEach character receives a face-down role card at the start of the game, and in a game with 4&ndash;5 players, some role cards are placed in the center of the table. On a turn, you take one of three actions:\n\n\n     Announce your character: Claim the power of a certain character and take the associated action. You don't have to have that character card in front of you to take this action, but if someone else says that they're that character and reveals the card to prove it, that player takes the action instead while you lose one coin to the tribunal.\n     Swap cards or not: Take another player's character card along with yours, place them under the table, shuffle them around a bit, then give one card back to the other player while keeping one for yourself. You (presumably) know whether you changed characters and can have some idea of who you are now, but that other player might be in the dark.\n     Secretly look at your character: Look at your character card to make sure of who you are.\n\n\nPlay continues until one player has collected 13 coins and wins &ndash; or until a player has lost all of their coins, in which case the player with the most coins wins.\n\nMascarade includes more character cards than the number of players, so not all characters will be used in each game. The rules suggest that you use certain characters in your first games, but once you know the game and its roles, you can try many other configurations.\n\n",
+  "year": 2013,
+  "complexity": 1.5296,
+  "players": "2-13",
+  "bgg_rating": 6.54924,
+  "bayes_average": 6.32532,
+  "play_time": "30 min",
+  "min_age": 10,
+  "designer": "Bruno Faidutti",
+  "publisher": "Repos Production, ADC Blackfire Entertainment, asmodee, Asterion Press, Buró, Hobby Japan, Jolly Thinkers, Swan Panasia Co., Ltd.",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/OS3ckk3rZbwFi8en1rjiGQ__small/img/p4r9ENijnNYPOB9L_i4ZkPCCACg=/fit-in/200x150/filters:strip_icc()/pic1762410.jpg",
+  "image": "https://cf.geekdo-images.com/OS3ckk3rZbwFi8en1rjiGQ__original/img/LhjLUWnk4Cy0ropDcLAA4A4V20w=/0x0/filters:format(jpeg)/pic1762410.jpg",
+  "categories": [
+    "Bluffing",
+    "Card Game",
+    "Medieval",
+    "Party Game"
+  ],
+  "mechanics": [
+    "Hidden Roles",
+    "Memory",
+    "Variable Player Powers"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    356907
+  ],
+  "num_ratings": 11422,
+  "owned": 18193,
+  "wishing": 1681,
+  "trading": 492,
+  "wanting": 148
+}

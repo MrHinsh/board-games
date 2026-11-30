@@ -1,0 +1,39 @@
+{
+  "id": 134253,
+  "name": "Hostage Negotiator",
+  "description": "In Hostage Negotiator, you play the part of a law enforcement agent responsible for negotiating the release of hostages taken by an unscrupulous figure hell-bent on having his or her demands met.\n\nEach turn in the game represents a conversation between you and the hostage taker. You'll play cards and roll dice to increase conversation points, decrease the threat level, and release hostages. Hostage Negotiator uses a unique \"hand-building\" mechanism that puts cards you purchase directly in your hand for next turn rather than leaving you wondering when the cards will show up like in deck-building games.\n\nIn Hostage Negotiator there are multiple paths to victory, but the hostage taker has other plans. Will you try to calm him and get him to surrender? Will you stall and bide your time before sending in the team for a major extraction? How many hostages will you save? These are many of the exciting decisions you will make in a game of Hostage Negotiator!\n\n",
+  "year": 2015,
+  "complexity": 2.0583,
+  "players": "1",
+  "bgg_rating": 6.77567,
+  "bayes_average": 6.38759,
+  "play_time": "15-30 min",
+  "min_age": 15,
+  "designer": "A. J. Porfirio",
+  "publisher": "Van Ryder Games, Arclight Games, Banana Games, Cosmic Games, Don't Panic Games, Frosted Games, Last Level",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/lsQCV11cBoOq9tms22z0gg__small/img/VjNey6lu7kTeXssXMGpNQuHU9c0=/fit-in/200x150/filters:strip_icc()/pic2043737.jpg",
+  "image": "https://cf.geekdo-images.com/lsQCV11cBoOq9tms22z0gg__original/img/zhFdPQPZjeOngfpnO9-DwaRK2S4=/0x0/filters:format(jpeg)/pic2043737.jpg",
+  "categories": [
+    "Card Game",
+    "Dice"
+  ],
+  "mechanics": [
+    "Critical Hits and Failures",
+    "Dice Rolling",
+    "Hand Management",
+    "Open Drafting",
+    "Solo / Solitaire Game",
+    "Stat Check Resolution"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    277659,
+    386835
+  ],
+  "num_ratings": 6325,
+  "owned": 11927,
+  "wishing": 1644,
+  "trading": 443,
+  "wanting": 176
+}

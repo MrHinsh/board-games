@@ -1,0 +1,51 @@
+<item type="rpgitem" id="52060">
+  <thumbnail />
+  <image />
+  <name type="primary" sortindex="1" value="Dead of Winter" />
+  <name type="alternate" sortindex="5" value="Die Toten des Winters" />
+  <link type="rpg" id="747" value="HârnMaster (1st Edition)" />
+  <description>Blurb from Columbia Games:
+
+A H&amp;acirc;rnic Murder Mystery
+
+A stormy day in early winter. Gusts of wind whip up the powdery snow cloaking Ternu Heath in a mantle of white. A lone group of travelers hurries to a remote Laranian abbey to escape the merciless weather. The powers of fate have chosen them to become involved with a series of violent murders at the abbey.
+
+Chendy is an abbey of the Laranian Order of Hyvrik, held from the Bishop of Ternula. Someone is killing clerics of the abbey. But why isn't there a corpse to be found after each murder? Are there in fact really any murders, or is someone playing a devious game? Why are the other noble guests of the abbey so chilly and remote? Has the time of the final battle between Larani, the shining guardian of Dolithor, and Agrik, the Lord of the Four Horsemen finally come, fulfilling an ancient dark prophecy?
+
+In an atmosphere of fear, mistrust, political intrigue, and religious hysteria, the characters must discover the answers to these questions if they hope to survive. Dead of Winter contains detailed descriptions of a Laranian abbey and village situated on the southern edge of the Ternu Heath in Kanday. The complicated political situation in Kanday and the kingdom's difficult relations with its neighbors impact the plot. Gamemasters will find this module a valuable aid when designing further adventures in western H&amp;acirc;rn.
+
+</description>
+  <yearpublished value="1993" />
+  <link type="rpggenre" id="178" value="Crime (Mystery / Detective / Noir)" />
+  <link type="rpggenre" id="961" value="Fantasy" />
+  <link type="rpgsetting" id="357" value="Hârn" />
+  <seriescode value="" />
+  <link type="rpgcategory" id="2084" value="Scenario / Adventure / Module" />
+  <link type="rpgmechanic" id="2090" value="Dice (Percentile)" />
+  <link type="rpgmechanic" id="2094" value="Skill Based (buy or gain skills)" />
+  <link type="rpgpublisher" id="49" value="Columbia Games" />
+  <link type="rpgpublisher" id="10296" value="Mania Productions" />
+  <link type="rpgdesigner" id="21682" value="Frank Bohnsack" />
+  <link type="rpgdesigner" id="21693" value="Oliver Kapp" />
+  <link type="rpgartist" id="3414" value="Eric Hotz" />
+  <link type="rpgproducer" id="3" value="(Uncredited)" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="8" />
+      <average value="7.5" />
+      <bayesaverage value="5.95185" />
+      <ranks>
+        <rank type="subtype" id="16" name="rpgitem" friendlyname="RPG Item Rank" value="3854" bayesaverage="5.95185" />
+      </ranks>
+      <stddev value="0.707107" />
+      <median value="0" />
+      <owned value="45" />
+      <trading value="1" />
+      <wanting value="0" />
+      <wishing value="1" />
+      <numcomments value="2" />
+      <numweights value="0" />
+      <averageweight value="0" />
+    </ratings>
+  </statistics>
+</item>

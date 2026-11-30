@@ -1,0 +1,123 @@
+<item type="boardgame" id="256570">
+  <thumbnail>https://cf.geekdo-images.com/fbpFsvwOHlm35p215DXMMg__small/img/Uv71KmElItbtpXW0Pw4VKwYwtDY=/fit-in/200x150/filters:strip_icc()/pic7415514.jpg</thumbnail>
+  <image>https://cf.geekdo-images.com/fbpFsvwOHlm35p215DXMMg__original/img/vssfilc2Za5P83J9xulHw6I53rU=/0x0/filters:format(jpeg)/pic7415514.jpg</image>
+  <name type="primary" sortindex="1" value="Crown of Emara" />
+  <name type="alternate" sortindex="4" value="La Couronne d'Emara" />
+  <name type="alternate" sortindex="1" value="エマラの王冠" />
+  <name type="alternate" sortindex="1" value="艾玛拉王冠" />
+  <name type="alternate" sortindex="1" value="艾玛拉皇冠" />
+  <description>Good times in the tiny kingdom of Emara: During the reign of King Thedorius the Wise, wars, uprisings, and other inconveniences became a thing of the past. Thedorius always cared more for the well-being of his subjects than for power or riches. Therefore, only the nobleman who is able to care for Emara's citizens as well as Thedorius himself did shall become Thedorius' successor and wear the Crown of Emara.
+
+To test the skills of all aspirants, Thedorius and his counselors issue a challenge of practical use: Whoever can persuade the majority of the newly arrived citizens in the capital to support their claim shall become the future king of Emara. To achieve this, players have to cater to the citizens' needs and &amp;mdash; most importantly &amp;mdash; offer proper housing for everyone. This means that promoting the building activities in town will be one of the major tasks of the candidates.
+
+Crown of Emara skillfully combines card actions with worker movement actions, allowing players to plan their turns carefully during their downtime. The two counselors available to every player move in two separate roundabouts, requiring players to optimize every move. Additionally, two scoring tracks lead to a multidimensional playstyle as only the lower score counts towards victory and thus both tracks have to be advanced equally.
+
+</description>
+  <yearpublished value="2018" />
+  <minplayers value="1" />
+  <maxplayers value="4" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="100">
+    <results numplayers="1">
+      <result value="Best" numvotes="5" />
+      <result value="Recommended" numvotes="46" />
+      <result value="Not Recommended" numvotes="10" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="18" />
+      <result value="Recommended" numvotes="42" />
+      <result value="Not Recommended" numvotes="6" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="49" />
+      <result value="Recommended" numvotes="20" />
+      <result value="Not Recommended" numvotes="0" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="18" />
+      <result value="Recommended" numvotes="37" />
+      <result value="Not Recommended" numvotes="6" />
+    </results>
+    <results numplayers="4+">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="0" />
+      <result value="Not Recommended" numvotes="26" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 3 players" />
+    <result name="recommmendedwith" value="Recommended with 1–4 players" />
+  </poll-summary>
+  <playingtime value="75" />
+  <minplaytime value="45" />
+  <maxplaytime value="75" />
+  <minage value="12" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="15">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="0" />
+      <result value="5" numvotes="0" />
+      <result value="6" numvotes="0" />
+      <result value="8" numvotes="0" />
+      <result value="10" numvotes="2" />
+      <result value="12" numvotes="11" />
+      <result value="14" numvotes="1" />
+      <result value="16" numvotes="1" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="11">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="5" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="5" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="1" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="0" />
+      <result level="5" value="Unplayable in another language" numvotes="0" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1021" value="Economic" />
+  <link type="boardgamecategory" id="1035" value="Medieval" />
+  <link type="boardgamemechanic" id="2689" value="Action Queue" />
+  <link type="boardgamemechanic" id="2912" value="Contracts" />
+  <link type="boardgamemechanic" id="2850" value="Events" />
+  <link type="boardgamemechanic" id="2040" value="Hand Management" />
+  <link type="boardgamemechanic" id="2889" value="Highest-Lowest Scoring" />
+  <link type="boardgamemechanic" id="2011" value="Modular Board" />
+  <link type="boardgamemechanic" id="2813" value="Rondel" />
+  <link type="boardgamemechanic" id="2819" value="Solo / Solitaire Game" />
+  <link type="boardgamemechanic" id="2082" value="Worker Placement" />
+  <link type="boardgamefamily" id="68769" value="Components: Wooden pieces &amp; boards" />
+  <link type="boardgamefamily" id="59705" value="Misc: LongPack Games" />
+  <link type="boardgamefamily" id="5666" value="Players: Games with Solitaire Rules" />
+  <link type="boardgameexpansion" id="264593" value="Crown of Emara: Promo Cards" />
+  <link type="boardgameexpansion" id="293240" value="Super Power" />
+  <link type="boardgamedesigner" id="11692" value="Benjamin Schwer" />
+  <link type="boardgameartist" id="12484" value="Dennis Lohausen" />
+  <link type="boardgamepublisher" id="39" value="Pegasus Spiele" />
+  <link type="boardgamepublisher" id="267" value="999 Games" />
+  <link type="boardgamepublisher" id="24883" value="Ediciones MasQueOca" />
+  <link type="boardgamepublisher" id="1391" value="Hobby Japan" />
+  <link type="boardgamepublisher" id="5400" value="Matagot" />
+  <link type="boardgamepublisher" id="34744" value="Playfun Games" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="4283" />
+      <average value="7.34259" />
+      <bayesaverage value="6.66854" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="985" bayesaverage="6.66854" />
+        <rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="557" bayesaverage="6.80981" />
+      </ranks>
+      <stddev value="1.11048" />
+      <median value="0" />
+      <owned value="6324" />
+      <trading value="187" />
+      <wanting value="201" />
+      <wishing value="1108" />
+      <numcomments value="828" />
+      <numweights value="192" />
+      <averageweight value="3.0417" />
+    </ratings>
+  </statistics>
+</item>

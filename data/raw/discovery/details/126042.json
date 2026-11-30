@@ -1,0 +1,44 @@
+{
+  "id": 126042,
+  "name": "Nations",
+  "description": "From the humble beginnings of civilization through the historical ages of progress, mankind has lived, fought, and built together in nations. Great nations protect and provide for their own, while fighting and competing against both other nations and nature itself. Nations must provide food and stability as the population increases. They must build a productive economy. And all the while, they must amaze the world with their great achievements to build up their heritage as the greatest nations in the history of mankind!\n\nNations is an intense historical board game for 1&ndash;5 players that takes 40 minutes per player to play. Players control the fate of nations from their humble start in prehistoric times until the beginning of World War I. The nations constantly compete against each other and must balance immediate needs, long-term growth, threats, and opportunities.\n\nGameplay introduction\n\nPlayers choose a Nation and a difficulty to play at, similar to the Civilization computer games series. After the growth phase, 2 historical events are revealed, which the players will compete for during the round. Then players take a single small action each, in player order, as many times as they wish until all have passed. Actions are:\n\n\n     Buy a card\n     Deploy a worker\n     Hire an architect for a wonder\n     Special action provided by a card\n\n\nPlayers each have individual boards that represent their Nation. There are many ways that players affect, compete, and indirectly interact with other players. But there is no map, no units to move around, and no direct attacks on other players.\n\nWhen all have passed, there is production, new player order is determined (every position is competed for), the historical events happen, and if this is the last round of an age, the books are scored. At the start of a new round, most old cards are removed and new ones are put on the display.\n\nVictory points are gained and lost during the game, and also awarded at the end of the game. The player with the most victory points is the winner.\n\nSee 'More information' below for link to rules, etc.\n\n",
+  "year": 2013,
+  "complexity": 3.5405,
+  "players": "1-5",
+  "bgg_rating": 7.58734,
+  "bayes_average": 7.23435,
+  "play_time": "40-200 min",
+  "min_age": 14,
+  "designer": "Rustan Håkansson, Nina Håkansson, Einar Rosén, Robert Rosén",
+  "publisher": "Lautapelit.fi, asmodee, Asterion Press, Rebel Sp. z o.o., Ystari Games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/-hn7gA50ci0n7j9u_-jHhA__small/img/rJqh_lHJ45NZHtxC5uq8xH2_Hzk=/fit-in/200x150/filters:strip_icc()/pic1591406.png",
+  "image": "https://cf.geekdo-images.com/-hn7gA50ci0n7j9u_-jHhA__original/img/1RkLWWHzepOqacKarc1176UofVs=/0x0/filters:format(png)/pic1591406.png",
+  "categories": [
+    "Card Game",
+    "Civilization",
+    "Economic"
+  ],
+  "mechanics": [
+    "Contracts",
+    "End Game Bonuses",
+    "Events",
+    "Hidden Victory Points",
+    "Income",
+    "Open Drafting",
+    "Tags",
+    "Turn Order: Stat-Based",
+    "Variable Player Powers",
+    "Variable Set-up",
+    "Worker Placement"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    157809
+  ],
+  "num_ratings": 12743,
+  "owned": 13274,
+  "wishing": 3485,
+  "trading": 355,
+  "wanting": 576
+}

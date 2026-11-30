@@ -1,0 +1,129 @@
+<item type="boardgame" id="115105">
+  <thumbnail>https://cf.geekdo-images.com/5QfP5LB0AJWBQGVrdl-wXw__small/img/clDMoG_kDfkMtTKHkppD8Tuy2B0=/fit-in/200x150/filters:strip_icc()/pic1178777.jpg</thumbnail>
+  <image>https://cf.geekdo-images.com/5QfP5LB0AJWBQGVrdl-wXw__original/img/XeIy3Oj2N8Rts0gW3ipPcCBtkbE=/0x0/filters:format(jpeg)/pic1178777.jpg</image>
+  <name type="primary" sortindex="1" value="Kittens in a Blender" />
+  <description>From the Designers:
+You are twisted.  I can&amp;rsquo;t believe you actually want to put these adorable kittens in a blender! I guess that&amp;rsquo;s none of my business. Maybe you&amp;rsquo;re more of a dog person. Sure, kittens are curious by nature, but when they get in a kitchen full of dangerous appliances, it is up to you to save them.
+
+This fast-paced card game has players working to save all of their own kittens before the unthinkable happens. But sometimes the only way to save your precious litter of kittens is to let those curious little cats learn the lesson of why you should never play in a Blender!
+
+According to the box: A portion of the proceeds will be donated to a no kill cat shelter.
+
+Objective:
+Save your kittens and send your opponents' kittens to The Blender.
+
+Setup &amp; Play:
+Put the game box top on the table, open-side up and place the oversized Blender card inside, face-up: that's The Blender. Place the oversized Box card face up in the base of the box: that's The Box. Leave a little space between The Blender and The Box: that's The Counter.  Assign each player a Kitten color (red, green, blue or yellow), shuffle the deck, deal each player 6 cards and it's time to start saving adventurous kittens.
+
+On each turn, players play two cards and then draw back up to 6. Kitten cards may be played into The Blender, The Counter or The Box.  All other cards are played face up in front of the player so that all players can see which cards have been played.
+
+Players can play Kitties on the Move to move kittens to or from The Blender, The Counter or The Box; the number on the card specifies the number of kittens that can each be moved 1 space. Playing a Blend card will destroy the kittens currently in The Blender, save the kittens in The Box, and move the kittens on The Counter into The Blender unless countered by another player's Blend "Pulse" card.
+
+Players can move kittens around with other cards as well. Kittens in the Blender moves all of the kittens on The Counter or in The Box to The Blender. With These Cats in the Blender a player can move all cats of a chosen color from The Counter and The Box to The Blender. Kittens in the Box moves all kittens in The Blender or on The Counter to The Box, while Cats on the Counter moves all the kittens in The Blender or The Box to The Counter.
+
+Total chaos reigns when the Dog's in the Kitchen as each player gives her hand to the player in the direction indicated on the card.
+
+The game ends when all 16 of the Blend cards have been played. Saved kittens are worth 2 points each, blended kitties cost 1 point each. Highest score wins.
+
+Contents: 1 oversized Blender card, 1 oversized Box card, 110 playing cards (64 Kittens: 16 in each of 4 colors - red, green, blue and yellow; 18 Kitties on the Move: 6 of each number; 16 Blends: 8 Regular Blend &amp; 8 Blend Black; 4 Dogs in the Kitchen: 2 left &amp; 2 right; 2 Kittens in the Blender; 2 Your Cats in the Blender; 2 Cats on the Counter; 2 Kittens in the Box), rules.
+
+</description>
+  <yearpublished value="2011" />
+  <minplayers value="2" />
+  <maxplayers value="4" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="17">
+    <results numplayers="1">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="0" />
+      <result value="Not Recommended" numvotes="15" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="10" />
+      <result value="Not Recommended" numvotes="4" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="3" />
+      <result value="Recommended" numvotes="11" />
+      <result value="Not Recommended" numvotes="1" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="15" />
+      <result value="Recommended" numvotes="2" />
+      <result value="Not Recommended" numvotes="0" />
+    </results>
+    <results numplayers="4+">
+      <result value="Best" numvotes="1" />
+      <result value="Recommended" numvotes="1" />
+      <result value="Not Recommended" numvotes="8" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 4 players" />
+    <result name="recommmendedwith" value="Recommended with 2–4 players" />
+  </poll-summary>
+  <playingtime value="40" />
+  <minplaytime value="20" />
+  <maxplaytime value="40" />
+  <minage value="8" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="7">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="1" />
+      <result value="5" numvotes="0" />
+      <result value="6" numvotes="2" />
+      <result value="8" numvotes="4" />
+      <result value="10" numvotes="0" />
+      <result value="12" numvotes="0" />
+      <result value="14" numvotes="0" />
+      <result value="16" numvotes="0" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="4">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="0" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="4" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="0" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="0" />
+      <result level="5" value="Unplayable in another language" numvotes="0" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1089" value="Animals" />
+  <link type="boardgamecategory" id="1002" value="Card Game" />
+  <link type="boardgamecategory" id="1079" value="Humor" />
+  <link type="boardgamemechanic" id="2040" value="Hand Management" />
+  <link type="boardgamemechanic" id="2003" value="Rock-Paper-Scissors" />
+  <link type="boardgamefamily" id="7334" value="Animals: Cats" />
+  <link type="boardgameexpansion" id="178039" value="Kittens in a Blender: Extra Box Promo Card" />
+  <link type="boardgameexpansion" id="177567" value="More Kittens in a Blender" />
+  <link type="boardgamecompilation" id="336497" value="Kittens in a Blender: Deluxe Edition" />
+  <link type="boardgamedesigner" id="12963" value="Brent Knudson" />
+  <link type="boardgamedesigner" id="12962" value="Brian Knudson" />
+  <link type="boardgameartist" id="82563" value="Anne-Julie Painchaud" />
+  <link type="boardgamepublisher" id="12818" value="Closet Nerd Games" />
+  <link type="boardgamepublisher" id="23015" value="Redshift Games" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="2338" />
+      <average value="5.63145" />
+      <bayesaverage value="5.5163" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="21350" bayesaverage="5.5163" />
+        <rank type="family" id="5498" name="partygames" friendlyname="Party Game Rank" value="887" bayesaverage="5.44316" />
+        <rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="3410" bayesaverage="5.49449" />
+      </ranks>
+      <stddev value="1.64828" />
+      <median value="0" />
+      <owned value="5797" />
+      <trading value="156" />
+      <wanting value="19" />
+      <wishing value="150" />
+      <numcomments value="560" />
+      <numweights value="80" />
+      <averageweight value="1.1375" />
+    </ratings>
+  </statistics>
+</item>

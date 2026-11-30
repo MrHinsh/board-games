@@ -1,0 +1,37 @@
+{
+  "id": 254632,
+  "name": "Hyperspace",
+  "description": "Hyperspace is a fast-moving asymmetric strategy game about interstellar expansion. In it, you take the part of an interstellar civilization competing to control a newly-discovered star cluster! Construct your empire, fight for resources, and research technology. Each alien species has its own unique flaws and advantages, and victory lies in recognizing this. It takes place in a star cluster built up of individual pieces that changes every time you play.\n\nThe base game has four different alien civs from which to choose, but various expansions and add-ons increase this to 25 total alien Civs (one of which is secret, to be revealed during the Kickstarter campaign). The game does not have any sort of upkeep or victory phase. Instead, when it is a player's turn, they perform three actions, then play passes to the next player. This continues around and around until the game ends, by accumulation of victory points. Most actions cost metal or atomic resources, and include moving, building, research, combat, salvage, production, and so forth.\n\nDriving the strategy are a player's need to advance along the victory tracks. These permit players to score points by advancing along Probe, Research, Industry, and Battle tracks (representing exploration, experimentation, expansion, and extermination).\n\n",
+  "year": 2025,
+  "complexity": 3.25,
+  "players": "2-6",
+  "bgg_rating": 5.76588,
+  "bayes_average": 5.5128,
+  "play_time": "30-150 min",
+  "min_age": 14,
+  "designer": "Sandy Petersen",
+  "publisher": "Petersen Games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/w6v348SDw8b-KAp2iJ3LTg__small/img/BEzhc-ejUafvanS1Zi55N1oE2Oo=/fit-in/200x150/filters:strip_icc()/pic4534625.png",
+  "image": "https://cf.geekdo-images.com/w6v348SDw8b-KAp2iJ3LTg__original/img/OVz9hGWZfIU--2P6193RnAddWDI=/0x0/filters:format(png)/pic4534625.png",
+  "categories": [
+    "Civilization",
+    "Fighting",
+    "Science Fiction",
+    "Space Exploration",
+    "Wargame"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Dice Rolling",
+    "Modular Board",
+    "Variable Player Powers"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 170,
+  "owned": 305,
+  "wishing": 248,
+  "trading": 12,
+  "wanting": 21
+}

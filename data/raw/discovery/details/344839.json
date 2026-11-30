@@ -1,0 +1,37 @@
+{
+  "id": 344839,
+  "name": "Dog Lover",
+  "description": "In Dog Lover, you fetch cards, collect bones, and gather food for your lovable dogs. You rescue them from the shelter, train them on new tricks, and cherish their unique traits. The player who takes care of their beloved dogs best will score the most victory points and win!\n\nIn more detail, you start the game with a random dog card &mdash; which come in small, medium, and big sizes &mdash; as well as a random \"special trick\" card. Shuffle the game cards, then lay out the top nine cards in a 3x3 grid. Next to that, lay out three dog trick cards in an adjacent column and three rescued dogs in another column. The player farthest from the start player places the watch dog token next to one of the rows or columns, then the game is ready to play.\n\nOn a turn, choose one of your trick cards, rotating it as you desire, then collect cards from the 3x3 grid that match the pattern on the trick card, e.g., common polyomino shapes. You can take at most one card in the row or column under the protection of the watch dog. You can play and tuck cards both before and after you collect cards from the grid. What do you do with what you collect?\n\n\n    Dog cards sit in front of you immediately. Good boy!\n    Food cards are exchanged for one of the four types of food.\n    Adoption cards go in your hand, and you can exchange two for a rescued dog, which comes with a special power or endgame bonus.\n    Favorite Things cards are dog toys that are more valuable when you collect them in sets.\n    Training cards can be tucked under a dog for bonus points, or you can exchange several of them to gain a new trick, which gives you more card-grabbing options each turn.\n    Walk cards are worth bonus points when tucked under a dog.\n    Bone cards give you a bonus for fed dogs if you collect enough of them.\n    Trait cards give an ongoing power and an endgame bonus, but you must attach it to a dog the turn you claim it; otherwise, you must usually discard multiple cards.\n\n\nWhen the \"End Game\" card appears in the deck, you complete the round so that each player has the same number of turns, then you tally points. Each dog has a food requirement. If you meet that requirement, the dog and all its traits and tucked cards will be worth points. However, if you don't give the dog the right type and amount of food, you score -2 points for that dog and ignore all tucked cards that would otherwise give you points (Don't let your dogs go hungry!). The player who scores the most points is the ultimate dog lover!\n\n",
+  "year": 2021,
+  "complexity": 1.8485,
+  "players": "2-4",
+  "bgg_rating": 6.69687,
+  "bayes_average": 5.95272,
+  "play_time": "30 min",
+  "min_age": 10,
+  "designer": "David Short",
+  "publisher": "Alderac Entertainment Group, CMON Global Limited, FoxGames, MINDOK, MYBG Co., Ltd., Primigenio, Reflexshop",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/k5vsit8aU1_PnrqTwum2YQ__small/img/Cxs0YbafjQeBS3Kqgf6CtOUPxu8=/fit-in/200x150/filters:strip_icc()/pic6503210.jpg",
+  "image": "https://cf.geekdo-images.com/k5vsit8aU1_PnrqTwum2YQ__original/img/wqanoy5VSZg4kEjXs_5tfXEyybk=/0x0/filters:format(jpeg)/pic6503210.jpg",
+  "categories": [
+    "Animals",
+    "Card Game"
+  ],
+  "mechanics": [
+    "Multi-Use Cards",
+    "Open Drafting",
+    "Set Collection",
+    "Square Grid",
+    "Variable Player Powers"
+  ],
+  "reimplements": [
+    228504
+  ],
+  "reimplemented_by": [],
+  "num_ratings": 1555,
+  "owned": 2992,
+  "wishing": 513,
+  "trading": 70,
+  "wanting": 51
+}

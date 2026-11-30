@@ -1,0 +1,34 @@
+{
+  "id": 267401,
+  "name": "Lawyer Up",
+  "description": "In Lawyer Up, a two-player asymmetrical card game, players take on the roles of attorneys facing off against each other in a courtroom case. One player takes on the role of the prosecution and the other takes on the role of defense. Each case has its own unique mechanisms and story from Murder to Racketeering.\n\nLawyer Up is a game of arguments, influence and strategies.  Players start with Discovery, where they will go through all the evidence of the case and draft what they think is important for them to win.  Then Players will take turns calling and questioning witnesses - building arguments by chaining together cards with the same symbols and earning influence.  Attorneys then spend their influence to sway the biases of the jury to their side of the argument.\n\n&mdash;description from the designer\n\n",
+  "year": 2021,
+  "complexity": 2.6486,
+  "players": "1-2",
+  "bgg_rating": 6.76035,
+  "bayes_average": 6.03011,
+  "play_time": "60-75 min",
+  "min_age": 13,
+  "designer": "Samuel Bailey, Mike Gnade",
+  "publisher": "Rock Manor Games, Boom Boom Games, Fox in the Box, Giant Roc, Giochix.it, Korea Boardgames, Treetato Studio",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/Lr4bMrGPY2pAY1CoZDg8tQ__small/img/KkSbw4VnYc5zC3-LNLsnXQSZv-w=/fit-in/200x150/filters:strip_icc()/pic5196611.png",
+  "image": "https://cf.geekdo-images.com/Lr4bMrGPY2pAY1CoZDg8tQ__original/img/Tn8gk761selP14fxTOiQGOXLWOg=/0x0/filters:format(png)/pic5196611.png",
+  "categories": [
+    "Card Game"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Open Drafting",
+    "Pattern Building",
+    "Set Collection",
+    "Tug of War"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 1795,
+  "owned": 4539,
+  "wishing": 987,
+  "trading": 183,
+  "wanting": 105
+}

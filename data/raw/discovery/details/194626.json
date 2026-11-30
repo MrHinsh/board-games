@@ -1,0 +1,35 @@
+{
+  "id": 194626,
+  "name": "Happy Salmon",
+  "description": "Happy Salmon is a simple, ultra-fast, very silly card game.\n\nThere are no turns. Players call out the action shown on their cards as fast as they can. When two players have a match, they celebrate by performing the action. Actions include the classic \"High 5\", the unifying \"Pound It\", the frantic \"Switcheroo\", and the delightful and bizarre \"Happy Salmon\".\n\nEach time a player celebrates a match, they quickly discard a card. The first person to get rid of all their cards wins.\n\n",
+  "year": 2016,
+  "complexity": 1.0563,
+  "players": "3-8",
+  "bgg_rating": 6.63387,
+  "bayes_average": 6.31735,
+  "play_time": "2 min",
+  "min_age": 6,
+  "designer": "Ken Gruhl, Quentin Weir, Matthew Inman, Elan Lee",
+  "publisher": "Exploding Kittens, North Star Games, LLC, 999 Games, Albi, asmodee, DV Games, Galápagos Jogos, GP Games, IELLO, Korea Boardgames, KOSMOS, Magellan, MEBO Games, Mercurio, Reflexshop, Rozum, Top Toys",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/qiPO300rG73UqxJvpUe3og__small/img/jo26IkaY-DSx4MhfRQ7lDHCPtbo=/fit-in/200x150/filters:strip_icc()/pic7354069.jpg",
+  "image": "https://cf.geekdo-images.com/qiPO300rG73UqxJvpUe3og__original/img/r-ZepVlPDZRwmxcWJgLA4GpaXfY=/0x0/filters:format(jpeg)/pic7354069.jpg",
+  "categories": [
+    "Animals",
+    "Children's Game",
+    "Party Game",
+    "Real-time"
+  ],
+  "mechanics": [
+    "Real-Time"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    411347
+  ],
+  "num_ratings": 7231,
+  "owned": 18002,
+  "wishing": 986,
+  "trading": 231,
+  "wanting": 74
+}

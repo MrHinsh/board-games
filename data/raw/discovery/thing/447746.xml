@@ -1,0 +1,135 @@
+<item type="boardgame" id="447746">
+  <thumbnail>https://cf.geekdo-images.com/t6Z7dmUF2ER_2eLSIS0xCQ__small/img/IKCR9kVuGWyGfNAvtUG_PadoRaY=/fit-in/200x150/filters:strip_icc()/pic8922291.jpg</thumbnail>
+  <image>https://cf.geekdo-images.com/t6Z7dmUF2ER_2eLSIS0xCQ__original/img/iEFJqEGqqCA7optiQzbR55YFZVY=/0x0/filters:format(jpeg)/pic8922291.jpg</image>
+  <name type="primary" sortindex="1" value="Tianxia" />
+  <name type="alternate" sortindex="1" value="天下" />
+  <description>The Warring States period was a pivotal era in Chinese history, marked by constant warfare, significant bureaucratic and military reforms, and the consolidation of power among rival states. The game is set around 260 BCE, a time when the seven warring kingdoms were locked in fierce conflict, both against each other as well as against nomadic groups like the Xiongnu, who posed a threat from the north. Although sections of the Great Wall of China had been constructed as early as the 8th century BCE, the later years of the Warring States period saw a surge in defensive building projects. Before Qin ultimately unified the kingdoms, extensive fortifications, watchtowers, and new sections of the wall were erected to bolster defenses.
+
+In Tianxia, players take the role of leaders of noble families who want to earn prestige, as well as favors from the powerful rulers that govern the seven Warring Kingdoms.
+
+The game lasts four rounds in which you install Governors in the regions and bolster the power of rival ruling houses, thus gaining their favor. You also sell goods to merchant ships that sail the Chinese shores to gain wealth and other benefits. Nevertheless, you must not forget about the nomadic warriors who pose a constant threat on the northern borders of the seven kingdoms. Thus, you must train soldiers and build walls and towers to weaken the invaders and protect your interests, earning prestige in the process.
+
+Each round, the nomads advance toward the borders of the seven kingdoms and gather even larger numbers. When they reach the border, a battle takes place that affects all players.
+
+At the end of the game, the player who was the best governor, politician, merchant, and protector wins.
+
+&amp;mdash;description from the publisher
+
+</description>
+  <yearpublished value="2025" />
+  <minplayers value="1" />
+  <maxplayers value="4" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="47">
+    <results numplayers="1">
+      <result value="Best" numvotes="5" />
+      <result value="Recommended" numvotes="13" />
+      <result value="Not Recommended" numvotes="6" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="3" />
+      <result value="Recommended" numvotes="13" />
+      <result value="Not Recommended" numvotes="20" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="26" />
+      <result value="Recommended" numvotes="6" />
+      <result value="Not Recommended" numvotes="1" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="7" />
+      <result value="Recommended" numvotes="20" />
+      <result value="Not Recommended" numvotes="6" />
+    </results>
+    <results numplayers="4+">
+      <result value="Best" numvotes="1" />
+      <result value="Recommended" numvotes="0" />
+      <result value="Not Recommended" numvotes="9" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 3 players" />
+    <result name="recommmendedwith" value="Recommended with 1, 3–4 players" />
+  </poll-summary>
+  <playingtime value="120" />
+  <minplaytime value="60" />
+  <maxplaytime value="120" />
+  <minage value="14" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="0">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="0" />
+      <result value="5" numvotes="0" />
+      <result value="6" numvotes="0" />
+      <result value="8" numvotes="0" />
+      <result value="10" numvotes="0" />
+      <result value="12" numvotes="0" />
+      <result value="14" numvotes="0" />
+      <result value="16" numvotes="0" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="3">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="3" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="0" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="0" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="0" />
+      <result level="5" value="Unplayable in another language" numvotes="0" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1050" value="Ancient" />
+  <link type="boardgamecategory" id="1021" value="Economic" />
+  <link type="boardgamemechanic" id="2912" value="Contracts" />
+  <link type="boardgamemechanic" id="2875" value="End Game Bonuses" />
+  <link type="boardgamemechanic" id="2902" value="Income" />
+  <link type="boardgamemechanic" id="3099" value="Multi-Use Cards" />
+  <link type="boardgamemechanic" id="2004" value="Set Collection" />
+  <link type="boardgamemechanic" id="2819" value="Solo / Solitaire Game" />
+  <link type="boardgamemechanic" id="2830" value="Turn Order: Pass Order" />
+  <link type="boardgamemechanic" id="2015" value="Variable Player Powers" />
+  <link type="boardgamemechanic" id="2897" value="Variable Set-up" />
+  <link type="boardgamemechanic" id="2082" value="Worker Placement" />
+  <link type="boardgamefamily" id="77013" value="Constructions: The Great Wall (China)" />
+  <link type="boardgamefamily" id="11518" value="Country: China" />
+  <link type="boardgamefamily" id="70948" value="Digital Implementations: Tabletopia" />
+  <link type="boardgamefamily" id="59705" value="Misc: LongPack Games" />
+  <link type="boardgamefamily" id="111632" value="Series: T games (Daniele Tascini)" />
+  <link type="boardgameexpansion" id="452837" value="Tianxia: 5th Player board" />
+  <link type="boardgameexpansion" id="448736" value="Tianxia: New Buildings Mini-Expansion" />
+  <link type="boardgameexpansion" id="448737" value="Tianxia: New Ships Promo" />
+  <link type="boardgameexpansion" id="456791" value="Tianxia: New Starting Buildings Promo" />
+  <link type="boardgameexpansion" id="453722" value="Tianxia: Shipping Bonus Promo" />
+  <link type="boardgameexpansion" id="465739" value="Tianxia: Silk Road" />
+  <link type="boardgameexpansion" id="477088" value="Tianxia: Silk Road – Oasis Promo" />
+  <link type="boardgameaccessory" id="459775" value="Tianxia: Metal Coins" />
+  <link type="boardgamedesigner" id="169332" value="Antonio Petrelli" />
+  <link type="boardgamedesigner" id="59986" value="Daniele Tascini" />
+  <link type="boardgameartist" id="170772" value="Fernando Abravanel" />
+  <link type="boardgamepublisher" id="26630" value="Board&amp;Dice" />
+  <link type="boardgamepublisher" id="21608" value="CMON Global Limited" />
+  <link type="boardgamepublisher" id="4785" value="Ghenos Games" />
+  <link type="boardgamepublisher" id="42147" value="Giant Roc" />
+  <link type="boardgamepublisher" id="44349" value="Mosaico Jogos" />
+  <link type="boardgamepublisher" id="30034" value="Pixie Games" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="762" />
+      <average value="7.45654" />
+      <bayesaverage value="5.94617" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="3587" bayesaverage="5.94617" />
+      </ranks>
+      <stddev value="1.33841" />
+      <median value="0" />
+      <owned value="1723" />
+      <trading value="25" />
+      <wanting value="108" />
+      <wishing value="736" />
+      <numcomments value="157" />
+      <numweights value="48" />
+      <averageweight value="3.4375" />
+    </ratings>
+  </statistics>
+</item>

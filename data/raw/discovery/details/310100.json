@@ -1,0 +1,49 @@
+{
+  "id": 310100,
+  "name": "Nemesis: Lockdown",
+  "description": "Nemesis Lockdown is the first stand alone expansion to Nemesis. During the game, players will be taken to a totally new location - a secret base on Mars, represented by a multi level board. Lockdown will retain the highly cinematic, semi-co-op experience of the original game, while introducing a lot of new, fresh mechanics.\n\nDuring the tense gameplay, you and your fellow players will gather items, explore different rooms and use your actions, craft, run, and fight other species. At the same time, every player will try to complete their secret objective, that will grant them victory... Sometimes at the expense of others.\n\nSome of the new mechanics are: \n\n     Multi-level base with stairs and elevators \n     Advanced computer actions\n     CSS hatch system \n     Power and light on different levels \n     Contingency procedure \n     New characters and alien race\n\n\n",
+  "year": 2022,
+  "complexity": 3.9117,
+  "players": "1-5",
+  "bgg_rating": 8.22362,
+  "bayes_average": 7.51649,
+  "play_time": "90-180 min",
+  "min_age": 12,
+  "designer": "Adam Kwapiński",
+  "publisher": "Awaken Realms, Cranio Creations, Delta Vision Publishing, Funforge, Korea Boardgames, MINDOK, Rebel Sp. z o.o., Rebel Studio",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/NEbmFFGhKwegIryUArgw6w__small/img/hXvYab51gUQLL05r7sVFEjLZAYI=/fit-in/200x150/filters:strip_icc()/pic7110034.jpg",
+  "image": "https://cf.geekdo-images.com/NEbmFFGhKwegIryUArgw6w__original/img/YCDNmHN9DiyAnjSvFRen1sjAug4=/0x0/filters:format(jpeg)/pic7110034.jpg",
+  "categories": [
+    "Adventure",
+    "Exploration",
+    "Horror",
+    "Miniatures",
+    "Science Fiction"
+  ],
+  "mechanics": [
+    "Campaign / Battle Card Driven",
+    "Cooperative Game",
+    "Dice Rolling",
+    "Hidden Roles",
+    "Interrupts",
+    "Modular Board",
+    "Player Elimination",
+    "Semi-Cooperative Game",
+    "Solo / Solitaire Game",
+    "Traitor Game",
+    "Variable Player Powers"
+  ],
+  "reimplements": [
+    167355
+  ],
+  "reimplemented_by": [
+    465821,
+    381248
+  ],
+  "num_ratings": 8869,
+  "owned": 20721,
+  "wishing": 3292,
+  "trading": 203,
+  "wanting": 277
+}

@@ -1,0 +1,38 @@
+{
+  "id": 270239,
+  "name": "Moonrakers",
+  "description": "Moonrakers is a game of shipbuilding, temporary alliances, and shrewd negotiation set in a space-faring future. The players form a loose band of mercenaries, but while they are united in name, actual alliances are shaky as players are pitted against each other in the quest to become the new leader of the Moonrakers.\n\nMoonrakers is a deck-building game in which players choose Contracts to attempt alone or with Allies in order to gain Prestige and Credits. After negotiating terms with Allies, players use their decks of Action cards to play Thrusters, Shields, Weapons, Reactors, and Crew to fulfill the requirements on each Contract. Each type of Action card has additional effects such as extra Actions, drawing additional cards, and protecting players from Hazards encountered while attempting Contracts.\n\nPlayers create powerful decks and gain special abilities by upgrading their ships and hiring Crew Members. This helps them accomplish more difficult and rewarding contracts alone, letting them keep more Prestige and Credits for themselves.\n\nAllies negotiate who will receive the Prestige, Credits, and risk of Hazard from Contracts, but if you don't make your offers enticing enough players may be tempted to betray you! The first player to 10 Prestige wins, but be careful as hazards encountered on Contracts reduce your Prestige!\n\n-description from designer\n\n",
+  "year": 2020,
+  "complexity": 2.4796,
+  "players": "1-5",
+  "bgg_rating": 7.67033,
+  "bayes_average": 6.777,
+  "play_time": "60-120 min",
+  "min_age": 14,
+  "designer": "Max Anderson, Zac Dixon, Austin Harrison",
+  "publisher": "IV Studio",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/atjJKVYnNTTn1gZ2lbw8bA__small/img/LWKATlCPQOqfF3cJMhrnQxWRuyE=/fit-in/200x150/filters:strip_icc()/pic5631285.png",
+  "image": "https://cf.geekdo-images.com/atjJKVYnNTTn1gZ2lbw8bA__original/img/-KJg0tyMdrRyR4OHx6UeDF8pKtU=/0x0/filters:format(png)/pic5631285.png",
+  "categories": [
+    "Card Game",
+    "Science Fiction"
+  ],
+  "mechanics": [
+    "Action Points",
+    "Deck, Bag, and Pool Building",
+    "Dice Rolling",
+    "Hand Management",
+    "Negotiation",
+    "Open Drafting",
+    "Push Your Luck",
+    "Trading"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 4336,
+  "owned": 6877,
+  "wishing": 3381,
+  "trading": 96,
+  "wanting": 386
+}

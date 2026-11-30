@@ -1,0 +1,33 @@
+{
+  "id": 162041,
+  "name": "Ninja Taisen",
+  "description": "Ninja Taisen is a two-player, dice-driven open information abstract game with a random set-up. Both players have identical sets of ten fighters, with three fighters in each of three colors with values 1&ndash;3 along with a tri-colored boss valued at 4; these fighters are placed in small stacks of varying size onto a line that's eleven steps long. On a player's turn, he rolls the three colored dice and can make up to three moves accordingly, with the blue die moving a blue fighter, etc. Moving a fighter that has other fighters on top of him moves these other fighters as well.\n\nIf, as a result of movement, his fighter (or stack of fighters) encounters an enemy, a fight between the two top cards in each stack occurs, the result of which is decided primarily by the color (via a rock-paper-scissors mechanism) and secondarily by the number (highest wins). If the boss wins a fight, its power is reduced by the enemy's power for the remainder of the current fight; if two fighters draw, they both retreat one step toward their own village, possibly precipitating other fights on the same turn. The fight continues until either pile is depleted.\n\nThe first player to either defeat all of the opposing fighters or reach the end of the line (and clear out the opponent's fighters in his village) wins.\n\n",
+  "year": 2014,
+  "complexity": 1.4783,
+  "players": "2",
+  "bgg_rating": 6.30469,
+  "bayes_average": 5.65358,
+  "play_time": "20 min",
+  "min_age": 8,
+  "designer": "Katsumasa Tomioka",
+  "publisher": "IELLO, minimalGames, Penta merone, Portal Games, Table Cross",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/Ty-JHPr90_4rLlITJ7fT8A__small/img/oIlaBwFPrOtwPDR4K8Ar8pRyiJA=/fit-in/200x150/filters:strip_icc()/pic7488814.jpg",
+  "image": "https://cf.geekdo-images.com/Ty-JHPr90_4rLlITJ7fT8A__original/img/Tr9wuQxPOuqRIPgIRO5syijo5yI=/0x0/filters:format(jpeg)/pic7488814.jpg",
+  "categories": [
+    "Dice",
+    "Fighting"
+  ],
+  "mechanics": [
+    "Dice Rolling",
+    "Rock-Paper-Scissors",
+    "Roll / Spin and Move"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 573,
+  "owned": 1285,
+  "wishing": 126,
+  "trading": 51,
+  "wanting": 17
+}

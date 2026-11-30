@@ -1,0 +1,37 @@
+{
+  "id": 359502,
+  "name": "Casting Shadows",
+  "description": "Explore a dark, enchanting world and battle your opponents in this 2-4 player turn-based competitive strategic board game.\n\nThroughout the game, you'll collect resources, learn new spells, summon a companion, and - if you're lucky - unlock your Shadow Form, all in the quest to become the ultimate Shadow Caster.\n\nThe last player standing after this supernatural showdown wins the game!\n\n\nThe Standard edition of Casting Shadows inlcludes 73 standard-sized cards, 4 rules reference cards, 5 custom dice, 7 Hex tiles, 13 Resource tokens, 4 Player boards, and 4 meeples.\n\n\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\tHow to PlayYour turn consists of 3 phases:\n\nPhase 1\nTake the 5 Resource dice and roll them in front of you to form your Resource Pool, which contains the Resources you can spend this turn. If you start your turn on a Hex tile that grants you a specific Resource, add the corresponding Resource token to your Resource Pool.\n\nPhase 2\nDuring this phase, you get 4 Action points to spend, and you can use them to perform any of the Actions below in any order. Each Action costs 1 Action point. You can perform the same Action more than once on your turn if you still have Action points tospend. You do not have to spend all 4 Action points each turn, but unused Action points do not roll over to subsequent turns.\n\nYour Actions include:\n\n    TRAVEL: Move your Character from your current Hex tile (the Hex tile where your Meeple currently stands) to any adjacent Hex tile.\n    COLLECT: Move a Spell, Counterspell, or Resource card from next to your current Hex tile to your Spell Book by spending the required Resources shown in the card&rsquo;s Collection Cost. After you Collect a Spell or Resource card, immediately replace it with the top card from the Main deck. If you Collect a Counterspell card from the Counterspell deck, you do not need to replace it with a card from the Main deck.\n    REFRESH: Move the card next to your current Hex tile to the discard pile and replace it with the top card from the Main deck. You cannot Refresh a card from an Ancient Rune Hex tile or a Dusty Desert Hex tile.\n    REROLL: Choose any number of rolled Resource dice and roll them again. You cannot Reroll Cursed Crystals.\n    PROTECT: Remove 1 Cursed Crystal from your Resource Pool. Heads up: Any Cursed Crystals remaining in front of you will hurt you at the end of your turn!\n    CAST: Spend Resources to use a Spell card effect from your Spell Book. You can use each Spell card effect only once per turn. In addition to an Action point cost, some Actions (such as COLLECT and CAST) require you to spend Resources. Remove spent Resources from your Resource Pool by returning that Resource to the central area of Resource dice and tokens.\n\n\nPhase 3\nDuring this phase, you may absorb any remaining Shadow Fragments in your Resource Pool by moving your Shadow Tracker up by that amount. If you&rsquo;ve absorbed enough Shadow Energy and you are in your Base Form, you may immediately transform into Shadow Form.\n\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\tHow to WinWhen the dust settles and the echoes of the last spell fade, there can be only one victor. The last player standing is crowned the champion and wins the game.\n\nView the Rulebook \n\n",
+  "year": 2023,
+  "complexity": 2.2581,
+  "players": "2-4",
+  "bgg_rating": 6.27511,
+  "bayes_average": 5.738,
+  "play_time": "30-60 min",
+  "min_age": 12,
+  "designer": "Ramy Badie",
+  "publisher": "Unstable Games, ADC Blackfire Entertainment, Rebel Sp. z o.o., Reflexshop, TeeTurtle",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/LJPwDepTwwbg-cZZLilNQA__small/img/NnNd-RodQSSE_xEQoiZE4xOm8XI=/fit-in/200x150/filters:strip_icc()/pic7507783.jpg",
+  "image": "https://cf.geekdo-images.com/LJPwDepTwwbg-cZZLilNQA__original/img/d0VKN0mO5wkUMfUk7cX0o6IK_u8=/0x0/filters:format(jpeg)/pic7507783.jpg",
+  "categories": [
+    "Abstract Strategy",
+    "Animals",
+    "Children's Game",
+    "Fantasy"
+  ],
+  "mechanics": [
+    "Action Points",
+    "Area Movement",
+    "Dice Rolling",
+    "Hexagon Grid",
+    "Player Elimination"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 1558,
+  "owned": 5645,
+  "wishing": 632,
+  "trading": 73,
+  "wanting": 17
+}

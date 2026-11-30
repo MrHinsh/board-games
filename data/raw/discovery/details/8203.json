@@ -1,0 +1,35 @@
+{
+  "id": 8203,
+  "name": "Hey, That's My Fish!",
+  "description": "In Hey, That's My Fish!, players want to catch as many fish as possible with their waddle of penguins. Each turn, a player moves one penguin in a straight line over hex-shaped ice tiles with 1, 2 or 3 fish on them. The player then collects the hex from where the penguin started its movement from the table, thereby creating a gap which penguins can't cross on future turns. When a penguin can't move, it's removed from play with its owner claiming the tile on which it stands. The player who collects the most fish wins.\n\n",
+  "year": 2003,
+  "complexity": 1.4441,
+  "players": "2-4",
+  "bgg_rating": 6.69961,
+  "bayes_average": 6.57024,
+  "play_time": "20 min",
+  "min_age": 8,
+  "designer": "Günter Cornett, Alvydas Jakeliunas",
+  "publisher": "Bambus Spieleverlag, 999 Games, Angry Lion Games, Arclight Games, Brain Games, cutia.ro, Devir, Edge Entertainment, Fantasy Flight Games, Giochi Uniti, Gordion Games, Granna, Heidelberger Spieleverlag, KADABRA, Kaissa Chess & Games, Lautapelit.fi, Mayfair Games, Next Move Games, Phalanx Games B.V., Phalanx Games Deutschland, Rebel Sp. z o.o., Swan Panasia Co., Ltd., Ubik, Vennerød Forlag AS, Zvezda",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/aEtNj7BH3PDwjOcylyDx6w__small/img/rwsIZDzVir-gRUFkM7OZT2OifHk=/fit-in/200x150/filters:strip_icc()/pic7563283.jpg",
+  "image": "https://cf.geekdo-images.com/aEtNj7BH3PDwjOcylyDx6w__original/img/3qds684KEL3fDTVuV3mxydxLhyU=/0x0/filters:format(jpeg)/pic7563283.jpg",
+  "categories": [
+    "Abstract Strategy",
+    "Animals"
+  ],
+  "mechanics": [
+    "Grid Movement",
+    "Hexagon Grid",
+    "Map Reduction",
+    "Modular Board",
+    "Variable Set-up"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 23031,
+  "owned": 30655,
+  "wishing": 2151,
+  "trading": 680,
+  "wanting": 302
+}

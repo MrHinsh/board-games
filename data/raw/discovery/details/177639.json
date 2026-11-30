@@ -1,0 +1,39 @@
+{
+  "id": 177639,
+  "name": "Raptor",
+  "description": "Mamma Raptor has escaped from her run and laid her eggs in the park. A team of scientists must neutralize her and capture the baby raptors before they run wild into the forest.\n\nRaptor is a card-driven board game with tactical play and some double guessing. Players use their cards to move their pawns &mdash; with the scientists on one side, Mother and baby raptors on the other &mdash; on the board. Every round, the player who played the lowest ranked card can use the corresponding action, while their opponent has movement or attack points equal to the difference between the values of the two cards. The scientists can use fire, can move by jeep on the tracks, and can even call for reinforcements, while the mamma raptor can hide in the bushes, yell to frighten the scientists, and call for her babies.\n\n",
+  "year": 2015,
+  "complexity": 2.078,
+  "players": "2",
+  "bgg_rating": 7.20686,
+  "bayes_average": 6.87423,
+  "play_time": "30 min",
+  "min_age": 9,
+  "designer": "Bruno Cathala, Bruno Faidutti",
+  "publisher": "Matagot, Boardgame Mall, cosaic, Fun Supply, Hobby Japan, Lavka Games, Pegasus Spiele, Surfin' Meeple China, Swan Panasia Co., Ltd.",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/-Ro5KFX55FbZBWehBy9LKg__small/img/yHZjXqMjgYpXCZZDVQsCJfABYA4=/fit-in/200x150/filters:strip_icc()/pic6974678.jpg",
+  "image": "https://cf.geekdo-images.com/-Ro5KFX55FbZBWehBy9LKg__original/img/17jLBJbMVzZssJLpRh503itz008=/0x0/filters:format(jpeg)/pic6974678.jpg",
+  "categories": [
+    "Animals",
+    "Fighting",
+    "Science Fiction"
+  ],
+  "mechanics": [
+    "Action Points",
+    "Action Retrieval",
+    "Grid Movement",
+    "Hand Management",
+    "Modular Board",
+    "Simultaneous Action Selection",
+    "Take That",
+    "Variable Player Powers"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 11029,
+  "owned": 16301,
+  "wishing": 3623,
+  "trading": 436,
+  "wanting": 455
+}

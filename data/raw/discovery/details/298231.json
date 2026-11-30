@@ -1,0 +1,38 @@
+{
+  "id": 298231,
+  "name": "Skyrise",
+  "description": "The Mayor has enlisted some of humanity's greatest visionaries to help build Skyrise: a magnificent city in the sky, dedicated to art, science, and beauty. But only one artisan can be remembered as the greatest!\n\nProve your genius by using a brilliant spatial auction system to win sites to build in. Earn prestige as you create beautiful neighborhoods, appeal to wealthy patrons, score secret and public objectives, and create a magnificent Wonder to solidify your legacy.\n\nSkyrise tells an interactive story of a growing cityscape, hard decisions, scarce resources, and ever-rising stakes that will keep you enthralled until the final scores are revealed.\n\nSkyrise is a brand new game inspired by Sebastien Pauchon's 2008 Spiel Des Jahres recommended Metropolys.\n\n",
+  "year": 2024,
+  "complexity": 2.2449,
+  "players": "2-4",
+  "bgg_rating": 7.65611,
+  "bayes_average": 6.8423,
+  "play_time": "30-90 min",
+  "min_age": 14,
+  "designer": "Gavan Brown, Sébastien Pauchon, Adam Wyse",
+  "publisher": "Roxley, Arclight Games, CoolPlay, CrowD Games, Devir, Game Harbor, Giant Roc, Laguna, Lucky Duck Games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/wQNNMPNOm43VMYPAPpJdEA__small/img/PArq_lmmLFarfiGUZugKwr_3C8g=/fit-in/200x150/filters:strip_icc()/pic8160197.jpg",
+  "image": "https://cf.geekdo-images.com/wQNNMPNOm43VMYPAPpJdEA__original/img/5sEsH50Uqyix2PZRz1apZ9FLnUk=/0x0/filters:format(jpeg)/pic8160197.jpg",
+  "categories": [
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Auction / Bidding",
+    "Constrained Bidding",
+    "End Game Bonuses",
+    "Modular Board",
+    "Set Collection",
+    "Variable Set-up"
+  ],
+  "reimplements": [
+    25568
+  ],
+  "reimplemented_by": [],
+  "num_ratings": 4252,
+  "owned": 7768,
+  "wishing": 2772,
+  "trading": 105,
+  "wanting": 370
+}

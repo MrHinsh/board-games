@@ -1,0 +1,161 @@
+<item type="boardgame" id="329500">
+  <thumbnail>https://cf.geekdo-images.com/ufkAbhulnKJ7uDpi09TXOQ__small/img/XBP7p0D1bkzDXkoOuXSiavW26Ig=/fit-in/200x150/filters:strip_icc()/pic7127448.jpg</thumbnail>
+  <image>https://cf.geekdo-images.com/ufkAbhulnKJ7uDpi09TXOQ__original/img/hhBc0bcNj9U3t-4trByrjrO8-ro=/0x0/filters:format(jpeg)/pic7127448.jpg</image>
+  <name type="primary" sortindex="1" value="Unconscious Mind" />
+  <name type="alternate" sortindex="1" value="Cesta do nevědomí" />
+  <name type="alternate" sortindex="1" value="Mintea Inconstienta" />
+  <name type="alternate" sortindex="1" value="Nieświadomy Umysł" />
+  <name type="alternate" sortindex="1" value="O Inconsciente" />
+  <name type="alternate" sortindex="5" value="Het Onbewuste" />
+  <name type="alternate" sortindex="3" value="A tudattalan mélyén" />
+  <name type="alternate" sortindex="5" value="Das Unbewusste" />
+  <name type="alternate" sortindex="1" value="Unconscious Mind: La Société du Mercredi" />
+  <name type="alternate" sortindex="1" value="Бессознательное" />
+  <name type="alternate" sortindex="1" value="梦境潜行" />
+  <description>In the early 1900s, the Austrian neurologist Sigmund Freud established a revolutionary theory called psychoanalysis, related to the study of the unconscious mind. As his work took hold, supporters met at Freud's apartment every Wednesday to discuss psychology and dream symbolism. This group&amp;mdash;the Wednesday Psychological Society&amp;mdash;marked the beginning of the worldwide psychoanalytic movement. As a member of this society, you aim to formulate new therapeutic techniques, establish a practice, grow your clientele, and become Freud&amp;rsquo;s most distinguished contemporary. To best accomplish this, you&amp;rsquo;ll need to share insights, discuss ideas with peers, and publish theories. And to stay invigorated, you&amp;rsquo;ll likely need some coffee&amp;mdash;lots of coffee.
+
+Unconscious Mind is a euro-style game featuring worker placement, engine building, multiple rondels, and cascading effects. On your turn, you may place one or two Ideas (workers) on a central Meeting Table to access a variety of actions, such as adding tiles to your player board, drafting and playing cards, and moving around the city of Vienna. Where you place your Ideas also determines how far to advance your rondel&amp;rsquo;s inkpot, activating a row or column of tile effects on your player board.
+
+To treat your clients and interpret their dreams, you must work with a supply of Insight resources, which you&amp;rsquo;ll manage on a multi-level dial. As you work through surface-level Manifest dreams into deep-seated Latent dreams, these Insights will help your clients reach catharsis. This is represented by lifting transparent layers from the client cards&amp;mdash;unlocking their ongoing special abilities and end-game scoring opportunities.
+
+Once the group has solidified its reputation, the end of the game is signaled, and the member with the most points wins.
+
+&amp;mdash;description from the publisher
+
+</description>
+  <yearpublished value="2024" />
+  <minplayers value="1" />
+  <maxplayers value="4" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="326">
+    <results numplayers="1">
+      <result value="Best" numvotes="14" />
+      <result value="Recommended" numvotes="101" />
+      <result value="Not Recommended" numvotes="43" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="161" />
+      <result value="Recommended" numvotes="108" />
+      <result value="Not Recommended" numvotes="8" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="135" />
+      <result value="Recommended" numvotes="105" />
+      <result value="Not Recommended" numvotes="14" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="15" />
+      <result value="Recommended" numvotes="71" />
+      <result value="Not Recommended" numvotes="166" />
+    </results>
+    <results numplayers="4+">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="0" />
+      <result value="Not Recommended" numvotes="138" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 2–3 players" />
+    <result name="recommmendedwith" value="Recommended with 1–3 players" />
+  </poll-summary>
+  <playingtime value="120" />
+  <minplaytime value="60" />
+  <maxplaytime value="120" />
+  <minage value="12" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="40">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="0" />
+      <result value="5" numvotes="0" />
+      <result value="6" numvotes="0" />
+      <result value="8" numvotes="0" />
+      <result value="10" numvotes="0" />
+      <result value="12" numvotes="5" />
+      <result value="14" numvotes="27" />
+      <result value="16" numvotes="7" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="1" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="18">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="18" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="0" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="0" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="0" />
+      <result level="5" value="Unplayable in another language" numvotes="0" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="2145" value="Medical" />
+  <link type="boardgamecategory" id="2710" value="Post-Napoleonic" />
+  <link type="boardgamemechanic" id="2912" value="Contracts" />
+  <link type="boardgamemechanic" id="2875" value="End Game Bonuses" />
+  <link type="boardgamemechanic" id="3001" value="Layering" />
+  <link type="boardgamemechanic" id="2981" value="Melding and Splaying" />
+  <link type="boardgamemechanic" id="2041" value="Open Drafting" />
+  <link type="boardgamemechanic" id="2953" value="Programmed Movement" />
+  <link type="boardgamemechanic" id="2813" value="Rondel" />
+  <link type="boardgamemechanic" id="2004" value="Set Collection" />
+  <link type="boardgamemechanic" id="2819" value="Solo / Solitaire Game" />
+  <link type="boardgamemechanic" id="3100" value="Tags" />
+  <link type="boardgamemechanic" id="2897" value="Variable Set-up" />
+  <link type="boardgamemechanic" id="2082" value="Worker Placement" />
+  <link type="boardgamefamily" id="18111" value="Cities: Vienna (Austria)" />
+  <link type="boardgamefamily" id="65206" value="Components: Transparent Elements" />
+  <link type="boardgamefamily" id="8374" value="Crowdfunding: Kickstarter" />
+  <link type="boardgamefamily" id="73596" value="Digital Implementations: TableTop Simulator Mod (TTS)" />
+  <link type="boardgamefamily" id="70948" value="Digital Implementations: Tabletopia" />
+  <link type="boardgamefamily" id="111862" value="Game: Unconscious Mind" />
+  <link type="boardgamefamily" id="27646" value="Mechanism: Tableau Building" />
+  <link type="boardgamefamily" id="78680" value="Misc: Made by Panda" />
+  <link type="boardgamefamily" id="60795" value="Theme: Dreams / Nightmares" />
+  <link type="boardgamefamily" id="65832" value="Theme: Psychology" />
+  <link type="boardgameexpansion" id="432785" value="Unconscious Mind: Dice Tower Promo Cards" />
+  <link type="boardgameexpansion" id="424443" value="Unconscious Mind: Free Association" />
+  <link type="boardgameexpansion" id="379330" value="Unconscious Mind: Nightmares" />
+  <link type="boardgameexpansion" id="459842" value="Unconscious Mind: Nightmares – 2025 Dice Tower Promo Card" />
+  <link type="boardgameexpansion" id="426270" value="Unconscious Mind: Tantrum House Season 10 Promo Card" />
+  <link type="boardgameaccessory" id="430874" value="Unconscious Mind: Collector's Box – Deluxe Components" />
+  <link type="boardgameaccessory" id="430871" value="Unconscious Mind: Holofoil Dream Cards" />
+  <link type="boardgameaccessory" id="433198" value="Unconscious Mind: JuntaDesign Insert" />
+  <link type="boardgameaccessory" id="430870" value="Unconscious Mind: Playmat Bundle" />
+  <link type="boardgameaccessory" id="430872" value="Unconscious Mind: Premium Custom Sleeves" />
+  <link type="boardgameaccessory" id="430873" value="Unconscious Mind: Small Double-Sided Playmat" />
+  <link type="boardgamedesigner" id="133501" value="Laskas" />
+  <link type="boardgamedesigner" id="69851" value="Jonny Pac" />
+  <link type="boardgamedesigner" id="80839" value="Yoma" />
+  <link type="boardgamedesigner" id="75672" value="Antonio Zax" />
+  <link type="boardgameartist" id="40597" value="Andrew Bosley" />
+  <link type="boardgameartist" id="12130" value="Vincent Dutrait" />
+  <link type="boardgameartist" id="80839" value="Yoma" />
+  <link type="boardgamepublisher" id="45228" value="Fantasia Games" />
+  <link type="boardgamepublisher" id="29895" value="Frosted Games" />
+  <link type="boardgamepublisher" id="29194" value="GaGa Games" />
+  <link type="boardgamepublisher" id="8820" value="Gémklub" />
+  <link type="boardgamepublisher" id="26840" value="Keep Exploring Games" />
+  <link type="boardgamepublisher" id="33626" value="Lucky Duck Games" />
+  <link type="boardgamepublisher" id="30677" value="Maldito Games" />
+  <link type="boardgamepublisher" id="44349" value="Mosaico Jogos" />
+  <link type="boardgamepublisher" id="44241" value="Regatul Jocurilor" />
+  <link type="boardgamepublisher" id="41423" value="TLAMA games" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="7385" />
+      <average value="7.86223" />
+      <bayesaverage value="7.21776" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="292" bayesaverage="7.21776" />
+        <rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="179" bayesaverage="7.33058" />
+      </ranks>
+      <stddev value="1.40697" />
+      <median value="0" />
+      <owned value="15835" />
+      <trading value="181" />
+      <wanting value="363" />
+      <wishing value="4815" />
+      <numcomments value="1433" />
+      <numweights value="668" />
+      <averageweight value="4.0344" />
+    </ratings>
+  </statistics>
+</item>

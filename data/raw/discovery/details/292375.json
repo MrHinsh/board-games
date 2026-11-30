@@ -1,0 +1,42 @@
+{
+  "id": 292375,
+  "name": "The Great Wall",
+  "description": "The Great Wall is a new asymmetric worker/soldier placement game with engine building themes and a twist in form of a constantly attacking AI (Mongolian Horde) that requires players to sometimes cooperate in order to defeat it. This is a new major board game from Awaken Realms.\n\nPlayers will control ancient clans in China trying to defend against invading Mongolian hordes and build a Great Wall. While every player will want to win (by earning VP = Honor) they also need to sometimes cooperate to defend against the hordes. Each clan will be asymmetric through its chosen Leader (resource production/starting resources/starting workers and units) and this asymmetry will increase as the game progresses (players will hire Advisors with unique skills, often creating unique engines).\n\nIn The Great Wall, the players take the role of Generals defending the Wall against the Mongol Horde. The game is played over a series of turns called Years, each divided into 4 parts called Seasons.\n\nDuring Spring, new barbaric hordes invade the fields in front of the Great Wall and prepare to launch their assault. Summer is the time when generals prepare for the assault and mobilize their forces. During Fall, players take their turns, playing Command cards, resolving their effects and Activating Locations to gain various benefits. In Winter, the last layer of Defense is activated, then, the hordes try to assault the Walls.\n\nDuring the course of the game, players will create their own unique engines based on their clan strength as well as interact with other players during all phases of the game, trying to get the most Honor points, which can be gained in a lot of different ways.\n\nAt the end of the game, the player with the most Honor wins.\n\n&mdash;description from the publisher\n\n",
+  "year": 2021,
+  "complexity": 3.9091,
+  "players": "1-4",
+  "bgg_rating": 7.77644,
+  "bayes_average": 6.97913,
+  "play_time": "120-180 min",
+  "min_age": 13,
+  "designer": "Kamil 'Sanex' Cieśla, Robert Plesowicz, Łukasz Włodarczyk",
+  "publisher": "Awaken Realms, Albi, CrowD Games, Delta Vision Publishing, Korea Boardgames, Maldito Games, YOKA Games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/3P1cMmZ47nf_L1zLO-pKlg__small/img/TEMZ4S46PDoaI3X2enaNKKLthPE=/fit-in/200x150/filters:strip_icc()/pic5016682.jpg",
+  "image": "https://cf.geekdo-images.com/3P1cMmZ47nf_L1zLO-pKlg__original/img/8mgbSvzu7-1WX4R8ZRseupThtLY=/0x0/filters:format(jpeg)/pic5016682.jpg",
+  "categories": [
+    "Economic",
+    "Fantasy",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Command Cards",
+    "Follow",
+    "Income",
+    "Investment",
+    "Secret Unit Deployment",
+    "Semi-Cooperative Game",
+    "Solo / Solitaire Game",
+    "Turn Order: Claim Action",
+    "Worker Placement",
+    "Worker Placement, Different Worker Types"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 5355,
+  "owned": 10273,
+  "wishing": 2374,
+  "trading": 195,
+  "wanting": 257
+}

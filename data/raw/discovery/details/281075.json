@@ -1,0 +1,37 @@
+{
+  "id": 281075,
+  "name": "Welcome to New Las Vegas",
+  "description": "Rediscover the joy of Welcome To&hellip; with a new theme and new mechanisms in Welcome To New Las Vegas!\n\nThe game plays with a set of two different sheets &mdash; one dedicated to the map, the other used to keep track of the score and objectives &mdash; where you have to build and open casinos in the streets, hotels in avenues, create golf courses, give performances to the tourists, and move limousines for VIPs in order to build the greatest and most entertaining city and win the game!\n\nWelcome To New Las Vegas keeps the same roll-and-write with dice-without-dice mechanism from Welcome to... Your Perfect Home: you flip cards from three piles to make three different sets with both a casino number and a corresponding action from which everyone chooses one. You use the number to fill in a casino on your street in numerical order. And everyone is racing to be the first to complete public goals. There's lots to do and many paths to becoming the best resort architect in Welcome To New Las Vegas!\n\nBecause of the communal actions, game play is simultaneous and thus supports large groups of players. With many varying strategies and completely randomized action sets, no two games will feel the same!\n\n",
+  "year": 2020,
+  "complexity": 2.8214,
+  "players": "1-50",
+  "bgg_rating": 6.6859,
+  "bayes_average": 6.07573,
+  "play_time": "35 min",
+  "min_age": 10,
+  "designer": "Benoit Turpin",
+  "publisher": "Blue Cocker Games, Deep Water Games, Engames, GateOnGames, Jumping Turtle Games, Pegasus Spiele, Rebel Sp. z o.o., SD Games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/4ehc-qN5q0O_bVN9gAMMeg__small/img/MiKZ8Ohxe2r2bWjK_ZG3GnSf_gQ=/fit-in/200x150/filters:strip_icc()/pic4848380.jpg",
+  "image": "https://cf.geekdo-images.com/4ehc-qN5q0O_bVN9gAMMeg__original/img/r5VflZyv2IyOZUClSzQBgp3VI-E=/0x0/filters:format(jpeg)/pic4848380.jpg",
+  "categories": [
+    "City Building"
+  ],
+  "mechanics": [
+    "Bingo",
+    "Contracts",
+    "Paper-and-Pencil",
+    "Pattern Building",
+    "Simultaneous Action Selection",
+    "Solo / Solitaire Game"
+  ],
+  "reimplements": [
+    233867
+  ],
+  "reimplemented_by": [],
+  "num_ratings": 2352,
+  "owned": 4594,
+  "wishing": 489,
+  "trading": 128,
+  "wanting": 56
+}

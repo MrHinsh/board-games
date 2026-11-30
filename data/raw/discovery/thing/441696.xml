@@ -1,0 +1,161 @@
+<item type="boardgame" id="441696">
+  <thumbnail>https://cf.geekdo-images.com/C6V2VCtf1_7cavenn7Is3A__small/img/ZJJOWNSKk81xpvNkMpGd5T0ybLo=/fit-in/200x150/filters:strip_icc()/pic8932906.jpg</thumbnail>
+  <image>https://cf.geekdo-images.com/C6V2VCtf1_7cavenn7Is3A__original/img/mdgxo4BZpLgvG20XfNHfMg8j8Go=/0x0/filters:format(jpeg)/pic8932906.jpg</image>
+  <name type="primary" sortindex="1" value="Sanctuary" />
+  <name type="alternate" sortindex="1" value="Archa Eden" />
+  <name type="alternate" sortindex="1" value="Ark Nova: Il Santuario degli Animali" />
+  <name type="alternate" sortindex="1" value="Ark Nova: Menedék" />
+  <name type="alternate" sortindex="1" value="Artengarten" />
+  <name type="alternate" sortindex="1" value="Dierenrijk" />
+  <name type="alternate" sortindex="1" value="Rezerwat" />
+  <name type="alternate" sortindex="1" value="Sanctuarul" />
+  <name type="alternate" sortindex="1" value="Santuario" />
+  <name type="alternate" sortindex="1" value="Santuário" />
+  <name type="alternate" sortindex="1" value="Заповідник" />
+  <name type="alternate" sortindex="1" value="アーク　ノヴァ　サンクチュアリ" />
+  <name type="alternate" sortindex="1" value="方舟保护区" />
+  <name type="alternate" sortindex="1" value="方舟保護區" />
+  <name type="alternate" sortindex="1" value="생츄어리" />
+  <description>In Sanctuary, you will plan and design a modern, scientifically-managed zoo for animals and visitors. A supply of 135 unique zoo tiles provides you with animals, buildings, and projects. In every game, you want to find the best mix from those available to build the most successful zoological establishment. Different effects on the tiles will help you to achieve conservation goals and to increase the attraction of your zoo.
+
+Each player has a set of four action cards to manage their gameplay, and the power of an action is determined by the slot the card currently occupies. One of those cards will let you play projects, and the other three cards will let you play animals of a specific habitat: forest, rock, or water.
+
+Sanctuary is based on its predecessor Ark Nova, but modifies and simplifies many of the mechanisms of that game in an elegant and surprising manner. Your goal to find the best way to puzzle together your animals, buildings, and projects on your zoo map is an ongoing pleasure!
+
+&amp;mdash;description from the publisher
+
+</description>
+  <yearpublished value="2025" />
+  <minplayers value="1" />
+  <maxplayers value="5" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="144">
+    <results numplayers="1">
+      <result value="Best" numvotes="19" />
+      <result value="Recommended" numvotes="48" />
+      <result value="Not Recommended" numvotes="13" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="89" />
+      <result value="Recommended" numvotes="30" />
+      <result value="Not Recommended" numvotes="1" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="55" />
+      <result value="Recommended" numvotes="43" />
+      <result value="Not Recommended" numvotes="5" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="13" />
+      <result value="Recommended" numvotes="54" />
+      <result value="Not Recommended" numvotes="33" />
+    </results>
+    <results numplayers="5">
+      <result value="Best" numvotes="1" />
+      <result value="Recommended" numvotes="27" />
+      <result value="Not Recommended" numvotes="65" />
+    </results>
+    <results numplayers="5+">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="0" />
+      <result value="Not Recommended" numvotes="68" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 2–3 players" />
+    <result name="recommmendedwith" value="Recommended with 1–4 players" />
+  </poll-summary>
+  <playingtime value="100" />
+  <minplaytime value="40" />
+  <maxplaytime value="100" />
+  <minage value="12" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="32">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="0" />
+      <result value="5" numvotes="0" />
+      <result value="6" numvotes="0" />
+      <result value="8" numvotes="2" />
+      <result value="10" numvotes="8" />
+      <result value="12" numvotes="19" />
+      <result value="14" numvotes="2" />
+      <result value="16" numvotes="1" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="8">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="0" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="0" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="7" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="1" />
+      <result level="5" value="Unplayable in another language" numvotes="0" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1089" value="Animals" />
+  <link type="boardgamecategory" id="1084" value="Environmental" />
+  <link type="boardgamecategory" id="1086" value="Territory Building" />
+  <link type="boardgamemechanic" id="2689" value="Action Queue" />
+  <link type="boardgamemechanic" id="2040" value="Hand Management" />
+  <link type="boardgamemechanic" id="2026" value="Hexagon Grid" />
+  <link type="boardgamemechanic" id="2041" value="Open Drafting" />
+  <link type="boardgamemechanic" id="2004" value="Set Collection" />
+  <link type="boardgamemechanic" id="2819" value="Solo / Solitaire Game" />
+  <link type="boardgamemechanic" id="2002" value="Tile Placement" />
+  <link type="boardgamemechanic" id="2897" value="Variable Set-up" />
+  <link type="boardgamefamily" id="110262" value="Components: Scoring pad" />
+  <link type="boardgamefamily" id="73596" value="Digital Implementations: TableTop Simulator Mod (TTS)" />
+  <link type="boardgamefamily" id="76649" value="Game: Ark Nova" />
+  <link type="boardgamefamily" id="27646" value="Mechanism: Tableau Building" />
+  <link type="boardgamefamily" id="77906" value="Misc: DIZED Tutorial" />
+  <link type="boardgamefamily" id="59705" value="Misc: LongPack Games" />
+  <link type="boardgamefamily" id="5666" value="Players: Games with Solitaire Rules" />
+  <link type="boardgamefamily" id="68335" value="Theme: Ecology" />
+  <link type="boardgamefamily" id="76250" value="Theme: Environmental Protection / Degradation / Pollution" />
+  <link type="boardgamefamily" id="66167" value="Theme: Science" />
+  <link type="boardgamefamily" id="76846" value="Theme: Zoos, Aquaria, Safari Parks" />
+  <link type="boardgameexpansion" id="456590" value="Sanctuary: Kiosk Promo Tile" />
+  <link type="boardgameaccessory" id="474517" value="Rezerwat: reDrewno Insert" />
+  <link type="boardgameimplementation" id="342942" value="Ark Nova" inbound="true" />
+  <link type="boardgamedesigner" id="138517" value="Mathias Wigge" />
+  <link type="boardgameartist" id="12484" value="Dennis Lohausen" />
+  <link type="boardgameartist" id="11797" value="Christof Tisch" />
+  <link type="boardgameartist" id="124194" value="Felix Wermke" />
+  <link type="boardgamepublisher" id="22380" value="Feuerland Spiele" />
+  <link type="boardgamepublisher" id="30958" value="Capstone Games" />
+  <link type="boardgamepublisher" id="10768" value="Cranio Creations" />
+  <link type="boardgamepublisher" id="12540" value="Game Harbor" />
+  <link type="boardgamepublisher" id="8820" value="Gémklub" />
+  <link type="boardgamepublisher" id="42325" value="Grok Games" />
+  <link type="boardgamepublisher" id="17179" value="IGAMES" />
+  <link type="boardgamepublisher" id="8291" value="Korea Boardgames" />
+  <link type="boardgamepublisher" id="3218" value="Lautapelit.fi" />
+  <link type="boardgamepublisher" id="30677" value="Maldito Games" />
+  <link type="boardgamepublisher" id="7992" value="MINDOK" />
+  <link type="boardgamepublisher" id="2726" value="Portal Games" />
+  <link type="boardgamepublisher" id="44241" value="Regatul Jocurilor" />
+  <link type="boardgamepublisher" id="29409" value="Super Meeple" />
+  <link type="boardgamepublisher" id="22609" value="テンデイズゲームズ (TendaysGames)" />
+  <link type="boardgamepublisher" id="4932" value="White Goblin Games" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="4379" />
+      <average value="7.63488" />
+      <bayesaverage value="6.84762" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="703" bayesaverage="6.84762" />
+        <rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="411" bayesaverage="6.98515" />
+      </ranks>
+      <stddev value="1.24204" />
+      <median value="0" />
+      <owned value="8367" />
+      <trading value="53" />
+      <wanting value="336" />
+      <wishing value="2593" />
+      <numcomments value="626" />
+      <numweights value="180" />
+      <averageweight value="2.85" />
+    </ratings>
+  </statistics>
+</item>

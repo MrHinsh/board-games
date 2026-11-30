@@ -1,0 +1,249 @@
+<item type="boardgame" id="268201">
+  <thumbnail>https://cf.geekdo-images.com/fx_i2HMyAeCyAh94fH7a1Q__small/img/qJVeKAWpB7REM6lraF1sDQy4Ciw=/fit-in/200x150/filters:strip_icc()/pic4490309.png</thumbnail>
+  <image>https://cf.geekdo-images.com/fx_i2HMyAeCyAh94fH7a1Q__original/img/h2oJ0Z27OoUEHE5LgR_xoRoHfIE=/0x0/filters:format(png)/pic4490309.png</image>
+  <name type="primary" sortindex="1" value="Dice Throne" />
+  <description>
+
+
+    
+        GAME SYSTEM
+
+    
+    
+         This entry is to allow for discussion/rating of the game system as a whole. It is not for a specific product or release. Versions will appear on the individual item pages.
+
+    
+
+
+
+ Dice Throne is a fast-paced 2-6 player combat game, whether 1v1, 2v2, 3v3, 2v2v2, or free-for-all. Select from a variety of heroes that play and feel completely distinct from one another. Attack opponents and activate abilities by rolling your hero's unique set of five dice. Accumulate combat points and spend them on cards that have a large range of effects, such as granting permanent hero upgrades, applying status effects, and manipulating dice directly whether yours, your teammate's, or even your opponent's.
+
+Each player needs their own hero to play Dice Throne, and all heroes are cross-compatible.
+
+The very first release, Season One, was a single box that contained components for six heroes and basic art and components. When Season Two was released, it overhauled the component and card design into what is now the standard, and following that, Season One - Rerolled was released to update and rebalance the original six heroes into the new standard format, as well as adding two additional heroes. These releases are available as 8 character "Battle Chests" or as two character "Battle Boxes". Dice Throne than released several major Marvel-themed sets (Marvel Dice Throne, Marvel Dice Throne: X-Men, and Deadpool), as well as smaller themed sets (Santa vs. Krampus, Outcasts, and Vanguard).
+
+In 2026, Dice Throne announced a pivot to offering single characters for sale, which will mostly replace the "Battle Chest" and "Battle Box" releases. The first stand-alone character in this new packaging is the Alchemist, but all non-Marvel characters are planned to be released in the single character format.
+
+Cooperative expansions have also been released. Dice Throne Adventures was the first, a dungeon crawl/boss battler campaign game for 1-4 heroes through 8 scenarios, allowing players to upgrade their decks throughout the campaign using loot cards. An expansion, Dice Throne Adventures: Unchained, offered a new boss and the ability to run "One-Shot Adventures" using the same loot card system but without the campaign element. Marvel Dice Throne: Missions was also released alongside the Marvel Dice Throne: X-Men set, allowing 1-4 players to battle villains from the Marvel universe in one-shot missions.
+
+Linked entries in the BGG database:
+
+Characters and Character Sets:
+
+    Dice Throne: Season One
+    Dice Throne: Season One Rerolled
+        Dice Throne: Season One Rerolled – Battle 1:  Barbarian v. Moon Elf
+        Dice Throne: Season One ReRolled – Monk v. Paladin
+        Dice Throne: Season One ReRolled – Pyromancer v. Shadow Thief
+        Dice Throne: Season One ReRolled – Treant v. Ninja
+    
+    Dice Throne: Season Two – Battle Chest
+        Dice Throne: Season Two – Seraph v. Vampire Lord
+        Dice Throne: Season Two – Tactician v. Huntress
+        Dice Throne: Season Two – Gunslinger v. Samurai
+        Dice Throne: Season Two – Cursed Pirate v. Artificer
+    
+    Dice Throne: Santa v. Krampus
+    Marvel Dice Throne
+        Marvel Dice Throne: Black Widow v. Doctor Strange
+        Marvel Dice Throne: Captain Marvel v. Black Panther
+        Marvel Dice Throne: Scarlet Witch v. Thor v. Loki v. Spider-Man
+    
+    Marvel Dice Throne: X-Men
+        Marvel Dice Throne: X-Men – Cyclops v. Gambit v. Rogue v. Jean Grey
+        Marvel Dice Throne: X-Men – Iceman v. Psylocke v. Storm v. Wolverine
+    
+    Marvel Dice Throne: Deadpool
+    Dice Throne: Outcasts
+    Dice Throne: Vanguard
+    Dice Throne: Alchemist
+
+
+Cooperative Expansions
+
+    Dice Throne: Adventures
+        Dice Throne: Adventures – Unchained
+    
+    Marvel Dice Throne: Missions
+
+
+</description>
+  <yearpublished value="2018" />
+  <minplayers value="2" />
+  <maxplayers value="6" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="70">
+    <results numplayers="1">
+      <result value="Best" numvotes="1" />
+      <result value="Recommended" numvotes="2" />
+      <result value="Not Recommended" numvotes="48" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="60" />
+      <result value="Recommended" numvotes="7" />
+      <result value="Not Recommended" numvotes="0" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="5" />
+      <result value="Recommended" numvotes="25" />
+      <result value="Not Recommended" numvotes="28" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="8" />
+      <result value="Recommended" numvotes="31" />
+      <result value="Not Recommended" numvotes="23" />
+    </results>
+    <results numplayers="5">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="1" />
+      <result value="Not Recommended" numvotes="54" />
+    </results>
+    <results numplayers="6">
+      <result value="Best" numvotes="2" />
+      <result value="Recommended" numvotes="3" />
+      <result value="Not Recommended" numvotes="49" />
+    </results>
+    <results numplayers="6+">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="1" />
+      <result value="Not Recommended" numvotes="54" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 2 players" />
+    <result name="recommmendedwith" value="Recommended with 2–4 players" />
+  </poll-summary>
+  <playingtime value="40" />
+  <minplaytime value="20" />
+  <maxplaytime value="40" />
+  <minage value="8" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="12">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="0" />
+      <result value="5" numvotes="0" />
+      <result value="6" numvotes="0" />
+      <result value="8" numvotes="9" />
+      <result value="10" numvotes="3" />
+      <result value="12" numvotes="0" />
+      <result value="14" numvotes="0" />
+      <result value="16" numvotes="0" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="8">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="0" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="0" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="4" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="1" />
+      <result level="5" value="Unplayable in another language" numvotes="3" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1002" value="Card Game" />
+  <link type="boardgamecategory" id="1017" value="Dice" />
+  <link type="boardgamecategory" id="1010" value="Fantasy" />
+  <link type="boardgamecategory" id="1046" value="Fighting" />
+  <link type="boardgamemechanic" id="2072" value="Dice Rolling" />
+  <link type="boardgamemechanic" id="2856" value="Die Icon Resolution" />
+  <link type="boardgamemechanic" id="2870" value="Re-rolling and Locking" />
+  <link type="boardgamemechanic" id="2686" value="Take That" />
+  <link type="boardgamemechanic" id="2015" value="Variable Player Powers" />
+  <link type="boardgamefamily" id="49247" value="Admin: Game System Entries" />
+  <link type="boardgamefamily" id="73596" value="Digital Implementations: TableTop Simulator Mod (TTS)" />
+  <link type="boardgamefamily" id="70948" value="Digital Implementations: Tabletopia" />
+  <link type="boardgamefamily" id="54297" value="Game: Dice Throne" />
+  <link type="boardgameexpansion" id="330150" value="Dice Throne Adventures: Four Horsemen Promo Pack" />
+  <link type="boardgameexpansion" id="475412" value="Dice Throne Outcasts: Headless Horseman" />
+  <link type="boardgameexpansion" id="475414" value="Dice Throne Outcasts: Necromancer" />
+  <link type="boardgameexpansion" id="475411" value="Dice Throne Outcasts: Pale Lady" />
+  <link type="boardgameexpansion" id="475413" value="Dice Throne Outcasts: Raveness" />
+  <link type="boardgameexpansion" id="266395" value="Dice Throne: 2018 Promo Set I" />
+  <link type="boardgameexpansion" id="281332" value="Dice Throne: Adventures" />
+  <link type="boardgameexpansion" id="291819" value="Dice Throne: Adventures – Promo Card Set: DTA Promo Pack 2020" />
+  <link type="boardgameexpansion" id="431993" value="Dice Throne: Adventures – Unchained" />
+  <link type="boardgameexpansion" id="463785" value="Dice Throne: Alchemist" />
+  <link type="boardgameexpansion" id="475111" value="Dice Throne: Barbarian – Hero Pack" />
+  <link type="boardgameexpansion" id="476098" value="Dice Throne: Druid – Hero Pack" />
+  <link type="boardgameexpansion" id="476099" value="Dice Throne: Duelist – Hero Pack" />
+  <link type="boardgameexpansion" id="476100" value="Dice Throne: Forgemaster – Hero Pack" />
+  <link type="boardgameexpansion" id="483173" value="Dice Throne: Krampus – Hero Pack" />
+  <link type="boardgameexpansion" id="475119" value="Dice Throne: Moon Elf – Hero Pack" />
+  <link type="boardgameexpansion" id="474721" value="Dice Throne: Mystic Brawler" />
+  <link type="boardgameexpansion" id="457577" value="Dice Throne: Outcasts – Promo Pack" />
+  <link type="boardgameexpansion" id="291817" value="Dice Throne: Promo Card Set – Season 1 Rerolled Promo Pack" />
+  <link type="boardgameexpansion" id="476096" value="Dice Throne: Pyromancer – Hero Pack" />
+  <link type="boardgameexpansion" id="373288" value="Dice Throne: Santa's Workshop Promo Pack" />
+  <link type="boardgameexpansion" id="478624" value="Dice Throne: Season Two – Promo Pack" />
+  <link type="boardgameexpansion" id="476097" value="Dice Throne: Shadow Thief – Hero Pack" />
+  <link type="boardgameexpansion" id="476102" value="Dice Throne: Sun Elf – Hero Pack" />
+  <link type="boardgameexpansion" id="403511" value="Marvel Dice Throne: Deadpool" />
+  <link type="boardgameexpansion" id="403495" value="Marvel Dice Throne: Missions" />
+  <link type="boardgameexpansion" id="442730" value="Marvel Dice Throne: Missions – Promo Card Set" />
+  <link type="boardgameexpansion" id="367023" value="Marvel Dice Throne: Promo Card Set" />
+  <link type="boardgameexpansion" id="439273" value="Marvel Dice Throne: X-Men – Promo Card Set" />
+  <link type="boardgameaccessory" id="291818" value="Dice Throne Adventures: Playmat" />
+  <link type="boardgameaccessory" id="439944" value="Dice Throne: Age of Destruction – BUH BYE! Promo Card" />
+  <link type="boardgameaccessory" id="472484" value="Dice Throne: Alt Art Barbarian" />
+  <link type="boardgameaccessory" id="472485" value="Dice Throne: Alt Art Pyromancer" />
+  <link type="boardgameaccessory" id="392582" value="Dice Throne: Companions GeekUp Bit Set" />
+  <link type="boardgameaccessory" id="291820" value="Dice Throne: Dice Tray" />
+  <link type="boardgameaccessory" id="476488" value="Dice Throne: Minimalist Premium Sleeves" />
+  <link type="boardgameaccessory" id="481654" value="Dice Throne: Minimalist StrongBox" />
+  <link type="boardgameaccessory" id="271091" value="Dice Throne: Season One – Playmat" />
+  <link type="boardgameaccessory" id="271167" value="Dice Throne: Season Two – Playmat" />
+  <link type="boardgameaccessory" id="381251" value="Dice Throne: Velvet Dice Tray" />
+  <link type="boardgameintegration" id="458741" value="Dice Throne (Standard Edition)" />
+  <link type="boardgameintegration" id="481807" value="Dice Throne Nexus Limited Edition StrongBox" />
+  <link type="boardgameintegration" id="464968" value="Dice Throne Outcasts: Bleiche Dame v. Kopfloser Reiter" />
+  <link type="boardgameintegration" id="464969" value="Dice Throne Outcasts: Rabenfürstin v. Totenbeschwörer" />
+  <link type="boardgameintegration" id="431582" value="Dice Throne: Outcasts" />
+  <link type="boardgameintegration" id="366310" value="Dice Throne: Santa v. Krampus" />
+  <link type="boardgameintegration" id="216734" value="Dice Throne: Season One" />
+  <link type="boardgameintegration" id="291794" value="Dice Throne: Season One Rerolled" />
+  <link type="boardgameintegration" id="322561" value="Dice Throne: Season One Rerolled – Battle 1:  Barbarian v. Moon Elf" />
+  <link type="boardgameintegration" id="322562" value="Dice Throne: Season One ReRolled – Monk v. Paladin" />
+  <link type="boardgameintegration" id="322563" value="Dice Throne: Season One ReRolled – Pyromancer v. Shadow Thief" />
+  <link type="boardgameintegration" id="320527" value="Dice Throne: Season One ReRolled – Treant v. Ninja" />
+  <link type="boardgameintegration" id="244271" value="Dice Throne: Season Two – Battle Chest" />
+  <link type="boardgameintegration" id="266967" value="Dice Throne: Season Two – Cursed Pirate v. Artificer" />
+  <link type="boardgameintegration" id="266966" value="Dice Throne: Season Two – Gunslinger v. Samurai" />
+  <link type="boardgameintegration" id="266964" value="Dice Throne: Season Two – Seraph v. Vampire Lord" />
+  <link type="boardgameintegration" id="266965" value="Dice Throne: Season Two – Tactician v. Huntress" />
+  <link type="boardgameintegration" id="453942" value="Dice Throne: Vanguard" />
+  <link type="boardgameintegration" id="348406" value="Marvel Dice Throne" />
+  <link type="boardgameintegration" id="360152" value="Marvel Dice Throne: Black Widow v. Doctor Strange" />
+  <link type="boardgameintegration" id="360061" value="Marvel Dice Throne: Captain Marvel v. Black Panther" />
+  <link type="boardgameintegration" id="360153" value="Marvel Dice Throne: Scarlet Witch v. Thor v. Loki v. Spider-Man" />
+  <link type="boardgameintegration" id="403494" value="Marvel Dice Throne: X-Men" />
+  <link type="boardgameintegration" id="438729" value="Marvel Dice Throne: X-Men – Cyclops v. Gambit v. Rogue v. Jean Grey" />
+  <link type="boardgameintegration" id="438727" value="Marvel Dice Throne: X-Men – Iceman v. Psylocke v. Storm v. Wolverine" />
+  <link type="boardgamedesigner" id="97955" value="Nate Chatellier" />
+  <link type="boardgamedesigner" id="160194" value="Aaron Hein" />
+  <link type="boardgamedesigner" id="63023" value="Manny Trembley" />
+  <link type="boardgameartist" id="32887" value="Gavan Brown" />
+  <link type="boardgameartist" id="63023" value="Manny Trembley" />
+  <link type="boardgamepublisher" id="58083" value="Dice Throne, Inc." />
+  <link type="boardgamepublisher" id="21765" value="Roxley" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="3702" />
+      <average value="7.58281" />
+      <bayesaverage value="6.6606" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="1004" bayesaverage="6.6606" />
+        <rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="252" bayesaverage="6.78549" />
+      </ranks>
+      <stddev value="1.60221" />
+      <median value="0" />
+      <owned value="4827" />
+      <trading value="29" />
+      <wanting value="84" />
+      <wishing value="1715" />
+      <numcomments value="551" />
+      <numweights value="90" />
+      <averageweight value="2.1444" />
+    </ratings>
+  </statistics>
+</item>

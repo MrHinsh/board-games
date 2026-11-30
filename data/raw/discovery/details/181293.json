@@ -1,0 +1,35 @@
+{
+  "id": 181293,
+  "name": "Alien Artifacts",
+  "description": "Game description from the publisher:\n\nAlien Artifacts is a 4X-style card game in which you play as an interplanetary faction, sending your research vessels into uncharted space to expand your knowledge and power. Build powerful ships, develop new technologies, and explore distant planets for anything &mdash; or anyone &mdash; you can exploit.\n\nAlien Artifacts is built on a Resource engine - each turn you will have 3 Resource cards in your hand and you will decide how best to spend them. Each resource card has two different resource types for you to use. You can only use one side and only two cards per turn! Using these resources, you will build Ships, develop Technology, discover Planets, or Trade for currency!\n\nNew Ships allow you to attack the aliens and gain their valuable artifacts which provide huge bonuses. \nWith each new Technology card in your Empire, you will have access to more actions, bonuses, and scoring opportunities. \nEach Planet you explore provides valuable resources for future actions.\n\nThere are two sides to each of these cards, and as you build them you will decide:\nLogistics - play cards on this side to gain ongoing bonuses that will make your Empire stronger and help you build faster.\nOperational -  play this side to gain a new way to score victory points (and yes, you will be able to activate your operations more than once, if you play well).\n\nManage your Resources, build the right cards, make wise choices. Win!\n\nAlien Artifacts provides a true 4X experience in under an hour. With over two hundred cards, Alien Artifacts offers players many scoring strategies and great replay-ability.\n\n",
+  "year": 2017,
+  "complexity": 2.8904,
+  "players": "2-5",
+  "bgg_rating": 6.51821,
+  "bayes_average": 6.04399,
+  "play_time": "60 min",
+  "min_age": 10,
+  "designer": "Viola Kijowska, Marcin Senior Ropka",
+  "publisher": "Portal Games, Matagot, Pegasus Spiele",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/bQ0n-lmFt6_V4fcC_Di2Yw__small/img/YiqXBG9h7G9E7Hd76AFLjKOKPm8=/fit-in/200x150/filters:strip_icc()/pic3671706.jpg",
+  "image": "https://cf.geekdo-images.com/bQ0n-lmFt6_V4fcC_Di2Yw__original/img/23_WD9hYgxKAaTWfurtoPSYd46Y=/0x0/filters:format(jpeg)/pic3671706.jpg",
+  "categories": [
+    "Card Game",
+    "Science Fiction",
+    "Space Exploration"
+  ],
+  "mechanics": [
+    "Hand Management",
+    "Open Drafting",
+    "Set Collection",
+    "Variable Phase Order"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 2981,
+  "owned": 5494,
+  "wishing": 724,
+  "trading": 435,
+  "wanting": 48
+}

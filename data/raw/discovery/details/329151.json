@@ -1,0 +1,32 @@
+{
+  "id": 329151,
+  "name": "Draconic Dice",
+  "description": "Be the first player to get rid of all of your dice to win Draconic Dice.\n\nRoll dragons and dispatch them to invade your opponents. Any injured knights rolled flee and are removed from the game. Roll fireballs, and those dice are moved to the center of the play area to build an ever-growing fire pit &mdash; but be careful because if you fail to roll any fireballs on your turn, you get \"burned\" and must take all the center dice for yourself! Will you dispatch your dragons to vanquish your foes and go out in a blaze of glory?\n\n&mdash;description from the publisher\n\n",
+  "year": 2021,
+  "complexity": 1.1429,
+  "players": "2-5",
+  "bgg_rating": 6.27907,
+  "bayes_average": 5.51918,
+  "play_time": "10 min",
+  "min_age": 10,
+  "designer": "Ken Gruhl, Quentin Weir",
+  "publisher": "Ultra PRO",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/jPJnTvvw_6gFlzt2cG2kUw__small/img/YElxtP6_HhMvDuRfTlKPtDyGSoo=/fit-in/200x150/filters:strip_icc()/pic6057492.jpg",
+  "image": "https://cf.geekdo-images.com/jPJnTvvw_6gFlzt2cG2kUw__original/img/HLHHPzC7_5Dslc5POx673VYhAD0=/0x0/filters:format(jpeg)/pic6057492.jpg",
+  "categories": [
+    "Dice"
+  ],
+  "mechanics": [
+    "Dice Rolling"
+  ],
+  "reimplements": [
+    269573
+  ],
+  "reimplemented_by": [],
+  "num_ratings": 79,
+  "owned": 236,
+  "wishing": 27,
+  "trading": 3,
+  "wanting": 8
+}

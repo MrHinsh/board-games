@@ -1,0 +1,38 @@
+{
+  "id": 356414,
+  "name": "Space Station Phoenix",
+  "description": "Space Station Phoenix is a worker-placement and resource management game set in one of Earth&rsquo;s possible futures. The players are representatives of the Galactic Council, sent to Earth to build space stations to observe and perhaps interact with humanity.\n\nPlayers begin the game with nine ships and a station hub. These ships act as action spaces that players use to gather resources, explore the nearby planets, and build their stations. Turns are fast and straightforward; either take ship action or take income.\n\nMany games start players off with a small resource engine which they build up to a bigger one. In Space Station Phoenix, players start with the best production engine they will ever have and proceed to break it down part by part. As the game progresses, their actions get more efficient, but the number of ways to take those actions starts to diminish.\n\nSpace Station Phoenix also features deep re-playability with millions of possible starting positions and station parts combinations.\n\n&mdash;description from the publisher\n\n",
+  "year": 2022,
+  "complexity": 3.0455,
+  "players": "2-4",
+  "bgg_rating": 7.36655,
+  "bayes_average": 6.31753,
+  "play_time": "60-120 min",
+  "min_age": 14,
+  "designer": "Gabriel J. Cohn",
+  "publisher": "Rio Grande Games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/vzv9pGQvw5qId3GAr3xPfQ__small/img/eYOzoOyy0JYaYDS3Eb-XY1bGrqk=/fit-in/200x150/filters:strip_icc()/pic6669791.png",
+  "image": "https://cf.geekdo-images.com/vzv9pGQvw5qId3GAr3xPfQ__original/img/XBxRPbS657OCXsMzMWo9f5hRFVk=/0x0/filters:format(png)/pic6669791.png",
+  "categories": [
+    "Science Fiction",
+    "Space Exploration"
+  ],
+  "mechanics": [
+    "Action Retrieval",
+    "End Game Bonuses",
+    "Income",
+    "Ownership",
+    "Variable Player Powers",
+    "Variable Set-up",
+    "Victory Points as a Resource",
+    "Worker Placement"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 1888,
+  "owned": 2231,
+  "wishing": 1101,
+  "trading": 58,
+  "wanting": 176
+}

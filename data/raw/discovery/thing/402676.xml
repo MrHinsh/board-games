@@ -1,0 +1,151 @@
+<item type="boardgame" id="402676">
+  <thumbnail>https://cf.geekdo-images.com/jJsq3gVshPzWL9MJnhmO_A__small/img/1a_eu28Vr0EZZkW5XoL_7YPwqHw=/fit-in/200x150/filters:strip_icc()/pic7977800.jpg</thumbnail>
+  <image>https://cf.geekdo-images.com/jJsq3gVshPzWL9MJnhmO_A__original/img/axK1CrNKWxZgxJHOApHbV9H0qy4=/0x0/filters:format(jpeg)/pic7977800.jpg</image>
+  <name type="primary" sortindex="1" value="Cities" />
+  <name type="alternate" sortindex="1" value="Města" />
+  <name type="alternate" sortindex="1" value="Miasta marzeń" />
+  <name type="alternate" sortindex="1" value="Világvárosok" />
+  <name type="alternate" sortindex="1" value="Города" />
+  <name type="alternate" sortindex="1" value="シティーズ" />
+  <name type="alternate" sortindex="1" value="璀璨都市" />
+  <name type="alternate" sortindex="1" value="시티즈" />
+  <description>You've been tasked by the city council to put together a plan to transform a whole neighborhood in the city. You have the opportunity to build new housing, office buildings, parks, and leisure areas near the waterfront. It is in your hands to make the city a better place.
+
+Cities is a city-building game in which you draft the best projects and arrange them in your own playing area. With action and resource draft mechanisms, it will give you the opportunity to visit the cities of Sydney, Venice, New York, Barcelona, Rio de Janeiro, Lisbon, Mexico City, and Buenos Aires. Can you design the most magnificent neighborhood?
+
+The game is played over eight rounds (or four rounds in a two-player game). Each round, players use their workers to collect 1 scoring card, 1 city tile, 1-2 feature tiles, and 2-4 building pieces. City tiles are made up of park spaces, water spaces, and building spaces. Building pieces are placed on building spaces of the same color to form buildings, which can be 1-4 stories high. Whenever a player fulfills an achievement, they place one of their discs on the achievement board. At the end of the game, players add up the points they have gained from all of their scoring cards and achievements.
+
+&amp;mdash;description from the publisher
+
+</description>
+  <yearpublished value="2024" />
+  <minplayers value="2" />
+  <maxplayers value="4" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="125">
+    <results numplayers="1">
+      <result value="Best" numvotes="1" />
+      <result value="Recommended" numvotes="1" />
+      <result value="Not Recommended" numvotes="60" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="21" />
+      <result value="Recommended" numvotes="60" />
+      <result value="Not Recommended" numvotes="19" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="26" />
+      <result value="Recommended" numvotes="67" />
+      <result value="Not Recommended" numvotes="3" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="83" />
+      <result value="Recommended" numvotes="18" />
+      <result value="Not Recommended" numvotes="4" />
+    </results>
+    <results numplayers="4+">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="0" />
+      <result value="Not Recommended" numvotes="49" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 4 players" />
+    <result name="recommmendedwith" value="Recommended with 2–4 players" />
+  </poll-summary>
+  <playingtime value="45" />
+  <minplaytime value="45" />
+  <maxplaytime value="45" />
+  <minage value="14" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="22">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="0" />
+      <result value="5" numvotes="0" />
+      <result value="6" numvotes="0" />
+      <result value="8" numvotes="10" />
+      <result value="10" numvotes="11" />
+      <result value="12" numvotes="1" />
+      <result value="14" numvotes="0" />
+      <result value="16" numvotes="0" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="12">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="0" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="9" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="3" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="0" />
+      <result level="5" value="Unplayable in another language" numvotes="0" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1029" value="City Building" />
+  <link type="boardgamemechanic" id="2984" value="Closed Drafting" />
+  <link type="boardgamemechanic" id="2912" value="Contracts" />
+  <link type="boardgamemechanic" id="2041" value="Open Drafting" />
+  <link type="boardgamemechanic" id="2048" value="Pattern Building" />
+  <link type="boardgamemechanic" id="2004" value="Set Collection" />
+  <link type="boardgamemechanic" id="2002" value="Tile Placement" />
+  <link type="boardgamemechanic" id="2829" value="Turn Order: Claim Action" />
+  <link type="boardgamemechanic" id="2897" value="Variable Set-up" />
+  <link type="boardgamemechanic" id="2082" value="Worker Placement" />
+  <link type="boardgamefamily" id="18639" value="Cities: Barcelona (Spain)" />
+  <link type="boardgamefamily" id="19547" value="Cities: Buenos Aires (Argentina)" />
+  <link type="boardgamefamily" id="43603" value="Cities: Lisbon (Portugal)" />
+  <link type="boardgamefamily" id="62904" value="Cities: Mexico City (Mexico)" />
+  <link type="boardgamefamily" id="13111" value="Cities: New York (New York, USA)" />
+  <link type="boardgamefamily" id="67707" value="Cities: Rio de Janeiro (Brazil)" />
+  <link type="boardgamefamily" id="55863" value="Cities: Sydney (Australia)" />
+  <link type="boardgamefamily" id="17740" value="Cities: Venice (Veneto, Italy)" />
+  <link type="boardgamefamily" id="5607" value="Components: 3-Dimensional (3D)" />
+  <link type="boardgamefamily" id="70360" value="Digital Implementations: Board Game Arena" />
+  <link type="boardgamefamily" id="70948" value="Digital Implementations: Tabletopia" />
+  <link type="boardgameexpansion" id="425933" value="Cities: Amsterdam/Antwerpen Promo" />
+  <link type="boardgameexpansion" id="458237" value="Cities: City Achievements and Theaters" />
+  <link type="boardgameexpansion" id="427543" value="Cities: Essen/Indianapolis Promo" />
+  <link type="boardgameexpansion" id="446262" value="Cities: Hamburg/Berlin Promo" />
+  <link type="boardgameexpansion" id="436124" value="Cities: Paris/Nancy Promo" />
+  <link type="boardgameexpansion" id="475710" value="Cities: Quezon City/Manila Promo" />
+  <link type="boardgameexpansion" id="459838" value="Cities: The Dice Tower" />
+  <link type="boardgameexpansion" id="433197" value="Cities: Warszawa/Kraków Promo" />
+  <link type="boardgameexpansion" id="428516" value="Města: Praha/Brno Promo" />
+  <link type="boardgameexpansion" id="448494" value="Világvárosok: Budapest/Kecskemét promó" />
+  <link type="boardgameexpansion" id="437632" value="Города: Москва/Санкт-Петербург Промо (Cities: Moscow/Saint Petersburg Promo" />
+  <link type="boardgameimplementation" id="457571" value="Cities USA" />
+  <link type="boardgamedesigner" id="10060" value="Steve Finn" />
+  <link type="boardgamedesigner" id="8347" value="Phil Walker-Harding" />
+  <link type="boardgameartist" id="148029" value="Jorge Tabanera Redondo" />
+  <link type="boardgamepublisher" id="2366" value="Devir" />
+  <link type="boardgamepublisher" id="267" value="999 Games" />
+  <link type="boardgamepublisher" id="3475" value="Arclight Games" />
+  <link type="boardgamepublisher" id="157" value="asmodee" />
+  <link type="boardgamepublisher" id="29194" value="GaGa Games" />
+  <link type="boardgamepublisher" id="12540" value="Game Harbor" />
+  <link type="boardgamepublisher" id="8923" value="IELLO" />
+  <link type="boardgamepublisher" id="37" value="KOSMOS" />
+  <link type="boardgamepublisher" id="7992" value="MINDOK" />
+  <link type="boardgamepublisher" id="34627" value="Nasza Księgarnia" />
+  <link type="boardgamepublisher" id="27947" value="Vagabund" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="5468" />
+      <average value="7.26032" />
+      <bayesaverage value="6.68057" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="960" bayesaverage="6.68057" />
+        <rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="237" bayesaverage="6.80668" />
+      </ranks>
+      <stddev value="1.12534" />
+      <median value="0" />
+      <owned value="10104" />
+      <trading value="141" />
+      <wanting value="178" />
+      <wishing value="1660" />
+      <numcomments value="806" />
+      <numweights value="152" />
+      <averageweight value="1.9079" />
+    </ratings>
+  </statistics>
+</item>

@@ -1,0 +1,35 @@
+{
+  "id": 200077,
+  "name": "Mint Works",
+  "description": "Mint Works is a light and straightforward worker placement game. Its compact size makes it easy to put in your pocket and take it anywhere. Its simple rules make it easy to introduce new players to the genre of worker placement.\n\nDuring the game each player will have a limited amount of Mint Tokens, which represent their workers. Players will use these mint tokens to earn more tokens, take first player or buy and build plans. Plans are how players earn points. Some plans will give only points, others will give extra powers to the owner.\n\nOnce any player has at least 7 points earned (or if there are not enough plans to refill the stock) the end of the game is triggered. The game will then be over at the end of the current round.\n\nWhoever has the most points provided by plans they have built wins!\n\n",
+  "year": 2017,
+  "complexity": 1.7308,
+  "players": "1-4",
+  "bgg_rating": 6.88117,
+  "bayes_average": 6.5069,
+  "play_time": "10-20 min",
+  "min_age": 13,
+  "designer": "Justin Blaske",
+  "publisher": "Five24 Labs, 17wanzy (Yihu BG), funbot, Lucky Duck Games, Maldito Games, Pixie Games, Poketto, Raven Distribution, Saikorodo",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/v05V4Po1FdP2tbIvWOGp-g__small/img/wBNdIabdazh-D5_f5ZjpxMGPvU8=/fit-in/200x150/filters:strip_icc()/pic3418969.png",
+  "image": "https://cf.geekdo-images.com/v05V4Po1FdP2tbIvWOGp-g__original/img/D2VhcbE2XniRmCx8pFd-r4qajno=/0x0/filters:format(png)/pic3418969.png",
+  "categories": [
+    "Card Game",
+    "Economic",
+    "Industry / Manufacturing"
+  ],
+  "mechanics": [
+    "Open Drafting",
+    "Ownership",
+    "Turn Order: Claim Action",
+    "Worker Placement"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 7147,
+  "owned": 15098,
+  "wishing": 1352,
+  "trading": 354,
+  "wanting": 127
+}

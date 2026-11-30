@@ -1,0 +1,43 @@
+{
+  "id": 172287,
+  "name": "Champions of Midgard",
+  "description": "Champions of Midgard is a middleweight, Viking-themed, worker placement game with dice rolling in which players are leaders of Viking clans who have traveled to an embattled Viking harbor town to help defend it against the threat of trolls, draugr, and other mythological Norse beasts. By defeating these epic creatures, players gain glory and the favor of the gods. When the game ends, the player who has earned the most glory earns the title of Jarl and is recognized as a champion of Midgard!\n\nPlacing workers allows for the collection of resources and warriors, which players may then send on journeys to neighboring villages or across the sea to defeat monsters and gain the glory they need for victory. Resources are used to carve runes, build ships, and feed your followers. Viking warriors (custom dice) do battle with the myriad enemies the town faces.\n\n",
+  "year": 2015,
+  "complexity": 2.6144,
+  "players": "2-4",
+  "bgg_rating": 7.69928,
+  "bayes_average": 7.40916,
+  "play_time": "60-90 min",
+  "min_age": 10,
+  "designer": "Ole Steiness",
+  "publisher": "Grey Fox Games, Corax Games, Czacha Games, Don't Panic Games, Ediciones MasQueOca, Games Warehouse, Lavka Games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/VJwOnMF5vwJg2Yaq6ozn3Q__small/img/Ms3h8cBxGzfcKB16q1KPOsmnoG8=/fit-in/200x150/filters:strip_icc()/pic2869714.jpg",
+  "image": "https://cf.geekdo-images.com/VJwOnMF5vwJg2Yaq6ozn3Q__original/img/iEgr80D4UtP0x_WQUYSB60JwGJ0=/0x0/filters:format(jpeg)/pic2869714.jpg",
+  "categories": [
+    "Adventure",
+    "Dice",
+    "Fantasy",
+    "Fighting",
+    "Medieval",
+    "Mythology"
+  ],
+  "mechanics": [
+    "Contracts",
+    "Dice Rolling",
+    "End Game Bonuses",
+    "Income",
+    "Increase Value of Unchosen Resources",
+    "Set Collection",
+    "Turn Order: Claim Action",
+    "Variable Player Powers",
+    "Worker Placement"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 19023,
+  "owned": 26716,
+  "wishing": 5369,
+  "trading": 376,
+  "wanting": 667
+}

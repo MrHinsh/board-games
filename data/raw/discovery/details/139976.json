@@ -1,0 +1,38 @@
+{
+  "id": 139976,
+  "name": "Cthulhu Wars",
+  "description": "Cthulhu Wars is a strategy boardgame in which the players take the part of alien races and gods taken from the Cthulhu mythos created by H. P. Lovecraft. The game is physically large, and includes sixty-four  figurines of the cultists, monsters, aliens, and Great Old Ones that range in height from approximately 20 mm to nearly 180 mm.\n\nThe game takes place on a map of Earth. Each player takes the part of one of four factions included in the base game. At the start of a turn, players Gather Power, then, during a series of Action Rounds, they spend this Power to accomplish various tasks, such as recruiting Cultists, moving units, engaging in battle, summoning monsters, building Gates, casting spells, and Awakening their Great Old One. When all players run out of Power, the Action phase ends and the next turn begins. Victory is determined by accumulating points on the Doom Track. The first player to 30 is the lone victor *if* they have unlocked all six of their spell books.\n\nDriving the strategy are a player's wish to expand their power base, and their need to accomplish six tasks to acquire their faction's spell books. Each faction has a unique set of monsters, spell books, and special abilities, and has different requirements to acquire its spell books. All factions have multiple strategies open to them.\n\nThe base game supports 2-4 players (the map supports 5 players), but with new factions and maps released as expansions it can support up to 8 players.\n\n",
+  "year": 2015,
+  "complexity": 3.1442,
+  "players": "2-4",
+  "bgg_rating": 7.82473,
+  "bayes_average": 7.13683,
+  "play_time": "90-120 min",
+  "min_age": 14,
+  "designer": "Sandy Petersen, Lincoln Petersen",
+  "publisher": "Petersen Games, Arclight Games, BoardM Factory, Fabrika Igr, Green Eye Games, Last Level, MYBG Co., Ltd., Pegasus Spiele",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/o7tGTkPv322I-qCHuisP3g__small/img/AVkklupuAeP8x-ZQpRXJs9DF7JE=/fit-in/200x150/filters:strip_icc()/pic9616343.png",
+  "image": "https://cf.geekdo-images.com/o7tGTkPv322I-qCHuisP3g__original/img/71_5dM41youEYIsVgC3rEwINb08=/0x0/filters:format(png)/pic9616343.png",
+  "categories": [
+    "Fantasy",
+    "Fighting",
+    "Horror"
+  ],
+  "mechanics": [
+    "Action Points",
+    "Area Majority / Influence",
+    "Area Movement",
+    "Dice Rolling",
+    "Variable Player Powers"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    326485
+  ],
+  "num_ratings": 6990,
+  "owned": 8602,
+  "wishing": 3232,
+  "trading": 120,
+  "wanting": 548
+}

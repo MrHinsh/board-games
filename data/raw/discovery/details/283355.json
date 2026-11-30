@@ -1,0 +1,53 @@
+{
+  "id": 283355,
+  "name": "Dune",
+  "description": "Imagine you can control the forces of a noble family, guild, or religious order on a barren planet which is the only source for the most valuable substance in the known universe.\n\nImagine you can rewrite the script for one of the most famous science fiction books of all time. Welcome to the acclaimed 40-year-old board game which allows you to recreate the incredible world of Frank Herbert&rsquo;s DUNE.\n\nIn DUNE you will become the leader of one of six great factions. Each wishes to control the most valuable resource in the universe - melange, the mysterious spice only found at great cost on the planet DUNE. As Duke Leto Atreides says &ldquo;All fades before melange. A handful of spice will buy a home on Tupile. It cannot be manufactured, it must be mined on Arrakis. It is unique and it has true geriatric properties.&rdquo; And without melange space travel would be impossible. Only by ingesting the addictive drug can the Guild Steersman continue to experience visions of the future, enabling them to plot a safe path through hyperspace.\n\nWho will control DUNE? Become one of the characters and their forces from the book and . . . You decide!\n\n&mdash;description from the publisher\n\n",
+  "year": 2019,
+  "complexity": 3.9794,
+  "players": "2-6",
+  "bgg_rating": 7.90579,
+  "bayes_average": 7.34818,
+  "play_time": "120-180 min",
+  "min_age": 14,
+  "designer": "Bill Eberle, Jack Kittredge, Peter Olotka",
+  "publisher": "Gale Force Nine, LLC, Lavka Games, Surfin' Meeple China",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/2fgPg6Be--w97zoycObUgg__small/img/OrjzwJVfE8Qnk8e5efbae5EaSeY=/fit-in/200x150/filters:strip_icc()/pic4815198.jpg",
+  "image": "https://cf.geekdo-images.com/2fgPg6Be--w97zoycObUgg__original/img/7PyNxWs85_OKGOm_jYVFvPwAViE=/0x0/filters:format(jpeg)/pic4815198.jpg",
+  "categories": [
+    "Bluffing",
+    "Fighting",
+    "Negotiation",
+    "Novel-based",
+    "Political",
+    "Science Fiction",
+    "Wargame"
+  ],
+  "mechanics": [
+    "Alliances",
+    "Area Majority / Influence",
+    "Area Movement",
+    "Auction / Bidding",
+    "Bribery",
+    "Card Play Conflict Resolution",
+    "Force Commitment",
+    "Map Deformation",
+    "Negotiation",
+    "Predictive Bid",
+    "Roles with Asymmetric Information",
+    "Take That",
+    "Variable Player Powers"
+  ],
+  "reimplements": [
+    121
+  ],
+  "reimplemented_by": [
+    482100,
+    341165
+  ],
+  "num_ratings": 11218,
+  "owned": 23273,
+  "wishing": 5408,
+  "trading": 336,
+  "wanting": 408
+}

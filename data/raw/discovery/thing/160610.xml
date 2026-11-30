@@ -1,0 +1,145 @@
+<item type="boardgame" id="160610">
+  <thumbnail>https://cf.geekdo-images.com/27mTrq8Yc2gTLEXEVDXK9w__small/img/rxsOIJNatfxQmYKCXaMTRdI7ScM=/fit-in/200x150/filters:strip_icc()/pic2374467.jpg</thumbnail>
+  <image>https://cf.geekdo-images.com/27mTrq8Yc2gTLEXEVDXK9w__original/img/kqmA4hTXEuN_SLNOwFJixDqq2vY=/0x0/filters:format(jpeg)/pic2374467.jpg</image>
+  <name type="primary" sortindex="1" value="Thunderbirds" />
+  <description>The co-operative game Thunderbirds, released in 2015 to celebrate the 50th anniversary of the cult hit TV show, features the iconic Thunderbirds machines and a high-octane world full of disasters and victims for players to rescue.
+
+Set in the year 2065, Thunderbirds follows the exploits of International Rescue, a secret organization committed to saving human life, secretly founded and funded by the millionaire Tracy family, with the motto: &amp;lsquo;Never give in, at any cost!&amp;rsquo; International Rescue has a host of technologically advanced land-, sea-, air-, and space-rescue vehicles and equipment ready to launch at a moment&amp;rsquo;s notice.
+
+Racing to the rescue from a secret island base beneath the luxurious home of the Tracy family somewhere in the South Pacific Ocean, International Rescue defies government spies and criminals who want the secrets of their incredible machines for their own. To combat this threat, Lady Penelope, the Thunderbirds&amp;rsquo; aristocratic English secret agent, and her chauffeur Parker lead a network of agents to uncover those behind the disasters caused by deliberate sabotage.
+
+A criminal mastermind known as &amp;ldquo;The Hood&amp;rdquo;, operating from a temple deep in the Malaysian jungle and in possession of strange powers, often engineers events to allow him to spy on the Thunderbird machines with the goal of selling their secrets to the highest bidder.
+
+The iconic Thunderbirds are designed by the Tracy family&amp;rsquo;s close friend &amp;ldquo;Brains&amp;rdquo; and are assigned to each of the five Tracy brothers:
+- Thunderbird 1, piloted by Scott Tracy &amp;ndash; a hypersonic rocket plane used for fast response and rescue-zone reconnaissance, and as a mobile control base.
+- Thunderbird 2, piloted by Virgil Tracy &amp;ndash; a supersonic VTOL carrier which transports their major rescue equipment in detachable pods.
+- Thunderbird 3, piloted by Alan Tracy &amp;ndash; a single-stage, vertically launched spacecraft
+- Thunderbird 4, piloted by Gordon Tracy &amp;ndash; a utility submersible for underwater rescue, launched from Thunderbird 2
+- Thunderbird 5, manned by John Tracy &amp;ndash; a space station in geo-stationary orbit that monitors calls for help from across Earth.
+
+Finally, Lady Penelope has the iconic FAB 1, driven by Parker &amp;ndash; a pink, amphibious car.
+
+Thunderbirds is a cult 1960s British science-fiction television series, created by Gerry and Sylvia Anderson. It was produced using a combination of marionette puppetry and scale-model special effects, which was dubbed &amp;ldquo;Supermarionation&amp;rdquo;. Two series, totaling thirty-two 50-minute episodes, were produced, along with two films using the same techniques.
+
+Players will work together using Thunderbirds characters and vehicles to complete rescue missions and save the day.
+
+</description>
+  <yearpublished value="2015" />
+  <minplayers value="1" />
+  <maxplayers value="4" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="32">
+    <results numplayers="1">
+      <result value="Best" numvotes="2" />
+      <result value="Recommended" numvotes="20" />
+      <result value="Not Recommended" numvotes="1" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="5" />
+      <result value="Recommended" numvotes="14" />
+      <result value="Not Recommended" numvotes="1" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="18" />
+      <result value="Recommended" numvotes="7" />
+      <result value="Not Recommended" numvotes="1" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="8" />
+      <result value="Recommended" numvotes="10" />
+      <result value="Not Recommended" numvotes="2" />
+    </results>
+    <results numplayers="4+">
+      <result value="Best" numvotes="2" />
+      <result value="Recommended" numvotes="1" />
+      <result value="Not Recommended" numvotes="8" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 3 players" />
+    <result name="recommmendedwith" value="Recommended with 1–4 players" />
+  </poll-summary>
+  <playingtime value="60" />
+  <minplaytime value="45" />
+  <maxplaytime value="60" />
+  <minage value="10" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="11">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="0" />
+      <result value="5" numvotes="0" />
+      <result value="6" numvotes="2" />
+      <result value="8" numvotes="4" />
+      <result value="10" numvotes="4" />
+      <result value="12" numvotes="1" />
+      <result value="14" numvotes="0" />
+      <result value="16" numvotes="0" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="7">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="0" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="1" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="6" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="0" />
+      <result level="5" value="Unplayable in another language" numvotes="0" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1022" value="Adventure" />
+  <link type="boardgamecategory" id="1064" value="Movies / TV / Radio theme" />
+  <link type="boardgamecategory" id="1016" value="Science Fiction" />
+  <link type="boardgamemechanic" id="2001" value="Action Points" />
+  <link type="boardgamemechanic" id="2046" value="Area Movement" />
+  <link type="boardgamemechanic" id="2023" value="Cooperative Game" />
+  <link type="boardgamemechanic" id="2072" value="Dice Rolling" />
+  <link type="boardgamemechanic" id="2007" value="Pick-up and Deliver" />
+  <link type="boardgamemechanic" id="2004" value="Set Collection" />
+  <link type="boardgamemechanic" id="2819" value="Solo / Solitaire Game" />
+  <link type="boardgamemechanic" id="2015" value="Variable Player Powers" />
+  <link type="boardgamefamily" id="13283" value="Celebrities: Gerry Anderson" />
+  <link type="boardgamefamily" id="64952" value="Components: Map (Global Scale)" />
+  <link type="boardgamefamily" id="25158" value="Components: Miniatures" />
+  <link type="boardgamefamily" id="8374" value="Crowdfunding: Kickstarter" />
+  <link type="boardgamefamily" id="70948" value="Digital Implementations: Tabletopia" />
+  <link type="boardgamefamily" id="81379" value="Game: Thunderbirds" />
+  <link type="boardgamefamily" id="5666" value="Players: Games with Solitaire Rules" />
+  <link type="boardgamefamily" id="62881" value="Region: The World" />
+  <link type="boardgamefamily" id="71573" value="Theme: Retro" />
+  <link type="boardgamefamily" id="20241" value="TV Shows: Thunderbirds" />
+  <link type="boardgameexpansion" id="192880" value="Thunderbirds: Above &amp; Beyond" />
+  <link type="boardgameexpansion" id="187591" value="Thunderbirds: Devious Schemes Promo Card Set" />
+  <link type="boardgameexpansion" id="192883" value="Thunderbirds: The Hood" />
+  <link type="boardgameexpansion" id="192878" value="Thunderbirds: Tracy Island" />
+  <link type="boardgameaccessory" id="187321" value="Thunderbirds: D6 Dice Set" />
+  <link type="boardgameaccessory" id="187295" value="Thunderbirds: Metal Bonus Tokens" />
+  <link type="boardgameimplementation" id="438214" value="Animal Rescue Team" />
+  <link type="boardgamedesigner" id="378" value="Matt Leacock" />
+  <link type="boardgameartist" id="81524" value="Graham Bleathman" />
+  <link type="boardgameartist" id="39953" value="Michal E. Cross" />
+  <link type="boardgameartist" id="86709" value="Shigeru Komatsuzaki" />
+  <link type="boardgameartist" id="16399" value="Andrew Law" />
+  <link type="boardgamepublisher" id="7186" value="ASYNCRON games" />
+  <link type="boardgamepublisher" id="22226" value="Modiphius Entertainment" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="2107" />
+      <average value="7.51397" />
+      <bayesaverage value="6.38271" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="1662" bayesaverage="6.38271" />
+        <rank type="family" id="5496" name="thematic" friendlyname="Thematic Rank" value="300" bayesaverage="6.69728" />
+      </ranks>
+      <stddev value="1.34475" />
+      <median value="0" />
+      <owned value="4145" />
+      <trading value="65" />
+      <wanting value="202" />
+      <wishing value="1160" />
+      <numcomments value="618" />
+      <numweights value="85" />
+      <averageweight value="2.4706" />
+    </ratings>
+  </statistics>
+</item>

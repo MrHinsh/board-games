@@ -1,0 +1,36 @@
+{
+  "id": 178044,
+  "name": "Star Empires",
+  "description": "Star Empires is a quick area control game for 1-6 players. In this game, players colonize the galaxy using their ships, which they move on a modular board containing hexagonal spaces (systems). The modular board is made up of seven different double-sided sector tiles, which allows for a different map and different experience each time you play the game.\n\nDuring a turn, a player must move one of their ships on the board. They can move the ship only in a straight line, as far away as they want, but they cannot go over systems controlled by other players. After moving the ship, the player has to choose whether to place a colony or a trade station in that system. Both of these mark control over the system until the end of the game, but the trade station gives the player bonus points for each adjacent system controlled by their opponents. The game ends when either all of the players have placed their colonies and trade stations on the board or until none of the players' ships can move (because they have become blocked by other players' systems).\n\nAfter the game ends, points are calculated. Each player gets one point for each planet that they have in their systems. (Systems have 1 to 3 planets on the board.) Players also earn points for Nebulae; the more they have from one color, the more points they earn, with bonus points from other special systems such as the Unexplored System Tiles, which are part of a variant in the game. After calculating the points, the player with the most points wins!\n\n",
+  "year": 2016,
+  "complexity": 2.0606,
+  "players": "2-4",
+  "bgg_rating": 7.06941,
+  "bayes_average": 5.83847,
+  "play_time": "10-30 min",
+  "min_age": 13,
+  "designer": "Milan Tasevski",
+  "publisher": "Archona Games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/lqPoCxlMEkqNPjzRbCRAMA__small/img/A3gbGBwiPfynwPnMtTuuNnhQVMg=/fit-in/200x150/filters:strip_icc()/pic9654508.jpg",
+  "image": "https://cf.geekdo-images.com/lqPoCxlMEkqNPjzRbCRAMA__original/img/FizOnAaovJXVzcJpt5QGX3OiOOw=/0x0/filters:format(jpeg)/pic9654508.jpg",
+  "categories": [
+    "Science Fiction",
+    "Space Exploration",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Enclosure",
+    "Grid Movement",
+    "Hexagon Grid",
+    "Modular Board"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 739,
+  "owned": 1505,
+  "wishing": 299,
+  "trading": 53,
+  "wanting": 48
+}

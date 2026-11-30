@@ -1,0 +1,117 @@
+<item type="boardgame" id="256730">
+  <thumbnail>https://cf.geekdo-images.com/x39hXnP-GkLN1CDEq932oA__small/img/xxiGCk0hEUpP3hOtItpKI3sKZfo=/fit-in/200x150/filters:strip_icc()/pic4227162.jpg</thumbnail>
+  <image>https://cf.geekdo-images.com/x39hXnP-GkLN1CDEq932oA__original/img/dns582_OrWD9ZbABtUmXcQOxguQ=/0x0/filters:format(jpeg)/pic4227162.jpg</image>
+  <name type="primary" sortindex="1" value="Pipeline" />
+  <name type="alternate" sortindex="1" value="石油公司" />
+  <name type="alternate" sortindex="1" value="파이프라인" />
+  <description>The refinement of oil has long been part of the government-controlled energy sector. Amassed with an incredibly complex and inefficient system of refineries, the government has felt the severe pressures of worldwide demand and the ever-increasing global standards for refinement. Unable to keep up with demand, the government has only one option: privatizing the oil industry.
+
+This is where you come in. Seeking to capitalize on this new opportunity, in Pipeline you start a company in the oil business. You will focus on building a much more efficient pipeline network in your refinery, hiring experts that provide valuable benefits over your competitors, and managing the logistics of purchasing and selling your refined oil in the various markets. You will need more than strong economic skills &amp;ndash; carefully crafting an interweaving network of pipelines just might ensure your victory!
+
+</description>
+  <yearpublished value="2019" />
+  <minplayers value="2" />
+  <maxplayers value="4" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="148">
+    <results numplayers="1">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="5" />
+      <result value="Not Recommended" numvotes="76" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="46" />
+      <result value="Recommended" numvotes="79" />
+      <result value="Not Recommended" numvotes="4" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="81" />
+      <result value="Recommended" numvotes="42" />
+      <result value="Not Recommended" numvotes="4" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="22" />
+      <result value="Recommended" numvotes="67" />
+      <result value="Not Recommended" numvotes="27" />
+    </results>
+    <results numplayers="4+">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="0" />
+      <result value="Not Recommended" numvotes="67" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 3 players" />
+    <result name="recommmendedwith" value="Recommended with 2–4 players" />
+  </poll-summary>
+  <playingtime value="120" />
+  <minplaytime value="60" />
+  <maxplaytime value="120" />
+  <minage value="12" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="22">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="0" />
+      <result value="5" numvotes="0" />
+      <result value="6" numvotes="0" />
+      <result value="8" numvotes="2" />
+      <result value="10" numvotes="1" />
+      <result value="12" numvotes="3" />
+      <result value="14" numvotes="14" />
+      <result value="16" numvotes="2" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="12">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="0" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="4" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="8" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="0" />
+      <result level="5" value="Unplayable in another language" numvotes="0" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1021" value="Economic" />
+  <link type="boardgamecategory" id="1088" value="Industry / Manufacturing" />
+  <link type="boardgamemechanic" id="2838" value="Action Drafting" />
+  <link type="boardgamemechanic" id="2013" value="Commodity Speculation" />
+  <link type="boardgamemechanic" id="2912" value="Contracts" />
+  <link type="boardgamemechanic" id="2875" value="End Game Bonuses" />
+  <link type="boardgamemechanic" id="2900" value="Market" />
+  <link type="boardgamemechanic" id="2081" value="Network and Route Building" />
+  <link type="boardgamemechanic" id="2002" value="Tile Placement" />
+  <link type="boardgamemechanic" id="2829" value="Turn Order: Claim Action" />
+  <link type="boardgamefamily" id="73596" value="Digital Implementations: TableTop Simulator Mod (TTS)" />
+  <link type="boardgamefamily" id="59705" value="Misc: LongPack Games" />
+  <link type="boardgamefamily" id="11519" value="Theme: Oil / Gas / Petroleum" />
+  <link type="boardgameexpansion" id="331088" value="Pipeline: Emerging Markets" />
+  <link type="boardgameaccessory" id="392840" value="Pipeline: Folded Space Insert" />
+  <link type="boardgameaccessory" id="329296" value="Pipeline: Metal Oil &amp; Penalty Cubes" />
+  <link type="boardgamedesigner" id="110818" value="Ryan Courtney" />
+  <link type="boardgameartist" id="64844" value="Ian O'Toole" />
+  <link type="boardgamepublisher" id="30958" value="Capstone Games" />
+  <link type="boardgamepublisher" id="12540" value="Game Harbor" />
+  <link type="boardgamepublisher" id="30677" value="Maldito Games" />
+  <link type="boardgamepublisher" id="39249" value="sternenschimmermeer" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="5722" />
+      <average value="7.53398" />
+      <bayesaverage value="6.91837" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="606" bayesaverage="6.91837" />
+        <rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="365" bayesaverage="7.04614" />
+      </ranks>
+      <stddev value="1.44942" />
+      <median value="0" />
+      <owned value="8187" />
+      <trading value="167" />
+      <wanting value="385" />
+      <wishing value="2555" />
+      <numcomments value="1173" />
+      <numweights value="278" />
+      <averageweight value="3.9029" />
+    </ratings>
+  </statistics>
+</item>

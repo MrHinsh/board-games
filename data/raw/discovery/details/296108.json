@@ -1,0 +1,43 @@
+{
+  "id": 296108,
+  "name": "Terraforming Mars: The Dice Game",
+  "description": "Terraforming Mars: The Dice Game is a card-driven dice game in which players use special dice to develop their corporations and terraform Mars into a new home for humanity. The dice represent resources that players spend to play cards and perform other actions. During the game, you increase your production of dice, terraform, place cities and greenery tiles on the board, and gain various bonuses. Each turn, you either produce new dice (Production Turn) or perform actions (Action Turn).\n\nWhenever you terraform Mars (raise oxygen or temperature, or place an ocean tile), you gain 2 Victory Points (VP). You can also gain VP for placing tiles and playing cards, as well as winning Awards and Milestones.\n\nThe game ends when two of the three global parameters &mdash; oxygen/temperature/ocean &mdash; have been completed. The player with most VP wins.\n\n",
+  "year": 2023,
+  "complexity": 2.4103,
+  "players": "1-4",
+  "bgg_rating": 7.27605,
+  "bayes_average": 6.64888,
+  "play_time": "45 min",
+  "min_age": 14,
+  "designer": "Jacob Fryxelius",
+  "publisher": "FryxGames, Arclight Games, Ghenos Games, Intrafin Games, Korea Boardgames, Maldito Games, MeepleBR, MINDOK, Rebel Sp. z o.o., Reflexshop, Schwerkraft-Verlag, Stronghold Games, Surfin' Meeple China",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/ZaBpuleG30S1-hAmJnL4RA__small/img/7AM38OD3FPy_I1Z2t8HP2GYz4WU=/fit-in/200x150/filters:strip_icc()/pic7077185.jpg",
+  "image": "https://cf.geekdo-images.com/ZaBpuleG30S1-hAmJnL4RA__original/img/V1kFJ4iZmcH94m7gNYgHvuMny0w=/0x0/filters:format(jpeg)/pic7077185.jpg",
+  "categories": [
+    "Dice",
+    "Economic",
+    "Science Fiction",
+    "Space Exploration"
+  ],
+  "mechanics": [
+    "Contracts",
+    "Deck, Bag, and Pool Building",
+    "Dice Rolling",
+    "Die Icon Resolution",
+    "End Game Bonuses",
+    "Hand Management",
+    "Hexagon Grid",
+    "Solo / Solitaire Game",
+    "Tile Placement"
+  ],
+  "reimplements": [
+    167791
+  ],
+  "reimplemented_by": [],
+  "num_ratings": 5110,
+  "owned": 10944,
+  "wishing": 1349,
+  "trading": 120,
+  "wanting": 146
+}

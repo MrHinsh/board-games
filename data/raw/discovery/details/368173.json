@@ -1,0 +1,44 @@
+{
+  "id": 368173,
+  "name": "Let's Go! To Japan",
+  "description": "In Let's Go! To Japan, you are a traveler planning, then experiencing your own dream vacation to Japan.\n\nThe game consists of thirteen rounds in which players draw activity cards illustrated by Japan-based artists and strategically place them in different days in their week-long itinerary. These can't-miss tourist attractions will have you bouncing between Tokyo and Kyoto as you try to puzzle out the optimal activities to maximize your experience while balancing your resources. The game ends with a final round in which you ultimately go on your planned trip, activating each of your cards in order along the way.\n\nThe player who collects the most points by the end of their trip wins!\n\n-description from designer\n\n",
+  "year": 2024,
+  "complexity": 2.2685,
+  "players": "1-4",
+  "bgg_rating": 7.55604,
+  "bayes_average": 7.07622,
+  "play_time": "45-60 min",
+  "min_age": 10,
+  "designer": "Josh Wood",
+  "publisher": "Alderac Entertainment Group, BO3 Studio, CMON Global Limited, Delirium Games, Don't Panic Games, eFantasy Publications, Laguna, Lavka Games, Lord of Boards, Lucky Duck Games, MTS Games, Schwerkraft-Verlag, Studio Supernova, White Goblin Games, 狗吠火車",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/OvhEUaF43CIjSFz8aF_yzQ__small/img/KxAyjZ09Q1HjFhjBCTMuSz3Zus4=/fit-in/200x150/filters:strip_icc()/pic6996891.jpg",
+  "image": "https://cf.geekdo-images.com/OvhEUaF43CIjSFz8aF_yzQ__original/img/HoWWP2Q0rLOyInX0KZqObNkT8SM=/0x0/filters:format(jpeg)/pic6996891.jpg",
+  "categories": [
+    "Card Game",
+    "Transportation",
+    "Travel"
+  ],
+  "mechanics": [
+    "Closed Drafting",
+    "Contracts",
+    "End Game Bonuses",
+    "Hand Management",
+    "Melding and Splaying",
+    "Multi-Use Cards",
+    "Set Collection",
+    "Simultaneous Action Selection",
+    "Solo / Solitaire Game",
+    "Storytelling",
+    "Tags"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    455256
+  ],
+  "num_ratings": 8429,
+  "owned": 14854,
+  "wishing": 3260,
+  "trading": 128,
+  "wanting": 361
+}

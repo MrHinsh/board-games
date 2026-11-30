@@ -1,0 +1,159 @@
+<item type="boardgame" id="158435">
+  <thumbnail>https://cf.geekdo-images.com/nbTxJOdbHitV0N4o5z8EEw__small/img/BElKUcntJk_b-ITV6aMwDGXFaL8=/fit-in/200x150/filters:strip_icc()/pic9697848.png</thumbnail>
+  <image>https://cf.geekdo-images.com/nbTxJOdbHitV0N4o5z8EEw__original/img/wfktaIXBVabIOv7YEoH6qpRJedM=/0x0/filters:format(png)/pic9697848.png</image>
+  <name type="primary" sortindex="1" value="Dogs of War" />
+  <description>A Game of Shifting Allegiances for 3 to 5 Players
+
+This is a fractured and wretched realm. Six once-great Houses can hardly stand, yet are at each other&amp;rsquo;s throats. Their armies decimated, they turn to you - the Dogs of War - to break their stalemate in exchange for fame and fortune.
+You and your most treacherous friends will compete, each wielding a unique and powerful advantage over the others. You will raise armies to do these rulers&amp;rsquo; dirty works, fight their endless wars, and win at any cost. Allegiances - only as deep as your pockets are lined.
+Every turn a single play might sway an entire battlefield to victory, acquire new armies, tactics, and gold, turn a hard-won skirmish into a crushing defeat, or hollowly divert attention from your true motives.
+At the end of three long years of bloodshed, only the Dog of War most steeped in battlefield trophies and influence with the prevailing Houses will stand victorious.
+
+A curse shall light upon the limbs of men.
+ Domestic fury and fierce civil strife
+ Shall cumber all the parts of Italy.
+ Blood and destruction shall be so in use,
+ And dreadful objects so familiar,
+ That mothers shall but smile when they behold
+ Their infants quartered with the hands of war,
+ All pity choked with custom of fell deeds,
+ And Caesar&amp;rsquo;s spirit, ranging for revenge,
+ With Ate by his side come hot from hell,
+ Shall in these confines with a monarch&amp;rsquo;s voice
+ Cry &amp;ldquo;Havoc!&amp;rdquo; and let slip the dogs of war,
+ That this foul deed shall smell above the earth
+ With carrion men, groaning for burial.
+    -Act 3, Scene 1 of William Shakespeare&amp;rsquo;s Julius Caesar
+
+During three rounds, battles between six &amp;ldquo;noble&amp;rdquo; Houses take place. Each player controls a Dog of War, choosing which House to support at each moment by sending their Captains leading Soldier Companies into battle.
+As a House emerges victorious from battle, it becomes more valuable for the players who have influence with it. 
+There are many paths to victory for the Dogs of War. While earning influence with the prominent Houses is key, victory may also be achieved by defeating your opponents in battle and earning bountiful rewards and riches.
+
+Now, Cry 'Havoc!', and let slip the Dogs of War.
+
+</description>
+  <yearpublished value="2014" />
+  <minplayers value="3" />
+  <maxplayers value="5" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="120">
+    <results numplayers="1">
+      <result value="Best" numvotes="1" />
+      <result value="Recommended" numvotes="1" />
+      <result value="Not Recommended" numvotes="67" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="2" />
+      <result value="Recommended" numvotes="3" />
+      <result value="Not Recommended" numvotes="69" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="2" />
+      <result value="Recommended" numvotes="33" />
+      <result value="Not Recommended" numvotes="55" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="22" />
+      <result value="Recommended" numvotes="67" />
+      <result value="Not Recommended" numvotes="14" />
+    </results>
+    <results numplayers="5">
+      <result value="Best" numvotes="100" />
+      <result value="Recommended" numvotes="8" />
+      <result value="Not Recommended" numvotes="2" />
+    </results>
+    <results numplayers="5+">
+      <result value="Best" numvotes="4" />
+      <result value="Recommended" numvotes="3" />
+      <result value="Not Recommended" numvotes="40" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 5 players" />
+    <result name="recommmendedwith" value="Recommended with 4–5 players" />
+  </poll-summary>
+  <playingtime value="75" />
+  <minplaytime value="75" />
+  <maxplaytime value="75" />
+  <minage value="14" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="14">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="0" />
+      <result value="5" numvotes="0" />
+      <result value="6" numvotes="0" />
+      <result value="8" numvotes="0" />
+      <result value="10" numvotes="2" />
+      <result value="12" numvotes="5" />
+      <result value="14" numvotes="7" />
+      <result value="16" numvotes="0" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="19">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="0" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="8" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="9" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="2" />
+      <result level="5" value="Unplayable in another language" numvotes="0" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1009" value="Abstract Strategy" />
+  <link type="boardgamecategory" id="1010" value="Fantasy" />
+  <link type="boardgamecategory" id="1026" value="Negotiation" />
+  <link type="boardgamecategory" id="1070" value="Renaissance" />
+  <link type="boardgamecategory" id="1019" value="Wargame" />
+  <link type="boardgamemechanic" id="2080" value="Area Majority / Influence" />
+  <link type="boardgamemechanic" id="2040" value="Hand Management" />
+  <link type="boardgamemechanic" id="2888" value="Tug of War" />
+  <link type="boardgamemechanic" id="2015" value="Variable Player Powers" />
+  <link type="boardgamemechanic" id="2082" value="Worker Placement" />
+  <link type="boardgamefamily" id="22783" value="Admin: Better Description Needed!" />
+  <link type="boardgamefamily" id="103962" value="Card Games: Lane Battler" />
+  <link type="boardgamefamily" id="25158" value="Components: Miniatures" />
+  <link type="boardgamefamily" id="8374" value="Crowdfunding: Kickstarter" />
+  <link type="boardgamefamily" id="73596" value="Digital Implementations: TableTop Simulator Mod (TTS)" />
+  <link type="boardgamefamily" id="5610" value="Theme: Steampunk" />
+  <link type="boardgameexpansion" id="368672" value="Dogs of War: Alhazred" />
+  <link type="boardgameexpansion" id="368674" value="Dogs of War: Count Iago" />
+  <link type="boardgameexpansion" id="368673" value="Dogs of War: Mother Apollonia" />
+  <link type="boardgameexpansion" id="169247" value="Dogs of War: Tactic Cards &amp; Order of Battle Tiles" />
+  <link type="boardgameexpansion" id="368671" value="Dogs of War: Viscount Perceval d'Hiver" />
+  <link type="boardgameaccessory" id="426100" value="Dogs of War: Gold Foil Soldier Deck" />
+  <link type="boardgameaccessory" id="426099" value="Dogs of War: Plastic Soldier Counters" />
+  <link type="boardgameaccessory" id="422365" value="Dogs of War: Sculpted Plastic Coins" />
+  <link type="boardgameimplementation" id="455315" value="Dogs of War: Second Edition" />
+  <link type="boardgamedesigner" id="7640" value="Paolo Mori" />
+  <link type="boardgameartist" id="29422" value="Mathieu Harlaut" />
+  <link type="boardgameartist" id="12028" value="Christophe Madura" />
+  <link type="boardgameartist" id="123975" value="Edu Valls" />
+  <link type="boardgamepublisher" id="34793" value="Cool Mini Or Not" />
+  <link type="boardgamepublisher" id="46732" value="Alis Games" />
+  <link type="boardgamepublisher" id="157" value="asmodee" />
+  <link type="boardgamepublisher" id="2973" value="Edge Entertainment" />
+  <link type="boardgamepublisher" id="27654" value="Pendragon Game Studio" />
+  <link type="boardgamepublisher" id="55584" value="Play to Z" />
+  <link type="boardgamepublisher" id="26720" value="Spaghetti Western Games" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="3749" />
+      <average value="7.51987" />
+      <bayesaverage value="6.70788" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="915" bayesaverage="6.70788" />
+        <rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="512" bayesaverage="6.85936" />
+      </ranks>
+      <stddev value="1.28276" />
+      <median value="0" />
+      <owned value="4705" />
+      <trading value="107" />
+      <wanting value="376" />
+      <wishing value="1912" />
+      <numcomments value="880" />
+      <numweights value="134" />
+      <averageweight value="2.6343" />
+    </ratings>
+  </statistics>
+</item>

@@ -1,0 +1,35 @@
+{
+  "id": 232524,
+  "name": "Welcome to Dino World",
+  "description": "Description from the designer:\n\nBuild and manage your own dinosaur park in this strategic roll and write game for 1 or more players.\n\nRoll dice, draw pens and try not to let any dinosaurs escape!\n\nEach turn players share an expanding dice pool to work through three phases: add dinosaurs and buildings to the park, draw paths connecting attractions to the entrance, and control dinosaurs attempting to escape.\n\nThe game ends whenever a player runs out of space in their park, or has had too many dinosaurs escape.\n\nThe player with the most fame from dinosaurs/attractions and the fewest penalties from breakouts is the winner!\n\nWelcome To DinoWorld is the official game of GenCant 2017!\n\n",
+  "year": 2017,
+  "complexity": 2.375,
+  "players": "2-75",
+  "bgg_rating": 6.71453,
+  "bayes_average": 5.91897,
+  "play_time": "40-70 min",
+  "min_age": 12,
+  "designer": "James O'Connor",
+  "publisher": "(Web published), Alley Cat Games, GaGa Games, Grok Games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/Xb_GYBhu03HqcibwOQmc9w__small/img/Pixt-aCG2DL3YF5FAa-SDtWe_h8=/fit-in/200x150/filters:strip_icc()/pic4264471.jpg",
+  "image": "https://cf.geekdo-images.com/Xb_GYBhu03HqcibwOQmc9w__original/img/bTnIXky5Q9P6srSA7rYxauhYjP8=/0x0/filters:format(jpeg)/pic4264471.jpg",
+  "categories": [
+    "Dice",
+    "Fantasy",
+    "Print & Play"
+  ],
+  "mechanics": [
+    "Dice Rolling",
+    "Enclosure",
+    "Line Drawing",
+    "Paper-and-Pencil"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 1278,
+  "owned": 2722,
+  "wishing": 395,
+  "trading": 101,
+  "wanting": 41
+}

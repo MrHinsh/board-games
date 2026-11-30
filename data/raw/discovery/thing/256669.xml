@@ -1,0 +1,115 @@
+<item type="boardgame" id="256669">
+  <thumbnail>https://cf.geekdo-images.com/bS-Yb_S4EMEDf4m1WQPg0w__small/img/ZJAhQH-HUzc-aivxeGgf1ZcbcZQ=/fit-in/200x150/filters:strip_icc()/pic4223961.jpg</thumbnail>
+  <image>https://cf.geekdo-images.com/bS-Yb_S4EMEDf4m1WQPg0w__original/img/uK4jGujfzbou2iLT_mh49RhhN7k=/0x0/filters:format(jpeg)/pic4223961.jpg</image>
+  <name type="primary" sortindex="1" value="Scorpius Freighter" />
+  <description>It's been almost one hundred years since the Scorpius system was settled. Over the decades, the Government has taken control of everything. Tens of billions of Sentients live in Scorpius with no hope of advancement, no hope of escape &amp;mdash; except that not everyone in the Government toes the line.
+
+Some still believe in freedom. A few bold freighter captains use the system against itself, handling their sanctioned job duties...as well as a lot of extracurricular activities like smuggling restricted medicines, passing censored information, and facilitating transactions below the Government radar. They are fueling the revolution.
+
+And the revolution is coming.
+
+In Scorpius Freighter, you are a rebellious freighter captain smuggling goods and information to thwart the oppressive government.
+
+
+    Recruit crew: From the back alley brute to the elite educated, they are the best at what they do.
+    Customize ships: Outfit your standard sanctioned freighter with hidden holds and an upgraded cockpit.
+    Smuggle goods: Conduct illegal transactions while dodging the authorities.
+
+
+</description>
+  <yearpublished value="2018" />
+  <minplayers value="2" />
+  <maxplayers value="4" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="12">
+    <results numplayers="1">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="0" />
+      <result value="Not Recommended" numvotes="6" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="2" />
+      <result value="Recommended" numvotes="6" />
+      <result value="Not Recommended" numvotes="1" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="6" />
+      <result value="Recommended" numvotes="4" />
+      <result value="Not Recommended" numvotes="1" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="2" />
+      <result value="Recommended" numvotes="7" />
+      <result value="Not Recommended" numvotes="1" />
+    </results>
+    <results numplayers="4+">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="0" />
+      <result value="Not Recommended" numvotes="6" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 3 players" />
+    <result name="recommmendedwith" value="Recommended with 2–4 players" />
+  </poll-summary>
+  <playingtime value="75" />
+  <minplaytime value="45" />
+  <maxplaytime value="75" />
+  <minage value="14" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="3">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="0" />
+      <result value="5" numvotes="0" />
+      <result value="6" numvotes="0" />
+      <result value="8" numvotes="0" />
+      <result value="10" numvotes="2" />
+      <result value="12" numvotes="1" />
+      <result value="14" numvotes="0" />
+      <result value="16" numvotes="0" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="2">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="0" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="0" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="2" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="0" />
+      <result level="5" value="Unplayable in another language" numvotes="0" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1016" value="Science Fiction" />
+  <link type="boardgamecategory" id="1011" value="Transportation" />
+  <link type="boardgamemechanic" id="2041" value="Open Drafting" />
+  <link type="boardgamemechanic" id="2813" value="Rondel" />
+  <link type="boardgamemechanic" id="2004" value="Set Collection" />
+  <link type="boardgamemechanic" id="2002" value="Tile Placement" />
+  <link type="boardgamemechanic" id="2015" value="Variable Player Powers" />
+  <link type="boardgamedesigner" id="69007" value="Matthew Dunstan" />
+  <link type="boardgamedesigner" id="11241" value="David Short" />
+  <link type="boardgameartist" id="24841" value="Víctor Pérez Corbella" />
+  <link type="boardgameartist" id="15317" value="Jay Epperson" />
+  <link type="boardgamepublisher" id="396" value="Alderac Entertainment Group" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="748" />
+      <average value="6.87947" />
+      <bayesaverage value="5.82579" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="4610" bayesaverage="5.82579" />
+        <rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="1874" bayesaverage="5.9225" />
+      </ranks>
+      <stddev value="1.26036" />
+      <median value="0" />
+      <owned value="1524" />
+      <trading value="132" />
+      <wanting value="26" />
+      <wishing value="275" />
+      <numcomments value="225" />
+      <numweights value="16" />
+      <averageweight value="2.375" />
+    </ratings>
+  </statistics>
+</item>

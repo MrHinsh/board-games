@@ -1,0 +1,38 @@
+{
+  "id": 331401,
+  "name": "Dog Park",
+  "description": "Welcome to Dog Park, a mid-weight, competitive set-collection and point-to-point movement game in which players take on the role of dog walkers who recruit, walk, and care for their dogs over four rounds. Each round is split into four phases:\n\n\n     Recruitment Phase: Players compete in two rounds of offers to add dogs to their kennels. Offers are made with players' reputation (victory points), so must be placed wisely.\n     Selection Phase: Players decide which dogs to place on their lead to walk this round.\n     Walking Phase: Players journey through the dog park with their fellow walkers, collecting resources, earning reputation, and interacting with other walkers.\n     Home Time Phase: Players earn reputation for their walked dogs, and lose reputation for any unwalked dogs in their kennel.\n\n\nPlayers must choose their routes and dogs carefully to earn the best reputation and prove they are the most accomplished walker of them all. At the end of the game, the player with the most reputation wins.\n\n&mdash;description from the publisher\n\n",
+  "year": 2022,
+  "complexity": 2.1594,
+  "players": "1-4",
+  "bgg_rating": 6.85494,
+  "bayes_average": 6.30596,
+  "play_time": "40-80 min",
+  "min_age": 10,
+  "designer": "Lottie Hazell, Jack Hazell",
+  "publisher": "Birdwood Games, Engames, Galakta, Gameology (Gameology Romania), Games7Days, Gémklub, Hobby World, iHRYsko, Kobold Spieleverlag, Last Level, Little Rocket Games, Lucky Duck Games, MINDOK",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/cCAAceyvbbqMXqX5QgwSmQ__small/img/jrjnG4MTuOgIs_Z4l_W-P7Hy0ME=/fit-in/200x150/filters:strip_icc()/pic6257426.jpg",
+  "image": "https://cf.geekdo-images.com/cCAAceyvbbqMXqX5QgwSmQ__original/img/xf9bMEHqyjw8QO2NgC6arF5jOnQ=/0x0/filters:format(jpeg)/pic6257426.jpg",
+  "categories": [
+    "Animals",
+    "Card Game"
+  ],
+  "mechanics": [
+    "Auction / Bidding",
+    "Point to Point Movement",
+    "Set Collection",
+    "Solo / Solitaire Game",
+    "Track Movement",
+    "Variable Set-up",
+    "Victory Points as a Resource",
+    "Worker Placement"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 4151,
+  "owned": 9123,
+  "wishing": 1300,
+  "trading": 167,
+  "wanting": 99
+}

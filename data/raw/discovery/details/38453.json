@@ -1,0 +1,41 @@
+{
+  "id": 38453,
+  "name": "Space Alert",
+  "description": "Space Alert is a cooperative team survival game. Players become crew members of a small spaceship scanning dangerous sectors of the galaxy. The missions last just 10 real-time minutes (hyperspace jump, sector scan, hyperspace jump back) and the only task the players have is to protect their ship.\n\nDuring play, the central computer will announce the presence of various threats on one of the supplied 10 minute soundtracks that also acts as a game timer. The threats vary from space battleships and interceptors to different interstellar monsters and abominations, asteroids or even intruders and malfunctions on the spaceship. Players have to agree who will take care of which task and coordinate their actions (moving around the ship, firing weapons, distributing energy, using battlebots to deal with intruders, launching guided missiles, etc.) in real time to defend the ship. Only a well-working team can survive 10 minutes and make the jump back to safety.\n\nThe game offers several difficulty levels, huge variability and a unique experience for one to five player teams. One mission lasts only about 30 minutes, including setup and evaluation.\n\n(Based on a description from Czech Games Edition)\n\n",
+  "year": 2008,
+  "complexity": 2.9699,
+  "players": "1-5",
+  "bgg_rating": 7.37426,
+  "bayes_average": 7.10231,
+  "play_time": "30 min",
+  "min_age": 12,
+  "designer": "Vlaada Chvátil",
+  "publisher": "Czech Games Edition (CGE), Albi, asmodee, Devir, Heidelberger Spieleverlag, HomoLudicus, IELLO, Magellan, New Games Order, LLC, One Moment Games, Quined White Goblin Games, Rebel Sp. z o.o., Red Glove, Rio Grande Games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/tinE1f2lauIsEL4aC9aU-w__small/img/9tewdwxUKcqikj0QlVSUmwRPK68=/fit-in/200x150/filters:strip_icc()/pic384313.jpg",
+  "image": "https://cf.geekdo-images.com/tinE1f2lauIsEL4aC9aU-w__original/img/ccy5tGJK7WF9B6ykayJEm5cReTM=/0x0/filters:format(jpeg)/pic384313.jpg",
+  "categories": [
+    "Electronic",
+    "Real-time",
+    "Science Fiction",
+    "Space Exploration"
+  ],
+  "mechanics": [
+    "Action Queue",
+    "Area Movement",
+    "Cooperative Game",
+    "Elapsed Real Time Ending",
+    "Hand Management",
+    "Programmed Movement",
+    "Real-Time",
+    "Simultaneous Action Selection",
+    "Solo / Solitaire Game"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 16639,
+  "owned": 24228,
+  "wishing": 5498,
+  "trading": 823,
+  "wanting": 684
+}

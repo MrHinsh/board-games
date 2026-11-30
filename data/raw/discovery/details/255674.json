@@ -1,0 +1,35 @@
+{
+  "id": 255674,
+  "name": "Imhotep: The Duel",
+  "description": "The competition of the builders continues in Imhotep: The Duel!\n\nIn this game, players take on the roles of Nefertiti and Akhenaten, one of Egypt's most famous royal couples. Game pieces must be cleverly placed so that players can unload the most valuable tiles from the six boats. While this is happening, each player builds their own four monuments in order to gain as many fame points as possible.\n\n",
+  "year": 2018,
+  "complexity": 1.9459,
+  "players": "2",
+  "bgg_rating": 7.03855,
+  "bayes_average": 6.40689,
+  "play_time": "30 min",
+  "min_age": 10,
+  "designer": "Phil Walker-Harding",
+  "publisher": "KOSMOS, IELLO, IntelliGames.BG, Thames & Kosmos, White Goblin Games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/EZ_6hP3PPQxF8oEkOZ1qng__small/img/Ir14CaCv7g1dSMAy6PdBRBV5AFY=/fit-in/200x150/filters:strip_icc()/pic4597146.jpg",
+  "image": "https://cf.geekdo-images.com/EZ_6hP3PPQxF8oEkOZ1qng__original/img/QLGzyao7nE2s7Wr5wtZsRgjY5Yk=/0x0/filters:format(jpeg)/pic4597146.jpg",
+  "categories": [
+    "Ancient"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Modular Board",
+    "Set Collection",
+    "Worker Placement"
+  ],
+  "reimplements": [
+    191862
+  ],
+  "reimplemented_by": [],
+  "num_ratings": 3565,
+  "owned": 7876,
+  "wishing": 916,
+  "trading": 161,
+  "wanting": 99
+}

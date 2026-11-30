@@ -1,0 +1,40 @@
+{
+  "id": 28086,
+  "name": "Age of War",
+  "description": "Age of War, also known as Risk Express or Camarades, is a quick-playing game of conquest. Fourteen cards are laid out at the start of the game, each showing the symbols required to claim this card, with the symbols separated into battle lines. The cards are grouped into sets, with sets varying in size from one to four cards.\n\nA player starts their turn by rolling seven dice, the six sides of which show different symbols. They then select a card and uses the symbols rolled to conquer exactly one of the battle lines on this card (by placing the appropriate dice on that line). If they can do this, they then roll the remaining dice, ideally conquering another line; if they cannot conquer a line, they remove one die from play, the rolls again. Their turn ends when either they conquer every line on the card (in which case they claims it) or they no longer have dice available to roll.\n\nEach card is worth a number of victory points. You can conquer cards owned by other players, but you need to conquer an additional line to do so. If a player has claimed all the cards from one set, however, those castles are secure and can no longer be stolen. What's more, these cards are now also worth more points.\n\nWhen the last card is claimed, players tally the points from the cards they have claimed, and whoever has the highest score wins.\n\n",
+  "year": 2006,
+  "complexity": 1.1493,
+  "players": "2-6",
+  "bgg_rating": 6.43631,
+  "bayes_average": 6.20339,
+  "play_time": "15-30 min",
+  "min_age": 8,
+  "designer": "Reiner Knizia",
+  "publisher": "Fantasy Flight Games, Hasbro, Arclight Games, cutia.ro, Delta Vision Publishing, Edge Entertainment, Gameland 游戏大陆, Games7Days, Giochi Uniti, Heidelberger Spieleverlag, Offline Editions, Parker Brothers, Parker Spiele, Le Passe Temps, Precisamente, UpDown Juegos, Yaofish Games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/ckMBSPJ-KFsvS_jTXmfcmQ__small/img/0JFF-fSihFY4mld7Vj409oUWB1Y=/fit-in/200x150/filters:strip_icc()/pic1977202.jpg",
+  "image": "https://cf.geekdo-images.com/ckMBSPJ-KFsvS_jTXmfcmQ__original/img/KfVmlW3EliwTP4cUE5iggb-eUBw=/0x0/filters:format(jpeg)/pic1977202.jpg",
+  "categories": [
+    "Ancient",
+    "Dice",
+    "Medieval",
+    "Political",
+    "Territory Building",
+    "Wargame"
+  ],
+  "mechanics": [
+    "Dice Rolling",
+    "Die Icon Resolution",
+    "Push Your Luck",
+    "Re-rolling and Locking",
+    "Set Collection",
+    "Take That"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 9605,
+  "owned": 14599,
+  "wishing": 1297,
+  "trading": 276,
+  "wanting": 236
+}

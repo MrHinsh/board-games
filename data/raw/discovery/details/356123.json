@@ -1,0 +1,34 @@
+{
+  "id": 356123,
+  "name": "Turing Machine",
+  "description": "\"Codes are a puzzle. A game, just like any other game.\"\n\n- Alan Turing in The Imitation Game.\n\nTuring Machine is a fascinating and competitive deduction game. It offers a unique experience of questioning a proto-computer that works without electricity or any sort of technology, paving the way for a new generation of deduction games.\n\nThe Goal? Find the secret code before the other players, by cleverly questioning the machine. With Turing Machine, you&rsquo;ll use an analog computer with unique components made of never-before-seen perforated cards.\nThe game offers more than seven million problems from simple to mind-staggeringly complex combinations, making the gameplay practically endless!\n\nIncluding the original competitive mode, you can combine your brain power as a team or try to beat the game itself while playing solo.\n\nAre you ready for an intense cerebral gaming experience?\n\n",
+  "year": 2022,
+  "complexity": 2.5265,
+  "players": "1-4",
+  "bgg_rating": 7.58771,
+  "bayes_average": 7.17629,
+  "play_time": "20 min",
+  "min_age": 14,
+  "designer": "Fabien Gridel, Yoann Levet",
+  "publisher": "Scorpion Masqué, CMON Global Limited, Galápagos Jogos, Geekach LLC, GoKids 玩樂小子, HUCH!, Kaissa Chess & Games, Lucky Duck Games, Midnight Jungle, MINDOK, Reflexshop, Sugorokuya, Tabletop KZ, Tranjis Games, Well Designed Game",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/un5yundwtC6q1U9gWTY8Yw__small/img/I4QR01ZS6TTIHgW3UpdOYvePRxQ=/fit-in/200x150/filters:strip_icc()/pic6883492.png",
+  "image": "https://cf.geekdo-images.com/un5yundwtC6q1U9gWTY8Yw__original/img/wFqPVYmL1i9rc426afzYana7ZnE=/0x0/filters:format(png)/pic6883492.png",
+  "categories": [
+    "Deduction",
+    "Math",
+    "Spies / Secret Agents"
+  ],
+  "mechanics": [
+    "Deduction",
+    "Paper-and-Pencil",
+    "Solo / Solitaire Game"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 11205,
+  "owned": 20824,
+  "wishing": 4877,
+  "trading": 259,
+  "wanting": 359
+}

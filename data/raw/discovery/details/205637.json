@@ -1,0 +1,52 @@
+{
+  "id": 205637,
+  "name": "Arkham Horror: The Card Game",
+  "description": "Something evil stirs in Arkham, and only you can stop it. Blurring the traditional lines between role-playing and card game experiences, Arkham Horror: The Card Game is a Living Card Game of Lovecraftian mystery, monsters, and madness!\n\nArkham Horror: The Card Game is a cooperative game where investigators work together to unravel arcane mysteries and conspiracies, while simultaneously overcoming the personal demons that haunt their past. Each player takes on the role of a single investigator and builds a deck around that investigator&rsquo;s abilities. A series of interrelated scenarios creates a narrative campaign through which a broader mystery is unraveled. In each of these scenarios, the investigators move through and explore a number of menacing locations, look for clues that enable them to advance the story, and attempt to evade or defeat the treacherous forces of the Mythos.\n\nEach game is a single scenario during which the investigators are gathering clues and working to unravel a mystery. As the investigators advance through a scenario, they might reach a resolution. Typically, a scenario ends by advancing either the act deck or the agenda deck. If the investigators advance the act deck, the scenario&rsquo;s resolution is typically favorable (and can be considered a &ldquo;win&rdquo;); other resolutions are usually less favorable and leave the investigators in a more dire situation. When any encounter card triggers a resolution, the players have completed the scenario and should refer to the resolution text that matches that number in the Campaign Guide to discover what happens next.\n\nThe basic mode of play in Arkham LCG is the campaign where players move through all scenarios to a final conclusion. All your choices and actions have consequences that reach far beyond the immediate resolution of the scenario at hand &mdash; and your actions may earn you valuable experience with which you can better prepare yourself for the adventures that still lie before you.\n\n",
+  "year": 2016,
+  "complexity": 3.5661,
+  "players": "1-2",
+  "bgg_rating": 8.11498,
+  "bayes_average": 7.88729,
+  "play_time": "60-120 min",
+  "min_age": 14,
+  "designer": "Nate French, MJ Newman",
+  "publisher": "Fantasy Flight Games, Arclight Games, asmodee, Asterion Press, Edge Entertainment, Galakta, Heidelberger Spieleverlag, Hobby World, Korea Boardgames, Ігромаг",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/B5F5ulz0UivNgrI9Ky0euA__small/img/L8ouPl5jv2Ye9MC4R_Os2zSGigE=/fit-in/200x150/filters:strip_icc()/pic3122349.jpg",
+  "image": "https://cf.geekdo-images.com/B5F5ulz0UivNgrI9Ky0euA__original/img/guEKCewM_2e5ugltSN3dTSwdZJI=/0x0/filters:format(jpeg)/pic3122349.jpg",
+  "categories": [
+    "Adventure",
+    "Card Game",
+    "Collectible Components",
+    "Exploration",
+    "Horror",
+    "Novel-based"
+  ],
+  "mechanics": [
+    "Action Points",
+    "Area Movement",
+    "Communication Limits",
+    "Cooperative Game",
+    "Deck Construction",
+    "Events",
+    "Hand Management",
+    "Map Deformation",
+    "Modular Board",
+    "Player Elimination",
+    "Push Your Luck",
+    "Role Playing",
+    "Scenario / Mission / Campaign Game",
+    "Solo / Solitaire Game",
+    "Stat Check Resolution",
+    "Variable Player Powers"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    359609
+  ],
+  "num_ratings": 48488,
+  "owned": 84509,
+  "wishing": 11844,
+  "trading": 1172,
+  "wanting": 714
+}

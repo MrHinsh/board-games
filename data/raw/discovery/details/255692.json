@@ -1,0 +1,40 @@
+{
+  "id": 255692,
+  "name": "New Frontiers",
+  "description": "In New Frontiers, a standalone game in the Race for the Galaxy family, players build galactic empires by selecting, in turn, an action that everyone may do, with only the selecting player gaining that action's bonus.\n\nThe developments to be used are determined during setup, allowing players to make strategic plans based on them before play begins. One group of eight developments is always in play. The game includes a suggested set of sixteen additional developments for your first game; in later games, players randomly select which side of eight double-sided \"small\" developments and eight double-sided \"large\" 9-cost developments to use during setup.\n\nMany worlds that players can acquire have special powers, with these worlds being drawn from a bag during the Explore phase. Unlike in Race, in New Frontiers worlds need colonists to be settled, in addition to either payments or conquest.\n\nSome worlds are \"windfall\" worlds and receive a good upon being settled. Others are production worlds and receive goods when the Produce action is selected. Goods can be traded for credits or consumed for victory points.\n\nPlay continues until one or more of four game ending conditions is reached. After all actions for that round have been done, the player with the most victory points from settled worlds, developments, 9-cost development bonuses, and VP chips earned from consuming goods wins.\n\n",
+  "year": 2018,
+  "complexity": 2.9701,
+  "players": "2-5",
+  "bgg_rating": 7.37968,
+  "bayes_average": 6.70866,
+  "play_time": "45-75 min",
+  "min_age": 14,
+  "designer": "Thomas Lehmann",
+  "publisher": "Rio Grande Games, Gigamic, Hobby Japan, Korea Boardgames, Portal Games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/yiBNj7FQx_H_Q0JSJLwycw__small/img/QGJS7HdKYi7jCt6xn7GRbFyRK50=/fit-in/200x150/filters:strip_icc()/pic4195323.jpg",
+  "image": "https://cf.geekdo-images.com/yiBNj7FQx_H_Q0JSJLwycw__original/img/NHq_4xd8NhHeSx2dGjST68ZSIgo=/0x0/filters:format(jpeg)/pic4195323.jpg",
+  "categories": [
+    "Science Fiction",
+    "Space Exploration"
+  ],
+  "mechanics": [
+    "Action Drafting",
+    "Follow",
+    "Increase Value of Unchosen Resources",
+    "Open Drafting",
+    "Race",
+    "Turn Order: Claim Action",
+    "Variable Phase Order",
+    "Variable Player Powers"
+  ],
+  "reimplements": [
+    28143
+  ],
+  "reimplemented_by": [],
+  "num_ratings": 4415,
+  "owned": 6038,
+  "wishing": 1815,
+  "trading": 189,
+  "wanting": 285
+}

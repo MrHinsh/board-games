@@ -1,0 +1,47 @@
+{
+  "id": 120677,
+  "name": "Terra Mystica",
+  "description": "In the land of Terra Mystica dwell 14 different peoples in seven landscapes, and each group is bound to its own home environment, so to develop and grow, they must terraform neighboring landscapes into their home environments in competition with the other groups.\n\nTerra Mystica is a full information game, without any luck, that rewards strategic planning. Each player governs one of the 14 groups. With subtlety and craft, the player must attempt to rule as great an area as possible and to develop that group's skills. There are also four religious cults in which you can progress. To do all that, each group has special skills and abilities.\n\nTaking turns, the players execute their actions on the resources they have at their disposal. Different buildings allow players to develop different resources. Dwellings allow for more workers. Trading houses allow players to make money. Strongholds unlock a group's special ability, and temples allow you to develop religion and your terraforming and seafaring skills. Buildings can be upgraded: Dwellings can be developed into trading houses; trading houses can be developed into strongholds or temples; one temple can be upgraded to become a sanctuary. Each group must also develop its terraforming skill and its skill with boats to use the rivers. The groups in question, along with their home landscape, are:\n\n\n    Desert (Fakirs, Nomads)\n    Plains (Halflings, Cultists)\n    Swamp (Alchemists, Darklings)\n    Lake (Mermaids, Swarmlings)\n    Forest (Witches, Auren)\n    Mountain (Dwarves, Engineers)\n    Wasteland (Giants, Chaos Magicians)\n\n\nProximity to other groups is a double-edged sword in Terra Mystica. Being close to other groups gives you extra power, but it also means that expanding is more difficult...\n\nTerra Mystica FAQ\n\n",
+  "year": 2012,
+  "complexity": 3.972,
+  "players": "2-5",
+  "bgg_rating": 8.02816,
+  "bayes_average": 7.85227,
+  "play_time": "60-150 min",
+  "min_age": 12,
+  "designer": "Jens Drögemüller, Helge Ostertag",
+  "publisher": "Feuerland Spiele, Bard Centrum Gier, Capstone Games, Cranio Creations, Devir, Filosofia Éditions, FunBox Jogos, Gémklub, HomoLudicus, Mandala Jogos, MINDOK, Swan Panasia Co., Ltd., テンデイズゲームズ (TendaysGames), White Goblin Games, Z-Man Games, Zvezda",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/bre12I1YiXkZr7elvriz4A__small/img/GW-ip0dfeAee7KQqJ04SRZxF1lg=/fit-in/200x150/filters:strip_icc()/pic5375624.jpg",
+  "image": "https://cf.geekdo-images.com/bre12I1YiXkZr7elvriz4A__original/img/_dZS7fVfdc4DhJPbqnDpwTT4uF0=/0x0/filters:format(jpeg)/pic5375624.jpg",
+  "categories": [
+    "Civilization",
+    "Economic",
+    "Fantasy",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Chaining",
+    "End Game Bonuses",
+    "Hexagon Grid",
+    "Income",
+    "Increase Value of Unchosen Resources",
+    "Network and Route Building",
+    "Tech Trees / Tech Tracks",
+    "Turn Order: Pass Order",
+    "Variable Player Powers",
+    "Variable Set-up",
+    "Victory Points as a Resource"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    383179,
+    220308,
+    364186
+  ],
+  "num_ratings": 51622,
+  "owned": 55738,
+  "wishing": 14578,
+  "trading": 939,
+  "wanting": 1489
+}

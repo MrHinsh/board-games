@@ -1,0 +1,32 @@
+{
+  "id": 171226,
+  "name": "Starfighter",
+  "description": "Starfighter is a two-player-only game of space combat in which each player tries to assemble card combinations that deliver effective attacks on the opponent.\n\nThe original feature of the game is the fact that an effect will be triggered every time it becomes visible, that is, either when a player plays the card or when the effect icon becomes visible again after being covered. Room for combos!\n\n",
+  "year": 2015,
+  "complexity": 2.7742,
+  "players": "2",
+  "bgg_rating": 6.65096,
+  "bayes_average": 5.76526,
+  "play_time": "30 min",
+  "min_age": 13,
+  "designer": "Stéphane Boudin",
+  "publisher": "Ystari Games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/XB_3HZ6iPwcm_YOQaVqMlA__small/img/Ledss3plkhotX99vnY4Kcn4RL5k=/fit-in/200x150/filters:strip_icc()/pic2628590.jpg",
+  "image": "https://cf.geekdo-images.com/XB_3HZ6iPwcm_YOQaVqMlA__original/img/2xVTV9NBx0s_tyiy-sQtFOW7Afk=/0x0/filters:format(jpeg)/pic2628590.jpg",
+  "categories": [
+    "Card Game",
+    "Science Fiction"
+  ],
+  "mechanics": [
+    "Hand Management",
+    "Take That"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 748,
+  "owned": 1850,
+  "wishing": 230,
+  "trading": 144,
+  "wanting": 29
+}

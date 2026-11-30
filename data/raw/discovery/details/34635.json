@@ -1,0 +1,41 @@
+{
+  "id": 34635,
+  "name": "Stone Age",
+  "description": "The \"Stone Age\" times were hard indeed. In their roles as hunters, collectors, farmers, and tool makers, our ancestors worked with their legs and backs straining against wooden plows in the stony earth. Of course, progress did not stop with the wooden plow. People always searched for better tools and more productive plants to make their work more effective.\n\nIn Stone Age, the players live in this time, just as our ancestors did. They collect wood, break stone and wash their gold from the river. They trade freely, expand their village and so achieve new levels of civilization. With a balance of luck and planning, the players compete for food in this pre-historic time.\n\nPlayers use up to ten tribe members each in three phases. In the first phase, players take turns placing their tribe members in regions of the board that they think will benefit them, including the hunt, the trading center, or the quarry. In the second phase, each player activates each of their staffed areas in whatever sequence they choose, in turn order. In the third phase, players must have enough food available to feed their populations, or they face losing resources or points.\n\n",
+  "year": 2008,
+  "complexity": 2.4542,
+  "players": "2-4",
+  "bgg_rating": 7.50748,
+  "bayes_average": 7.37554,
+  "play_time": "60-90 min",
+  "min_age": 10,
+  "designer": "Bernd Brunnhofer",
+  "publisher": "Hans im Glück, 999 Games, asmodee, Bard Centrum Gier, Boardgame Space, Devir, Feelindigo, Filosofia Éditions, Giochi Uniti, HaKubia, Hobby World, Kaissa Chess & Games, Korea Boardgames, Lanlalen, Lautapelit.fi, MINDOK, Möbius Games, Oxygame, Piatnik Distribution, Rio Grande Games, Schmidt Spiele, Stupor Mundi, Swan Panasia Co., Ltd., Z-Man Games, Zvezda",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/elmZegVZ6gp4_5izUgxGQQ__small/img/MXq3DEKWIozO-PmB4S64BiE5fd0=/fit-in/200x150/filters:strip_icc()/pic1632539.jpg",
+  "image": "https://cf.geekdo-images.com/elmZegVZ6gp4_5izUgxGQQ__original/img/cR92Dm6yQ3Lgxt1yR81zUb0ooqQ=/0x0/filters:format(jpeg)/pic1632539.jpg",
+  "categories": [
+    "Dice",
+    "Economic",
+    "Prehistoric"
+  ],
+  "mechanics": [
+    "Action Retrieval",
+    "Contracts",
+    "Dice Rolling",
+    "End Game Bonuses",
+    "Increase Value of Unchosen Resources",
+    "Set Collection",
+    "Turn Order: Progressive",
+    "Worker Placement"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    191004
+  ],
+  "num_ratings": 56521,
+  "owned": 63422,
+  "wishing": 11003,
+  "trading": 689,
+  "wanting": 1428
+}

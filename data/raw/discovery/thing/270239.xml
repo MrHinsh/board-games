@@ -1,0 +1,154 @@
+<item type="boardgame" id="270239">
+  <thumbnail>https://cf.geekdo-images.com/atjJKVYnNTTn1gZ2lbw8bA__small/img/LWKATlCPQOqfF3cJMhrnQxWRuyE=/fit-in/200x150/filters:strip_icc()/pic5631285.png</thumbnail>
+  <image>https://cf.geekdo-images.com/atjJKVYnNTTn1gZ2lbw8bA__original/img/-KJg0tyMdrRyR4OHx6UeDF8pKtU=/0x0/filters:format(png)/pic5631285.png</image>
+  <name type="primary" sortindex="1" value="Moonrakers" />
+  <description>Moonrakers is a game of shipbuilding, temporary alliances, and shrewd negotiation set in a space-faring future. The players form a loose band of mercenaries, but while they are united in name, actual alliances are shaky as players are pitted against each other in the quest to become the new leader of the Moonrakers.
+
+Moonrakers is a deck-building game in which players choose Contracts to attempt alone or with Allies in order to gain Prestige and Credits. After negotiating terms with Allies, players use their decks of Action cards to play Thrusters, Shields, Weapons, Reactors, and Crew to fulfill the requirements on each Contract. Each type of Action card has additional effects such as extra Actions, drawing additional cards, and protecting players from Hazards encountered while attempting Contracts.
+
+Players create powerful decks and gain special abilities by upgrading their ships and hiring Crew Members. This helps them accomplish more difficult and rewarding contracts alone, letting them keep more Prestige and Credits for themselves.
+
+Allies negotiate who will receive the Prestige, Credits, and risk of Hazard from Contracts, but if you don't make your offers enticing enough players may be tempted to betray you! The first player to 10 Prestige wins, but be careful as hazards encountered on Contracts reduce your Prestige!
+
+-description from designer
+
+</description>
+  <yearpublished value="2020" />
+  <minplayers value="1" />
+  <maxplayers value="5" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="98">
+    <results numplayers="1">
+      <result value="Best" numvotes="1" />
+      <result value="Recommended" numvotes="18" />
+      <result value="Not Recommended" numvotes="51" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="3" />
+      <result value="Recommended" numvotes="21" />
+      <result value="Not Recommended" numvotes="49" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="19" />
+      <result value="Recommended" numvotes="59" />
+      <result value="Not Recommended" numvotes="6" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="67" />
+      <result value="Recommended" numvotes="18" />
+      <result value="Not Recommended" numvotes="3" />
+    </results>
+    <results numplayers="5">
+      <result value="Best" numvotes="21" />
+      <result value="Recommended" numvotes="40" />
+      <result value="Not Recommended" numvotes="19" />
+    </results>
+    <results numplayers="5+">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="1" />
+      <result value="Not Recommended" numvotes="55" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 4 players" />
+    <result name="recommmendedwith" value="Recommended with 3–5 players" />
+  </poll-summary>
+  <playingtime value="120" />
+  <minplaytime value="60" />
+  <maxplaytime value="120" />
+  <minage value="14" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="14">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="0" />
+      <result value="5" numvotes="0" />
+      <result value="6" numvotes="0" />
+      <result value="8" numvotes="0" />
+      <result value="10" numvotes="3" />
+      <result value="12" numvotes="11" />
+      <result value="14" numvotes="0" />
+      <result value="16" numvotes="0" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="5">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="0" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="0" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="3" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="2" />
+      <result level="5" value="Unplayable in another language" numvotes="0" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1002" value="Card Game" />
+  <link type="boardgamecategory" id="1016" value="Science Fiction" />
+  <link type="boardgamemechanic" id="2001" value="Action Points" />
+  <link type="boardgamemechanic" id="2664" value="Deck, Bag, and Pool Building" />
+  <link type="boardgamemechanic" id="2072" value="Dice Rolling" />
+  <link type="boardgamemechanic" id="2040" value="Hand Management" />
+  <link type="boardgamemechanic" id="2915" value="Negotiation" />
+  <link type="boardgamemechanic" id="2041" value="Open Drafting" />
+  <link type="boardgamemechanic" id="2661" value="Push Your Luck" />
+  <link type="boardgamemechanic" id="2008" value="Trading" />
+  <link type="boardgamefamily" id="8374" value="Crowdfunding: Kickstarter" />
+  <link type="boardgamefamily" id="100237" value="Game: Moonrakers" />
+  <link type="boardgamefamily" id="59705" value="Misc: LongPack Games" />
+  <link type="boardgameexpansion" id="366450" value="Moonrakers: Binding Ties" />
+  <link type="boardgameexpansion" id="445594" value="Moonrakers: Celestial Crew Cards" />
+  <link type="boardgameexpansion" id="407444" value="Moonrakers: Dark Matter" />
+  <link type="boardgameexpansion" id="387737" value="Moonrakers: First Encounter" />
+  <link type="boardgameexpansion" id="424408" value="Moonrakers: Frontier" />
+  <link type="boardgameexpansion" id="452127" value="Moonrakers: Gencon 2025 Promo Crew Cards" />
+  <link type="boardgameexpansion" id="426274" value="Moonrakers: Intrepid" />
+  <link type="boardgameexpansion" id="433335" value="Moonrakers: Marauders" />
+  <link type="boardgameexpansion" id="366452" value="Moonrakers: Nomad" />
+  <link type="boardgameexpansion" id="366451" value="Moonrakers: Overload" />
+  <link type="boardgameexpansion" id="409045" value="Moonrakers: Starfall" />
+  <link type="boardgameexpansion" id="367402" value="Moonrakers: The Endless" />
+  <link type="boardgameexpansion" id="333584" value="Moonrakers: The Shard" />
+  <link type="boardgameexpansion" id="367893" value="Moonrakers: Titan Edition (w/o base game)" />
+  <link type="boardgameexpansion" id="460741" value="Moonrakers: Vanguard Micro-expansion" />
+  <link type="boardgameaccessory" id="432299" value="Moonrakers: Ada Massa Foil Alternate Art Promo Card" />
+  <link type="boardgameaccessory" id="337731" value="Moonrakers: Armory &amp; Dispatch Mats" />
+  <link type="boardgameaccessory" id="459840" value="Moonrakers: B3-AR Promo Card" />
+  <link type="boardgameaccessory" id="388049" value="Moonrakers: Extra Hazard Dice" />
+  <link type="boardgameaccessory" id="435745" value="Moonrakers: Extra Metal Coins" />
+  <link type="boardgameaccessory" id="388050" value="Moonrakers: Gold Holo Moro Mada" />
+  <link type="boardgameaccessory" id="360935" value="Moonrakers: Hematite Hazard Dice" />
+  <link type="boardgameaccessory" id="417454" value="Moonrakers: Holo Pack" />
+  <link type="boardgameaccessory" id="451873" value="Moonrakers: Lila al Bindar Foil Promo" />
+  <link type="boardgameaccessory" id="405798" value="Moonrakers: Meg Gallak Foil Promo" />
+  <link type="boardgameaccessory" id="367399" value="Moonrakers: Metal Faction Rep Tokens" />
+  <link type="boardgameaccessory" id="367400" value="Moonrakers: Metal IOsphere Tokens" />
+  <link type="boardgameaccessory" id="355084" value="Moonrakers: Metal Ship Minis" />
+  <link type="boardgameaccessory" id="367398" value="Moonrakers: Negotiation Board" />
+  <link type="boardgameaccessory" id="367401" value="Moonrakers: Nomad Navigation Mat" />
+  <link type="boardgamecompilation" id="438924" value="Moonrakers: Titan Edition" />
+  <link type="boardgamedesigner" id="114961" value="Max Anderson" />
+  <link type="boardgamedesigner" id="137869" value="Zac Dixon" />
+  <link type="boardgamedesigner" id="114962" value="Austin Harrison" />
+  <link type="boardgameartist" id="142362" value="Lunar Saloon" />
+  <link type="boardgamepublisher" id="46512" value="IV Studio" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="4336" />
+      <average value="7.67033" />
+      <bayesaverage value="6.777" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="802" bayesaverage="6.777" />
+        <rank type="family" id="5496" name="thematic" friendlyname="Thematic Rank" value="195" bayesaverage="6.91232" />
+        <rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="507" bayesaverage="6.86495" />
+      </ranks>
+      <stddev value="1.53634" />
+      <median value="0" />
+      <owned value="6877" />
+      <trading value="96" />
+      <wanting value="386" />
+      <wishing value="3381" />
+      <numcomments value="922" />
+      <numweights value="98" />
+      <averageweight value="2.4796" />
+    </ratings>
+  </statistics>
+</item>

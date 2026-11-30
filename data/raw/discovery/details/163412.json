@@ -1,0 +1,44 @@
+{
+  "id": 163412,
+  "name": "Patchwork",
+  "description": "In Patchwork, two players compete to build the most aesthetic (and high-scoring) patchwork quilt on a personal 9x9 game board. To start play, lay out all of the patches at random in a circle and place a marker directly clockwise of the 2-1 patch. Each player takes five buttons &mdash; the currency/points in the game &mdash; and someone is chosen as the start player.\n\nOn a turn, a player either purchases one of the three patches standing clockwise of the spool or passes. To purchase a patch, you pay the cost in buttons shown on the patch, move the spool to that patch's location in the circle, add the patch to your game board, then advance your time token on the time track a number of spaces equal to the time shown on the patch. You're free to place the patch anywhere on your board that doesn't overlap other patches, but you probably want to fit things together as tightly as possible. If your time token is behind or on top of the other player's time token, then you take another turn; otherwise the opponent now goes. Instead of purchasing a patch, you can choose to pass; to do this, you move your time token to the space immediately in front of the opponent's time token, then take one button from the bank for each space you moved.\n\nIn addition to a button cost and time cost, each patch also features 0-3 buttons, and when you move your time token past a button on the time track, you earn \"button income\": sum the number of buttons depicted on your personal game board, then take this many buttons from the bank.\n\nWhat's more, the time track depicts five 1x1 patches on it, and during set-up you place five actual 1x1 patches on these spaces. Whoever first passes a patch on the time track claims this patch and immediately places it on his game board.\n\nAdditionally, the first player to completely fill in a 7x7 square on his game board earns a bonus tile worth 7 extra points at the end of the game. (Of course, this doesn't happen in every game.)\n\nWhen a player takes an action that moves his time token to the central square of the time track, he takes one final button income from the bank. Once both players are in the center, the game ends and scoring takes place. Each player scores one point per button in his possession, then loses two points for each empty square on his game board. Scores can be negative. The player with the most points wins.\n\n",
+  "year": 2014,
+  "complexity": 1.5998,
+  "players": "2",
+  "bgg_rating": 7.57449,
+  "bayes_average": 7.46778,
+  "play_time": "15-30 min",
+  "min_age": 8,
+  "designer": "Uwe Rosenberg",
+  "publisher": "Lookout Games, 999 Games, asmodee, Brain Games, Compaya.hu: Gamer Café Kft., CrowD Games, Dragonfly Publishing, Funforge, Galápagos Jogos, GeGe Co. Ltd., GoKids 玩樂小子, Hobby Japan, Kaissa Chess & Games, Kilogames, Korea Boardgames, Lacerta, Lautapelit.fi, Liam Games, Lord of Boards, Ludicus Games, Ludofy Creative, Maldito Games, Mayfair Games, MINDOK, NeoTroy Games, Rebel Sp. z o.o., Tower Tactic Games, uplay.it edizioni",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/xNSaIHCKr_cc7Q2rQSSJPQ__small/img/9Kf3YKiVIJxd_EbqJEJFdlGfj7I=/fit-in/200x150/filters:strip_icc()/pic9273518.jpg",
+  "image": "https://cf.geekdo-images.com/xNSaIHCKr_cc7Q2rQSSJPQ__original/img/HJJdVosBV35kj8pQ6wmQMiJRhVA=/0x0/filters:format(jpeg)/pic9273518.jpg",
+  "categories": [
+    "Abstract Strategy",
+    "Economic",
+    "Puzzle"
+  ],
+  "mechanics": [
+    "Grid Coverage",
+    "Income",
+    "Open Drafting",
+    "Rondel",
+    "Square Grid",
+    "Tile Placement",
+    "Turn Order: Stat-Based",
+    "Turn Order: Time Track",
+    "Victory Points as a Resource"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    264239,
+    246639,
+    362693
+  ],
+  "num_ratings": 75565,
+  "owned": 126063,
+  "wishing": 10691,
+  "trading": 888,
+  "wanting": 730
+}

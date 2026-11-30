@@ -1,0 +1,36 @@
+{
+  "id": 369258,
+  "name": "Isle of Skye: Big Box",
+  "description": "Get the full load (minus 4 expansions) of the modern classic tile-laying game with the Isle of Skye Big Box! The Big Box contains the award-winning Isle of Skye base game (Kennerspiel des Jahres 2016), the Druids expansion, and additional scoring and tunnel tiles. A new addition is the mini-expansion Randgebiete.\n\nIn the game, you embody one leader of each of the five traditional Scottish clans. You create your own small empire in order to gain the necessary victory points. But in each game only four of the included 24 score cards are in play. This makes each game different and requires different tactics and strategies.\n\nIn each round you can buy one of the tiles of a fellow player. Face down, all players simultaneously set the prices of the pieces they offer. A high price can lead to prosperity and much needed money. However, if no buyer can be found, the seller must add the tile to his empire himself and give up the money he has invested. In the end, the player who has scored the most victory points wins.\n\n&mdash;description from the publisher (translated)\n\nThe \"Randgebiete\"/ borderland expansion is a module that can be added to any game, alone or together with the expansions.\n\nEvery player starts with the same 6 borderland tiles in their supply. There are two tiles each of water, mountain, and land.\nEach of them has only two sides for connections and two already closed borders.\nIn each round, when you place your other tiles, you may also place one borderland tile connected to at least one other tile. If it&rsquo;s connected to other tiles on both sides, it gets flipped to the better side with more scoring symbols (like cows, sheep) on it.\nNo tile may be placed touching one of the other two sides with closed borders.\n\n",
+  "year": 2022,
+  "complexity": 2.1579,
+  "players": "2-5",
+  "bgg_rating": 7.92484,
+  "bayes_average": 5.99719,
+  "play_time": "60 min",
+  "min_age": 8,
+  "designer": "Andreas Pelikan, Alexander Pfister",
+  "publisher": "Lookout Games, Hobby Game Mall",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/yppfyHm2fcjPnEE3JPma4g__small/img/zoIlkS-6YRd7iSgNWBS3EEiK7QU=/fit-in/200x150/filters:strip_icc()/pic7244974.jpg",
+  "image": "https://cf.geekdo-images.com/yppfyHm2fcjPnEE3JPma4g__original/img/LJMGFusnxqjEaTzuzUDAYsEpYOM=/0x0/filters:format(jpeg)/pic7244974.jpg",
+  "categories": [
+    "Economic",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Auction / Bidding",
+    "Catch the Leader",
+    "I Cut, You Choose",
+    "Set Collection",
+    "Tile Placement",
+    "Turn Order: Progressive"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 638,
+  "owned": 2170,
+  "wishing": 432,
+  "trading": 24,
+  "wanting": 89
+}

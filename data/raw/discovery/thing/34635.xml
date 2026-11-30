@@ -1,0 +1,179 @@
+<item type="boardgame" id="34635">
+  <thumbnail>https://cf.geekdo-images.com/elmZegVZ6gp4_5izUgxGQQ__small/img/MXq3DEKWIozO-PmB4S64BiE5fd0=/fit-in/200x150/filters:strip_icc()/pic1632539.jpg</thumbnail>
+  <image>https://cf.geekdo-images.com/elmZegVZ6gp4_5izUgxGQQ__original/img/cR92Dm6yQ3Lgxt1yR81zUb0ooqQ=/0x0/filters:format(jpeg)/pic1632539.jpg</image>
+  <name type="primary" sortindex="1" value="Stone Age" />
+  <name type="alternate" sortindex="1" value="100000 лет до нашей эры" />
+  <name type="alternate" sortindex="3" value="L'Âge de Pierre" />
+  <name type="alternate" sortindex="1" value="Doba kamenná" />
+  <name type="alternate" sortindex="1" value="Epoka Kamienia" />
+  <name type="alternate" sortindex="1" value="L'Âge de Pierre: Un avenir radieux" />
+  <name type="alternate" sortindex="1" value="Stenen Tijdperk" />
+  <name type="alternate" sortindex="1" value="Stone Age: Das Ziel ist dein Weg" />
+  <name type="alternate" sortindex="1" value="Stone Age: L'edat de pedra" />
+  <name type="alternate" sortindex="1" value="Stone Age: L'inizio del viaggio" />
+  <name type="alternate" sortindex="1" value="Stone Age: La Edad de Piedra" />
+  <name type="alternate" sortindex="1" value="Stone Age: Találd meg az utad" />
+  <name type="alternate" sortindex="1" value="Λίθινη Εποχή" />
+  <name type="alternate" sortindex="1" value="Кам'яна доба" />
+  <name type="alternate" sortindex="1" value="Каменный век" />
+  <name type="alternate" sortindex="1" value="עידן האבן" />
+  <name type="alternate" sortindex="1" value="العصر الحجري" />
+  <name type="alternate" sortindex="1" value="อารยธรรมยุคหิน" />
+  <name type="alternate" sortindex="1" value="ストーンエイジ" />
+  <name type="alternate" sortindex="1" value="石器時代" />
+  <name type="alternate" sortindex="1" value="석기시대" />
+  <description>The "Stone Age" times were hard indeed. In their roles as hunters, collectors, farmers, and tool makers, our ancestors worked with their legs and backs straining against wooden plows in the stony earth. Of course, progress did not stop with the wooden plow. People always searched for better tools and more productive plants to make their work more effective.
+
+In Stone Age, the players live in this time, just as our ancestors did. They collect wood, break stone and wash their gold from the river. They trade freely, expand their village and so achieve new levels of civilization. With a balance of luck and planning, the players compete for food in this pre-historic time.
+
+Players use up to ten tribe members each in three phases. In the first phase, players take turns placing their tribe members in regions of the board that they think will benefit them, including the hunt, the trading center, or the quarry. In the second phase, each player activates each of their staffed areas in whatever sequence they choose, in turn order. In the third phase, players must have enough food available to feed their populations, or they face losing resources or points.
+
+</description>
+  <yearpublished value="2008" />
+  <minplayers value="2" />
+  <maxplayers value="4" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="1058">
+    <results numplayers="1">
+      <result value="Best" numvotes="1" />
+      <result value="Recommended" numvotes="25" />
+      <result value="Not Recommended" numvotes="561" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="188" />
+      <result value="Recommended" numvotes="534" />
+      <result value="Not Recommended" numvotes="158" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="286" />
+      <result value="Recommended" numvotes="587" />
+      <result value="Not Recommended" numvotes="25" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="664" />
+      <result value="Recommended" numvotes="249" />
+      <result value="Not Recommended" numvotes="33" />
+    </results>
+    <results numplayers="4+">
+      <result value="Best" numvotes="4" />
+      <result value="Recommended" numvotes="23" />
+      <result value="Not Recommended" numvotes="439" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 4 players" />
+    <result name="recommmendedwith" value="Recommended with 2–4 players" />
+  </poll-summary>
+  <playingtime value="90" />
+  <minplaytime value="60" />
+  <maxplaytime value="90" />
+  <minage value="10" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="317">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="2" />
+      <result value="5" numvotes="4" />
+      <result value="6" numvotes="17" />
+      <result value="8" numvotes="103" />
+      <result value="10" numvotes="137" />
+      <result value="12" numvotes="48" />
+      <result value="14" numvotes="5" />
+      <result value="16" numvotes="1" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="254">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="250" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="4" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="0" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="0" />
+      <result level="5" value="Unplayable in another language" numvotes="0" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1017" value="Dice" />
+  <link type="boardgamecategory" id="1021" value="Economic" />
+  <link type="boardgamecategory" id="1036" value="Prehistoric" />
+  <link type="boardgamemechanic" id="2839" value="Action Retrieval" />
+  <link type="boardgamemechanic" id="2912" value="Contracts" />
+  <link type="boardgamemechanic" id="2072" value="Dice Rolling" />
+  <link type="boardgamemechanic" id="2875" value="End Game Bonuses" />
+  <link type="boardgamemechanic" id="2914" value="Increase Value of Unchosen Resources" />
+  <link type="boardgamemechanic" id="2004" value="Set Collection" />
+  <link type="boardgamemechanic" id="2828" value="Turn Order: Progressive" />
+  <link type="boardgamemechanic" id="2082" value="Worker Placement" />
+  <link type="boardgamefamily" id="68769" value="Components: Wooden pieces &amp; boards" />
+  <link type="boardgamefamily" id="70360" value="Digital Implementations: Board Game Arena" />
+  <link type="boardgamefamily" id="76458" value="Digital Implementations: BrettspielWelt" />
+  <link type="boardgamefamily" id="77349" value="Digital Implementations: Steam" />
+  <link type="boardgamefamily" id="70948" value="Digital Implementations: Tabletopia" />
+  <link type="boardgamefamily" id="70354" value="Digital Implementations: Yucata" />
+  <link type="boardgamefamily" id="28920" value="Game: Stone Age" />
+  <link type="boardgamefamily" id="105030" value="Misc: Dice Tower Hall of Fame" />
+  <link type="boardgameexpansion" id="98663" value="Schmuck und Handel (fan expansion for Stone Age)" />
+  <link type="boardgameexpansion" id="331478" value="Spielbox-Almanach 25 Jahre Hans im Glück Beilage" />
+  <link type="boardgameexpansion" id="225880" value="Stadt Land Spielt Limitierte Sonderdrucke 2013" />
+  <link type="boardgameexpansion" id="147541" value="Stone Age: Casino" />
+  <link type="boardgameexpansion" id="107576" value="Stone Age: The Expansion" />
+  <link type="boardgameexpansion" id="238004" value="Stone Age: The Mammoth Herd" />
+  <link type="boardgameexpansion" id="38876" value="Stone Age: The New Huts" />
+  <link type="boardgameaccessory" id="221009" value="Stone Age: Character Meeples" />
+  <link type="boardgameaccessory" id="331543" value="Stone Age: Folded Space Insert" />
+  <link type="boardgameaccessory" id="349829" value="Stone Age: GolonkoCrafts Premium Resources" />
+  <link type="boardgameaccessory" id="464093" value="Stone Age: InMyBox Organizer" />
+  <link type="boardgameaccessory" id="273158" value="Stone Age: Starting Player Token – Mammoth" />
+  <link type="boardgameaccessory" id="273160" value="Stone Age: The Expansion – Teeth, Rings, and Jewelry Tokens &amp; Black Player Pieces" />
+  <link type="boardgameaccessory" id="138401" value="Stone Age: Token Set" />
+  <link type="boardgameaccessory" id="273159" value="Stone Age: Wheat Field and Wheel Score Counters" />
+  <link type="boardgamecompilation" id="260678" value="Stone Age: Anniversary" />
+  <link type="boardgameimplementation" id="191004" value="My First Stone Age" />
+  <link type="boardgamedesigner" id="928" value="Bernd Brunnhofer" />
+  <link type="boardgameartist" id="11825" value="Michael Menzel" />
+  <link type="boardgamepublisher" id="133" value="Hans im Glück" />
+  <link type="boardgamepublisher" id="267" value="999 Games" />
+  <link type="boardgamepublisher" id="157" value="asmodee" />
+  <link type="boardgamepublisher" id="9074" value="Bard Centrum Gier" />
+  <link type="boardgamepublisher" id="34501" value="Boardgame Space" />
+  <link type="boardgamepublisher" id="2366" value="Devir" />
+  <link type="boardgamepublisher" id="36981" value="Feelindigo" />
+  <link type="boardgamepublisher" id="5657" value="Filosofia Éditions" />
+  <link type="boardgamepublisher" id="5530" value="Giochi Uniti" />
+  <link type="boardgamepublisher" id="23382" value="HaKubia" />
+  <link type="boardgamepublisher" id="18852" value="Hobby World" />
+  <link type="boardgamepublisher" id="6214" value="Kaissa Chess &amp; Games" />
+  <link type="boardgamepublisher" id="8291" value="Korea Boardgames" />
+  <link type="boardgamepublisher" id="36210" value="Lanlalen" />
+  <link type="boardgamepublisher" id="3218" value="Lautapelit.fi" />
+  <link type="boardgamepublisher" id="7992" value="MINDOK" />
+  <link type="boardgamepublisher" id="3504" value="Möbius Games" />
+  <link type="boardgamepublisher" id="694" value="Oxygame" />
+  <link type="boardgamepublisher" id="62145" value="Piatnik Distribution" />
+  <link type="boardgamepublisher" id="3" value="Rio Grande Games" />
+  <link type="boardgamepublisher" id="38" value="Schmidt Spiele" />
+  <link type="boardgamepublisher" id="9235" value="Stupor Mundi" />
+  <link type="boardgamepublisher" id="9234" value="Swan Panasia Co., Ltd." />
+  <link type="boardgamepublisher" id="538" value="Z-Man Games" />
+  <link type="boardgamepublisher" id="1466" value="Zvezda" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="56521" />
+      <average value="7.50748" />
+      <bayesaverage value="7.37554" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="191" bayesaverage="7.37554" />
+        <rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="169" bayesaverage="7.36272" />
+        <rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="33" bayesaverage="7.39351" />
+      </ranks>
+      <stddev value="1.25134" />
+      <median value="0" />
+      <owned value="63422" />
+      <trading value="689" />
+      <wanting value="1428" />
+      <wishing value="11003" />
+      <numcomments value="9272" />
+      <numweights value="3177" />
+      <averageweight value="2.4542" />
+    </ratings>
+  </statistics>
+</item>

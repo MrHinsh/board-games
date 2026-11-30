@@ -1,0 +1,138 @@
+<item type="boardgame" id="356123">
+  <thumbnail>https://cf.geekdo-images.com/un5yundwtC6q1U9gWTY8Yw__small/img/I4QR01ZS6TTIHgW3UpdOYvePRxQ=/fit-in/200x150/filters:strip_icc()/pic6883492.png</thumbnail>
+  <image>https://cf.geekdo-images.com/un5yundwtC6q1U9gWTY8Yw__original/img/wFqPVYmL1i9rc426afzYana7ZnE=/0x0/filters:format(png)/pic6883492.png</image>
+  <name type="primary" sortindex="1" value="Turing Machine" />
+  <name type="alternate" sortindex="1" value="Машина Тьюринга" />
+  <name type="alternate" sortindex="1" value="Машина Тюрінга" />
+  <name type="alternate" sortindex="1" value="ถอดรหัสจักรกลอัจฉริยะ" />
+  <name type="alternate" sortindex="1" value="チューリングマシン" />
+  <name type="alternate" sortindex="1" value="图灵机" />
+  <name type="alternate" sortindex="1" value="圖靈解密" />
+  <name type="alternate" sortindex="1" value="튜링 머신" />
+  <description>"Codes are a puzzle. A game, just like any other game."
+
+- Alan Turing in The Imitation Game.
+
+Turing Machine is a fascinating and competitive deduction game. It offers a unique experience of questioning a proto-computer that works without electricity or any sort of technology, paving the way for a new generation of deduction games.
+
+The Goal? Find the secret code before the other players, by cleverly questioning the machine. With Turing Machine, you&amp;rsquo;ll use an analog computer with unique components made of never-before-seen perforated cards.
+The game offers more than seven million problems from simple to mind-staggeringly complex combinations, making the gameplay practically endless!
+
+Including the original competitive mode, you can combine your brain power as a team or try to beat the game itself while playing solo.
+
+Are you ready for an intense cerebral gaming experience?
+
+</description>
+  <yearpublished value="2022" />
+  <minplayers value="1" />
+  <maxplayers value="4" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="289">
+    <results numplayers="1">
+      <result value="Best" numvotes="225" />
+      <result value="Recommended" numvotes="38" />
+      <result value="Not Recommended" numvotes="5" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="76" />
+      <result value="Recommended" numvotes="126" />
+      <result value="Not Recommended" numvotes="19" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="23" />
+      <result value="Recommended" numvotes="116" />
+      <result value="Not Recommended" numvotes="51" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="18" />
+      <result value="Recommended" numvotes="87" />
+      <result value="Not Recommended" numvotes="83" />
+    </results>
+    <results numplayers="4+">
+      <result value="Best" numvotes="2" />
+      <result value="Recommended" numvotes="14" />
+      <result value="Not Recommended" numvotes="138" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 1 players" />
+    <result name="recommmendedwith" value="Recommended with 1–4 players" />
+  </poll-summary>
+  <playingtime value="20" />
+  <minplaytime value="20" />
+  <maxplaytime value="20" />
+  <minage value="14" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="43">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="0" />
+      <result value="5" numvotes="0" />
+      <result value="6" numvotes="0" />
+      <result value="8" numvotes="4" />
+      <result value="10" numvotes="10" />
+      <result value="12" numvotes="16" />
+      <result value="14" numvotes="12" />
+      <result value="16" numvotes="1" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="16">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="1" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="10" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="5" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="0" />
+      <result level="5" value="Unplayable in another language" numvotes="0" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1039" value="Deduction" />
+  <link type="boardgamecategory" id="1104" value="Math" />
+  <link type="boardgamecategory" id="1081" value="Spies / Secret Agents" />
+  <link type="boardgamemechanic" id="3002" value="Deduction" />
+  <link type="boardgamemechanic" id="2055" value="Paper-and-Pencil" />
+  <link type="boardgamemechanic" id="2819" value="Solo / Solitaire Game" />
+  <link type="boardgamefamily" id="70360" value="Digital Implementations: Board Game Arena" />
+  <link type="boardgamefamily" id="78198" value="Misc: Watch It Played How To Videos" />
+  <link type="boardgamefamily" id="5666" value="Players: Games with Solitaire Rules" />
+  <link type="boardgamefamily" id="73593" value="Theme: Computer / Information Technology Industry" />
+  <link type="boardgamefamily" id="71023" value="Theme: Teaching Programming" />
+  <link type="boardgamedesigner" id="130278" value="Fabien Gridel" />
+  <link type="boardgamedesigner" id="61192" value="Yoann Levet" />
+  <link type="boardgameartist" id="138010" value="Sébastien Bizos" />
+  <link type="boardgamepublisher" id="6352" value="Scorpion Masqué" />
+  <link type="boardgamepublisher" id="21608" value="CMON Global Limited" />
+  <link type="boardgamepublisher" id="15605" value="Galápagos Jogos" />
+  <link type="boardgamepublisher" id="58739" value="Geekach LLC" />
+  <link type="boardgamepublisher" id="28415" value="GoKids 玩樂小子" />
+  <link type="boardgamepublisher" id="3490" value="HUCH!" />
+  <link type="boardgamepublisher" id="6214" value="Kaissa Chess &amp; Games" />
+  <link type="boardgamepublisher" id="33626" value="Lucky Duck Games" />
+  <link type="boardgamepublisher" id="48587" value="Midnight Jungle" />
+  <link type="boardgamepublisher" id="7992" value="MINDOK" />
+  <link type="boardgamepublisher" id="36563" value="Reflexshop" />
+  <link type="boardgamepublisher" id="11611" value="Sugorokuya" />
+  <link type="boardgamepublisher" id="55404" value="Tabletop KZ" />
+  <link type="boardgamepublisher" id="30091" value="Tranjis Games" />
+  <link type="boardgamepublisher" id="53618" value="Well Designed Game" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="11205" />
+      <average value="7.58771" />
+      <bayesaverage value="7.17629" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="327" bayesaverage="7.17629" />
+        <rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="249" bayesaverage="7.22499" />
+      </ranks>
+      <stddev value="1.40288" />
+      <median value="0" />
+      <owned value="20824" />
+      <trading value="259" />
+      <wanting value="359" />
+      <wishing value="4877" />
+      <numcomments value="1608" />
+      <numweights value="245" />
+      <averageweight value="2.5265" />
+    </ratings>
+  </statistics>
+</item>

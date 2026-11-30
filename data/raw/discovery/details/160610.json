@@ -1,0 +1,41 @@
+{
+  "id": 160610,
+  "name": "Thunderbirds",
+  "description": "The co-operative game Thunderbirds, released in 2015 to celebrate the 50th anniversary of the cult hit TV show, features the iconic Thunderbirds machines and a high-octane world full of disasters and victims for players to rescue.\n\nSet in the year 2065, Thunderbirds follows the exploits of International Rescue, a secret organization committed to saving human life, secretly founded and funded by the millionaire Tracy family, with the motto: &lsquo;Never give in, at any cost!&rsquo; International Rescue has a host of technologically advanced land-, sea-, air-, and space-rescue vehicles and equipment ready to launch at a moment&rsquo;s notice.\n\nRacing to the rescue from a secret island base beneath the luxurious home of the Tracy family somewhere in the South Pacific Ocean, International Rescue defies government spies and criminals who want the secrets of their incredible machines for their own. To combat this threat, Lady Penelope, the Thunderbirds&rsquo; aristocratic English secret agent, and her chauffeur Parker lead a network of agents to uncover those behind the disasters caused by deliberate sabotage.\n\nA criminal mastermind known as &ldquo;The Hood&rdquo;, operating from a temple deep in the Malaysian jungle and in possession of strange powers, often engineers events to allow him to spy on the Thunderbird machines with the goal of selling their secrets to the highest bidder.\n\nThe iconic Thunderbirds are designed by the Tracy family&rsquo;s close friend &ldquo;Brains&rdquo; and are assigned to each of the five Tracy brothers:\n- Thunderbird 1, piloted by Scott Tracy &ndash; a hypersonic rocket plane used for fast response and rescue-zone reconnaissance, and as a mobile control base.\n- Thunderbird 2, piloted by Virgil Tracy &ndash; a supersonic VTOL carrier which transports their major rescue equipment in detachable pods.\n- Thunderbird 3, piloted by Alan Tracy &ndash; a single-stage, vertically launched spacecraft\n- Thunderbird 4, piloted by Gordon Tracy &ndash; a utility submersible for underwater rescue, launched from Thunderbird 2\n- Thunderbird 5, manned by John Tracy &ndash; a space station in geo-stationary orbit that monitors calls for help from across Earth.\n\nFinally, Lady Penelope has the iconic FAB 1, driven by Parker &ndash; a pink, amphibious car.\n\nThunderbirds is a cult 1960s British science-fiction television series, created by Gerry and Sylvia Anderson. It was produced using a combination of marionette puppetry and scale-model special effects, which was dubbed &ldquo;Supermarionation&rdquo;. Two series, totaling thirty-two 50-minute episodes, were produced, along with two films using the same techniques.\n\nPlayers will work together using Thunderbirds characters and vehicles to complete rescue missions and save the day.\n\n",
+  "year": 2015,
+  "complexity": 2.4706,
+  "players": "1-4",
+  "bgg_rating": 7.51397,
+  "bayes_average": 6.38271,
+  "play_time": "45-60 min",
+  "min_age": 10,
+  "designer": "Matt Leacock",
+  "publisher": "ASYNCRON games, Modiphius Entertainment",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/27mTrq8Yc2gTLEXEVDXK9w__small/img/rxsOIJNatfxQmYKCXaMTRdI7ScM=/fit-in/200x150/filters:strip_icc()/pic2374467.jpg",
+  "image": "https://cf.geekdo-images.com/27mTrq8Yc2gTLEXEVDXK9w__original/img/kqmA4hTXEuN_SLNOwFJixDqq2vY=/0x0/filters:format(jpeg)/pic2374467.jpg",
+  "categories": [
+    "Adventure",
+    "Movies / TV / Radio theme",
+    "Science Fiction"
+  ],
+  "mechanics": [
+    "Action Points",
+    "Area Movement",
+    "Cooperative Game",
+    "Dice Rolling",
+    "Pick-up and Deliver",
+    "Set Collection",
+    "Solo / Solitaire Game",
+    "Variable Player Powers"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    438214
+  ],
+  "num_ratings": 2107,
+  "owned": 4145,
+  "wishing": 1160,
+  "trading": 65,
+  "wanting": 202
+}

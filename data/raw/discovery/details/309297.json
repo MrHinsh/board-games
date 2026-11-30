@@ -1,0 +1,37 @@
+{
+  "id": 309297,
+  "name": "SCOPE Stalingrad",
+  "description": "SCOPE is a 2 to 4 player game, set in the Battle of Stalingrad, where players take on the role of sniper teams on both sides. The objective of the game is to eliminate the enemy snipers or enemy troops for a total value of points depending on the scenario being played.\n\nA fast and immersive game of 5-15 minutes per match, with various levels of difficulty and rules that are explained in two minutes on the clock. When you try it, you won&rsquo;t be able to stop playing it.\n\nSCOPE is a game of strategy, cunning, and bluffing that will make you feel like a real sniper, searching and selecting your targets, shooting wisely and changing position so as not to be discovered and eliminated.\n\n\nRULES:GAME SET UP: each player places their Area Cards face down, in a rectangular matrix that forms their Front. You can arrange the cards anywhere. The number and type of cards depends on the chosen Scenario. A player can look at their cards whenever they want during the course of the game.\n\nOBJECTIVE: The player who first eliminates all the Snipers of the rival team or who first reaches the Objective Points of the chosen Scenario wins.\n\n\nBASIC GAME:Two players alternate turns during the game. In a turn, each player must perform only one of the following two actions:\n\nMOVE: the player takes the 4 cards of any Quadrant (group of 2&times;2 Area Cards) from their Front, and rearrange them as they wish in the same Quadrant.\n\nSEARCH: The player reveals an enemy Area Card. If the card contains a Sniper or Unit, the player can Shoot and eliminate it.\n\nIf you decide to Shoot, remove the Area Card and place it in your scoring zone. Then, place your Shot Card in the center of a Quadrant of your Front where there is at least one Sniper. The removed card is replaced by an Empty Area card of the same Front. If the revealed card is a Decoy the player is obliged to Shoot without removing the Decoy from the Front.\n\nThe Shot Card represents the loud noise of the shot. It is placed on the Quadrant from where the Sniper has Shot. It remains in that position until the start of their next turn.\n\n\nADVANCED MODE:Advanced Mode adds rules to the Basic Game, making it a more complete and challenging game experience. In this game mode, Unit Cards provide more actions to choose from in turn, so that the player has more options depending on the allied units present in the Front. Similar to the Basic Game, players can only use only one action per turn.\n\nSNIPER: provides the SEARCH (and Shoot) action of the Basic Game.\n\nOFFICER: reveal an allied Officer position to gain an extra MOVE action.\n\nSCOUT: reveal two adjacent cards without being able to Shoot.\n\nMORTAR: reveal an allied Mortar position to attack and eliminate any card (also a Decoy).\n\nMACHINE GUN: can Shoot at adjacent cards and stop Infantry assaults.\n\nINFANTRY: can invade the enemy Front and return as reinforcements after being eliminated.\n\n\n3-4 PLAYERS GAME:In 4 Player Games each side is divided into Snipers and Units. So that each player controls one of this Divisions. It is played by teams. The round is divided into 4 turns, in which the corresponding player can only use an action from the cards of their Division.\n\nIn 3 Player Games a player leads the two Divisions on the same side.\n\n",
+  "year": 2020,
+  "complexity": 1.5333,
+  "players": "2-4",
+  "bgg_rating": 6.8033,
+  "bayes_average": 5.61459,
+  "play_time": "10-15 min",
+  "min_age": 12,
+  "designer": "Juan A. Nácher",
+  "publisher": "Draco Ideas, Banana Games, Bonsai Games, Giochix.it, HIT Games, Zacatrus",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/XdUjor_LELMgyQzYXojRDw__small/img/u3M8R9Zp57ZAKqIz2lqgAtlHv1g=/fit-in/200x150/filters:strip_icc()/pic5899411.jpg",
+  "image": "https://cf.geekdo-images.com/XdUjor_LELMgyQzYXojRDw__original/img/VcWKBl_QFwviEWLFwYG5It8hBGM=/0x0/filters:format(jpeg)/pic5899411.jpg",
+  "categories": [
+    "Card Game",
+    "Deduction",
+    "Memory",
+    "Wargame",
+    "World War II"
+  ],
+  "mechanics": [
+    "Hidden Movement",
+    "Memory",
+    "Secret Unit Deployment",
+    "Team-Based Game"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [],
+  "num_ratings": 306,
+  "owned": 1005,
+  "wishing": 90,
+  "trading": 17,
+  "wanting": 11
+}

@@ -1,0 +1,188 @@
+<item type="boardgame" id="110327">
+  <thumbnail>https://cf.geekdo-images.com/DFZlakC9Lv8cB5Co5z3meA__small/img/zioDxFvYNCzSbh09ibB6arS017w=/fit-in/200x150/filters:strip_icc()/pic9230112.jpg</thumbnail>
+  <image>https://cf.geekdo-images.com/DFZlakC9Lv8cB5Co5z3meA__original/img/zBcLeKy1quxQsUL3IWfXXBMvpqM=/0x0/filters:format(jpeg)/pic9230112.jpg</image>
+  <name type="primary" sortindex="1" value="Lords of Waterdeep" />
+  <name type="alternate" sortindex="1" value="I Lord di Waterdeep" />
+  <name type="alternate" sortindex="1" value="Lordi Hlubiny: Desková hra" />
+  <name type="alternate" sortindex="1" value="Lordowie Waterdeep" />
+  <name type="alternate" sortindex="5" value="Les Seigneurs d’Eauprofonde" />
+  <name type="alternate" sortindex="1" value="深水城領主" />
+  <name type="alternate" sortindex="1" value="深水城领主" />
+  <description>Waterdeep, the City of Splendors &amp;ndash; the most resplendent jewel in the Forgotten Realms, and a den of political intrigue and shady back-alley dealings.
+
+In Lords of Waterdeep, a strategy board game for 2-5 players, you take on the role of one of the masked Lords of Waterdeep, secret rulers of the city. Through your agents, you recruit adventurers to go on quests on your behalf, earning rewards and increasing your influence over the city. Expand the city by purchasing new buildings that open up new actions on the board, and hinder &amp;ndash; or help &amp;ndash; the other lords by playing intrigue cards to enact your carefully laid plans.
+
+During the course of play, you may gain points or resources by completing quests, constructing buildings, playing intrigue cards, or having other players use the buildings you have constructed. After eight rounds, the player with the most points wins.
+
+</description>
+  <yearpublished value="2012" />
+  <minplayers value="2" />
+  <maxplayers value="5" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="823">
+    <results numplayers="1">
+      <result value="Best" numvotes="1" />
+      <result value="Recommended" numvotes="14" />
+      <result value="Not Recommended" numvotes="455" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="85" />
+      <result value="Recommended" numvotes="438" />
+      <result value="Not Recommended" numvotes="160" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="408" />
+      <result value="Recommended" numvotes="306" />
+      <result value="Not Recommended" numvotes="12" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="485" />
+      <result value="Recommended" numvotes="219" />
+      <result value="Not Recommended" numvotes="15" />
+    </results>
+    <results numplayers="5">
+      <result value="Best" numvotes="127" />
+      <result value="Recommended" numvotes="365" />
+      <result value="Not Recommended" numvotes="129" />
+    </results>
+    <results numplayers="5+">
+      <result value="Best" numvotes="8" />
+      <result value="Recommended" numvotes="43" />
+      <result value="Not Recommended" numvotes="347" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 3–4 players" />
+    <result name="recommmendedwith" value="Recommended with 2–5 players" />
+  </poll-summary>
+  <playingtime value="120" />
+  <minplaytime value="60" />
+  <maxplaytime value="120" />
+  <minage value="12" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="166">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="1" />
+      <result value="5" numvotes="0" />
+      <result value="6" numvotes="3" />
+      <result value="8" numvotes="26" />
+      <result value="10" numvotes="80" />
+      <result value="12" numvotes="48" />
+      <result value="14" numvotes="8" />
+      <result value="16" numvotes="0" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="106">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="0" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="10" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="77" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="18" />
+      <result level="5" value="Unplayable in another language" numvotes="1" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1029" value="City Building" />
+  <link type="boardgamecategory" id="1010" value="Fantasy" />
+  <link type="boardgamemechanic" id="2912" value="Contracts" />
+  <link type="boardgamemechanic" id="2891" value="Hidden Roles" />
+  <link type="boardgamemechanic" id="2914" value="Increase Value of Unchosen Resources" />
+  <link type="boardgamemechanic" id="2911" value="Ownership" />
+  <link type="boardgamemechanic" id="2004" value="Set Collection" />
+  <link type="boardgamemechanic" id="2686" value="Take That" />
+  <link type="boardgamemechanic" id="2829" value="Turn Order: Claim Action" />
+  <link type="boardgamemechanic" id="2082" value="Worker Placement" />
+  <link type="boardgamefamily" id="104952" value="Digital Implementations: Apple App Store" />
+  <link type="boardgamefamily" id="78432" value="Digital Implementations: Google Play" />
+  <link type="boardgamefamily" id="77349" value="Digital Implementations: Steam" />
+  <link type="boardgamefamily" id="57504" value="Game: Lords of Waterdeep" />
+  <link type="boardgamefamily" id="105030" value="Misc: Dice Tower Hall of Fame" />
+  <link type="boardgamefamily" id="113768" value="Players: Games with expansions that change player count" />
+  <link type="boardgamefamily" id="7307" value="Setting: Dungeons &amp; Dragons" />
+  <link type="boardgamefamily" id="7757" value="Versions &amp; Editions: Board Game Versions of Role-Playing Games" />
+  <link type="boardgameexpansion" id="122996" value="Lords of Waterdeep: Inevitable Betrayal Promo Card" />
+  <link type="boardgameexpansion" id="146704" value="Lords of Waterdeep: Rapid Expansion Promo Card" />
+  <link type="boardgameexpansion" id="134342" value="Lords of Waterdeep: Scoundrels of Skullport" />
+  <link type="boardgameaccessory" id="303519" value="Lords of Waterdeep: BGExpansions Upgrade Kit (154 pcs)" />
+  <link type="boardgameaccessory" id="272543" value="Lords of Waterdeep: Broken Token Deepwater Insert" />
+  <link type="boardgameaccessory" id="145782" value="Lords of Waterdeep: Character Meeples" />
+  <link type="boardgameaccessory" id="272545" value="Lords of Waterdeep: Deepwater Game Crate" />
+  <link type="boardgameaccessory" id="273930" value="Lords of Waterdeep: Deepwater Metal Coins" />
+  <link type="boardgameaccessory" id="273455" value="Lords of Waterdeep: Deepwater Organizer – Extra Dividers" />
+  <link type="boardgameaccessory" id="279774" value="Lords of Waterdeep: Deepwater Organizer Crate Upgrade" />
+  <link type="boardgameaccessory" id="272546" value="Lords of Waterdeep: Deepwater Token Tray Upgrade Kit" />
+  <link type="boardgameaccessory" id="267451" value="Lords of Waterdeep: Folded Space Insert" />
+  <link type="boardgameaccessory" id="464168" value="Lords of Waterdeep: InMyBox Organizer" />
+  <link type="boardgameaccessory" id="186602" value="Lords of Waterdeep: Labels for Character Meeples" />
+  <link type="boardgameaccessory" id="306353" value="Lords of Waterdeep: Laserox Insert" />
+  <link type="boardgameaccessory" id="279829" value="Lords of Waterdeep: Meeple Realty Insert" />
+  <link type="boardgameaccessory" id="369625" value="Lords of Waterdeep: MeeplesUpgrade Stickers" />
+  <link type="boardgameaccessory" id="343413" value="Lords of Waterdeep: Moedas &amp; Co. Metal Coins" />
+  <link type="boardgameaccessory" id="268395" value="Lords of Waterdeep: Quick-Start Insert" />
+  <link type="boardgameaccessory" id="293514" value="Lords of Waterdeep: Tower Rex Organizer" />
+  <link type="boardgamedesigner" id="15913" value="Peter Lee" />
+  <link type="boardgamedesigner" id="13261" value="Rodney Thompson" />
+  <link type="boardgameartist" id="19626" value="Eric Belisle" />
+  <link type="boardgameartist" id="14936" value="Steven Belledin" />
+  <link type="boardgameartist" id="19412" value="Zoltan Boros" />
+  <link type="boardgameartist" id="50887" value="Noah Bradley" />
+  <link type="boardgameartist" id="15019" value="Eric Deschamps" />
+  <link type="boardgameartist" id="14937" value="Wayne England" />
+  <link type="boardgameartist" id="43532" value="Tony Foti" />
+  <link type="boardgameartist" id="18780" value="Todd Harris" />
+  <link type="boardgameartist" id="14202" value="Ralph Horsley" />
+  <link type="boardgameartist" id="28288" value="Tyler Jacobson" />
+  <link type="boardgameartist" id="14299" value="Ron Lemen" />
+  <link type="boardgameartist" id="15368" value="Howard Lyon" />
+  <link type="boardgameartist" id="14940" value="Warren Mahy" />
+  <link type="boardgameartist" id="12065" value="Patrick McEvoy" />
+  <link type="boardgameartist" id="47312" value="Jim Nelson" />
+  <link type="boardgameartist" id="13976" value="William O'Connor" />
+  <link type="boardgameartist" id="24268" value="Adam Paquette" />
+  <link type="boardgameartist" id="15025" value="Lucio Parrillo" />
+  <link type="boardgameartist" id="14278" value="Dave Rapoza" />
+  <link type="boardgameartist" id="14961" value="Richard Sardinha" />
+  <link type="boardgameartist" id="16907" value="Mike Schley" />
+  <link type="boardgameartist" id="24846" value="Andrew Silver" />
+  <link type="boardgameartist" id="13054" value="Anne Stokes" />
+  <link type="boardgameartist" id="19413" value="Gábor Szikszai" />
+  <link type="boardgameartist" id="29693" value="Matias Tapia" />
+  <link type="boardgameartist" id="14949" value="Kevin Walker" />
+  <link type="boardgameartist" id="11990" value="Tyler Walpole" />
+  <link type="boardgameartist" id="15022" value="Eva Widermann" />
+  <link type="boardgameartist" id="18461" value="Eric Williams (I)" />
+  <link type="boardgameartist" id="1857" value="Matt Wilson (I)" />
+  <link type="boardgameartist" id="14691" value="Sam Wood" />
+  <link type="boardgameartist" id="16453" value="Ben Wootten" />
+  <link type="boardgameartist" id="14955" value="James Zhang" />
+  <link type="boardgamepublisher" id="13" value="Wizards of the Coast" />
+  <link type="boardgamepublisher" id="157" value="asmodee" />
+  <link type="boardgamepublisher" id="9068" value="Broadway Toys LTD" />
+  <link type="boardgamepublisher" id="64833" value="Da Vinci Board Game" />
+  <link type="boardgamepublisher" id="6194" value="Delta Vision Publishing" />
+  <link type="boardgamepublisher" id="2366" value="Devir" />
+  <link type="boardgamepublisher" id="7466" value="Rebel Sp. z o.o." />
+  <link type="boardgamepublisher" id="28072" value="Renegade Game Studios" />
+  <link type="boardgamepublisher" id="21053" value="Rexhry" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="59944" />
+      <average value="7.72973" />
+      <bayesaverage value="7.57989" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="108" bayesaverage="7.57989" />
+        <rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="104" bayesaverage="7.5549" />
+      </ranks>
+      <stddev value="1.27747" />
+      <median value="0" />
+      <owned value="76066" />
+      <trading value="704" />
+      <wanting value="1189" />
+      <wishing value="11696" />
+      <numcomments value="9898" />
+      <numweights value="2444" />
+      <averageweight value="2.4476" />
+    </ratings>
+  </statistics>
+</item>

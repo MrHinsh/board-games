@@ -1,0 +1,48 @@
+{
+  "id": 328871,
+  "name": "Terraforming Mars: Ares Expedition",
+  "description": "Terraforming Mars: Ares Expedition is an engine-building game in which players control interplanetary corporations with the goal of making Mars habitable (and profitable). You will do this by investing mega credits (MC) into project cards that will directly or indirectly contribute to the terraforming process. In order to win, you will want to accumulate a high terraform rating (TR) and as many victory points (VP) as you can. Players raise their TR by increasing global parameters: oceans, oxygen, and temperature. TR also determines each corporation's basic income, and, at the end of the game TR counts as VP. Additional VP and production capabilities are awarded for building project cards and other actions taken during the game.\n\nThe game is played in rounds, and each round the players will choose one of five phases, which determines which activities will take place during that round. This means every round is different, but can consist of building new project cards, taking general and project-specific actions, producing income and resources (plants and heat), or researching to draw more project cards. Every player will take all the phases selected for the round, and will receive a special bonus during the phase that they selected. To speed up the game, within each phase, players can act simultaneously without waiting for each other!\n\nThe game board has tracks for oxygen, temperature, and terraform rating, as well as a place for all of the ocean tiles that will be flipped over the course of the game. The game ends when there is enough oxygen to breath (14%), oceans enough to allow Earth-like weather (9), and the temperature is well above freezing (+8&deg;C). It will then be possible, if not comfortable, to live on the surface of Mars!\n\nThe winner is the player with the most VP at the end of the game.\n\n",
+  "year": 2021,
+  "complexity": 2.9284,
+  "players": "1-4",
+  "bgg_rating": 7.62927,
+  "bayes_average": 7.36864,
+  "play_time": "45-60 min",
+  "min_age": 14,
+  "designer": "Sydney Engelstein, Jacob Fryxelius, Nick Little (I)",
+  "publisher": "FryxGames, Stronghold Games, Arclight Games, Board Game Rookie, Ghenos Games, Intrafin Games, Kilogames, Korea Boardgames, Lavka Games, Lex Games, Maldito Games, MeepleBR, MINDOK, MIPL, Rebel Sp. z o.o., Reflexshop, Schwerkraft-Verlag, Surfin' Meeple China",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/eT_Atcy_vRJvuUMgYakNrQ__small/img/YxoNRQg9owsoi68POaMY0Ix31ZI=/fit-in/200x150/filters:strip_icc()/pic6260098.jpg",
+  "image": "https://cf.geekdo-images.com/eT_Atcy_vRJvuUMgYakNrQ__original/img/upZwrb6k8zZMNTwB8VfpI372yuo=/0x0/filters:format(jpeg)/pic6260098.jpg",
+  "categories": [
+    "Card Game",
+    "Science Fiction",
+    "Space Exploration"
+  ],
+  "mechanics": [
+    "End Game Bonuses",
+    "Follow",
+    "Hand Management",
+    "Income",
+    "Market",
+    "Multi-Use Cards",
+    "Set Collection",
+    "Simultaneous Action Selection",
+    "Solo / Solitaire Game",
+    "Tags",
+    "Tech Trees / Tech Tracks",
+    "Track Movement",
+    "Variable Phase Order",
+    "Variable Player Powers",
+    "Variable Set-up"
+  ],
+  "reimplements": [
+    167791
+  ],
+  "reimplemented_by": [],
+  "num_ratings": 21770,
+  "owned": 41096,
+  "wishing": 3624,
+  "trading": 696,
+  "wanting": 280
+}

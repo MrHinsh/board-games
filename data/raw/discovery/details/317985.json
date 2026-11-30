@@ -1,0 +1,41 @@
+{
+  "id": 317985,
+  "name": "Beyond the Sun",
+  "description": "Beyond the Sun is a space civilization game in which players collectively decide the technological progress of humankind at the dawn of the Spacefaring Era, while competing against each other to be the leading faction in economic development, science, and galactic influence.\n\nThe game is played over a variable number of rounds until a number of game-end achievements are collectively claimed by the players. The winner is the faction with the most victory points, which are obtained by researching technologies, improving their economy, controlling and colonizing systems, and completing various achievements and events throughout the game.\n\nOn a turn, a player moves their action pawn to an empty action space, then takes that action. They then conduct their production phase, either producing ore, growing their population, or trading one of those resources for another. Finally, they can claim up to one achievement, if possible.\n\nAs players take actions, they research new technologies that come in four levels. Each technology is one of four types (scientific, economic, military, commercial), and higher-level technologies must match one of the types of tech that lead into it. Thus, players create their own technology tree in each game, using these actions to increase their military strength, to jump to different habitable exoplanetary systems, to colonize those systems, to boost their resource production, to develop android tech that allows growth without population, and more.\n\n",
+  "year": 2020,
+  "complexity": 3.1553,
+  "players": "2-4",
+  "bgg_rating": 7.85739,
+  "bayes_average": 7.5558,
+  "play_time": "60-120 min",
+  "min_age": 14,
+  "designer": "Dennis K. Chan",
+  "publisher": "Rio Grande Games, CrowD Games, Ghenos Games, Hobby Japan, Maldito Games, Mandoo Games, Matagot, Rebel Sp. z o.o., Strohmann Games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/BfEHqHQAvZLbRX7y7e9TWg__small/img/6rZLxebQyTXasbAPddxpdE1LVls=/fit-in/200x150/filters:strip_icc()/pic5617866.jpg",
+  "image": "https://cf.geekdo-images.com/BfEHqHQAvZLbRX7y7e9TWg__original/img/h2NEwLqn5mNkcEfMdP_8oMWa9KE=/0x0/filters:format(jpeg)/pic5617866.jpg",
+  "categories": [
+    "Civilization",
+    "Science Fiction",
+    "Space Exploration"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Contracts",
+    "End Game Bonuses",
+    "Events",
+    "Income",
+    "Point to Point Movement",
+    "Tech Trees / Tech Tracks",
+    "Worker Placement"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    421310
+  ],
+  "num_ratings": 18087,
+  "owned": 20647,
+  "wishing": 6680,
+  "trading": 276,
+  "wanting": 736
+}

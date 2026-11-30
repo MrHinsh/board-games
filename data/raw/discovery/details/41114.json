@@ -1,0 +1,47 @@
+{
+  "id": 41114,
+  "name": "The Resistance",
+  "description": "The Empire must fall. Our mission must succeed. By destroying their key bases, we will shatter Imperial strength and liberate our people. Yet spies have infiltrated our ranks, ready for sabotage. We must unmask them. In five nights we reshape destiny or die trying. We are the Resistance!\n\nThe Resistance is a party game of social deduction. It is designed for five to ten players, lasts about 30 minutes, and has no player elimination. The Resistance is inspired by Mafia/Werewolf, yet it is unique in its core mechanics, which increase the resources for informed decisions, intensify player interaction, and eliminate player elimination.\n\nPlayers are either Resistance Operatives or Imperial Spies. For three to five rounds, they must depend on each other to carry out missions against the Empire. At the same time, they must try to deduce the other players&rsquo; identities and gain their trust. Each round begins with discussion. When ready, the Leader entrusts sets of Plans to a certain number of players (possibly including himself/herself). Everyone votes on whether or not to approve the assignment. Once an assignment passes, the chosen players secretly decide to Support or Sabotage the mission. Based on the results, the mission succeeds (Resistance win) or fails (Empire win). When a team wins three missions, they have won the game.\n\nRule Correction:\n\nFor first printing (2010 purchases), the expansion rules should read: \"Games of 5-6 players use 7 plot cards, games with 7+ players use all 15 Plot Cards.\" and \"...each Round, the leader draws Plot cards (1 for 5-6 players, 2 for 7-8 players, and 3 for 9-10 players)\" - This has been corrected in the subsequent printings.\n\n",
+  "year": 2009,
+  "complexity": 1.5933,
+  "players": "5-10",
+  "bgg_rating": 7.18512,
+  "bayes_average": 7.03381,
+  "play_time": "30 min",
+  "min_age": 13,
+  "designer": "Don Eskridge",
+  "publisher": "Indie Boards & Cards, (Web published), 64 Ounce Games, 999 Games, Devir, Edge Entertainment, Elznir Games, Enigma (Bergsala Enigma), Fantasmagoria, Galápagos Jogos, Heidelberger Spieleverlag, Hobby Japan, HomoLudicus, Lex Games, Magellan, Matagot, MINDOK, NeoTroy Games, Portal Games, Raven Distribution, Wargames Club Publishing",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/cAPTkL2BR3snLO71dkH8rw__small/img/5lDn1W82rlLXtVG7nPIYR9Orn-4=/fit-in/200x150/filters:strip_icc()/pic2576459.jpg",
+  "image": "https://cf.geekdo-images.com/cAPTkL2BR3snLO71dkH8rw__original/img/_UahoIUTqh39xRqzCc2jwgdYbSA=/0x0/filters:format(jpeg)/pic2576459.jpg",
+  "categories": [
+    "Bluffing",
+    "Card Game",
+    "Deduction",
+    "Negotiation",
+    "Party Game",
+    "Print & Play",
+    "Science Fiction",
+    "Spies / Secret Agents"
+  ],
+  "mechanics": [
+    "Hidden Roles",
+    "Memory",
+    "Roles with Asymmetric Information",
+    "Simultaneous Action Selection",
+    "Team-Based Game",
+    "Traitor Game",
+    "Voting"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    367396,
+    316287,
+    128882
+  ],
+  "num_ratings": 43052,
+  "owned": 70274,
+  "wishing": 4476,
+  "trading": 1714,
+  "wanting": 261
+}

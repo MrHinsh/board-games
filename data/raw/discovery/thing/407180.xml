@@ -1,0 +1,118 @@
+<item type="boardgame" id="407180">
+  <thumbnail>https://cf.geekdo-images.com/1YEb_dXUnNg__emgKzpLHw__small/img/P97lKcptJrgC4WlEe_I08fi9cwo=/fit-in/200x150/filters:strip_icc()/pic7975623.jpg</thumbnail>
+  <image>https://cf.geekdo-images.com/1YEb_dXUnNg__emgKzpLHw__original/img/5ISPWTBIGOEyGgnZwl6V51mKk3Y=/0x0/filters:format(jpeg)/pic7975623.jpg</image>
+  <name type="primary" sortindex="1" value="Ganz schön clever: Deluxe" />
+  <name type="alternate" sortindex="1" value="Clever Deluxe" />
+  <name type="alternate" sortindex="1" value="Clever Royal" />
+  <name type="alternate" sortindex="1" value="Très Futé ! Deluxe" />
+  <description>Roll and choose the best dice in Ganz sch&amp;ouml;n clever: Deluxe, then enter them in the matching colored areas on your score sheet, triggering chains to score points! But all the dice you don't use can be chosen by the other players, keeping everyone in the game at all times.
+
+Ganz sch&amp;ouml;n clever: Deluxe includes the original Ganz sch&amp;ouml;n clever scoresheet as well as a second scoresheet that uses mechanisms of all four released titles: Ganz sch&amp;ouml;n clever, Doppelt so clever, Clever hoch drei, and Clever 4-ever. The scoresheets are laminated, and the box includes a dice tower.
+
+</description>
+  <yearpublished value="2023" />
+  <minplayers value="1" />
+  <maxplayers value="4" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="3">
+    <results numplayers="1">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="3" />
+      <result value="Not Recommended" numvotes="0" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="2" />
+      <result value="Recommended" numvotes="1" />
+      <result value="Not Recommended" numvotes="0" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="1" />
+      <result value="Recommended" numvotes="1" />
+      <result value="Not Recommended" numvotes="0" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="1" />
+      <result value="Recommended" numvotes="1" />
+      <result value="Not Recommended" numvotes="0" />
+    </results>
+    <results numplayers="4+">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="0" />
+      <result value="Not Recommended" numvotes="2" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 2 players" />
+    <result name="recommmendedwith" value="Recommended with 1–4 players" />
+  </poll-summary>
+  <playingtime value="30" />
+  <minplaytime value="30" />
+  <maxplaytime value="30" />
+  <minage value="8" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="1">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="0" />
+      <result value="5" numvotes="0" />
+      <result value="6" numvotes="0" />
+      <result value="8" numvotes="0" />
+      <result value="10" numvotes="0" />
+      <result value="12" numvotes="1" />
+      <result value="14" numvotes="0" />
+      <result value="16" numvotes="0" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="0">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="0" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="0" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="0" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="0" />
+      <result level="5" value="Unplayable in another language" numvotes="0" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1009" value="Abstract Strategy" />
+  <link type="boardgamecategory" id="1017" value="Dice" />
+  <link type="boardgamecategory" id="1098" value="Number" />
+  <link type="boardgamemechanic" id="2072" value="Dice Rolling" />
+  <link type="boardgamemechanic" id="2889" value="Highest-Lowest Scoring" />
+  <link type="boardgamemechanic" id="2055" value="Paper-and-Pencil" />
+  <link type="boardgamemechanic" id="2060" value="Pattern Recognition" />
+  <link type="boardgamemechanic" id="2870" value="Re-rolling and Locking" />
+  <link type="boardgamemechanic" id="2819" value="Solo / Solitaire Game" />
+  <link type="boardgamemechanic" id="2828" value="Turn Order: Progressive" />
+  <link type="boardgamefamily" id="113664" value="Components: Coloured Dice" />
+  <link type="boardgamefamily" id="105880" value="Game: Ganz Schön Clever" />
+  <link type="boardgamefamily" id="65163" value="Mechanism: Dice Drafting" />
+  <link type="boardgamefamily" id="41222" value="Mechanism: Roll-and-Write" />
+  <link type="boardgamefamily" id="5666" value="Players: Games with Solitaire Rules" />
+  <link type="boardgamecompilation" id="244522" value="That's Pretty Clever!" inbound="true" />
+  <link type="boardgameimplementation" id="366162" value="Clever 4Ever" inbound="true" />
+  <link type="boardgameimplementation" id="316546" value="Clever Cubed" inbound="true" />
+  <link type="boardgameimplementation" id="269210" value="Twice as Clever!" inbound="true" />
+  <link type="boardgamedesigner" id="80162" value="Wolfgang Warsch" />
+  <link type="boardgameartist" id="110338" value="Leon Schiffer" />
+  <link type="boardgamepublisher" id="38" value="Schmidt Spiele" />
+  <link type="boardgamepublisher" id="267" value="999 Games" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="206" />
+      <average value="7.83606" />
+      <bayesaverage value="5.67916" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="5.67916" />
+      </ranks>
+      <stddev value="1.13743" />
+      <median value="0" />
+      <owned value="643" />
+      <trading value="5" />
+      <wanting value="21" />
+      <wishing value="141" />
+      <numcomments value="43" />
+      <numweights value="6" />
+      <averageweight value="2.1667" />
+    </ratings>
+  </statistics>
+</item>

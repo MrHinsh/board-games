@@ -1,0 +1,160 @@
+<item type="boardgame" id="374858">
+  <thumbnail>https://cf.geekdo-images.com/xg2Yf1MW_oM-lyeyzl_4QQ__small/img/W4jeC3VuPdYmINA-cWT8MvDYmFQ=/fit-in/200x150/filters:strip_icc()/pic7644967.png</thumbnail>
+  <image>https://cf.geekdo-images.com/xg2Yf1MW_oM-lyeyzl_4QQ__original/img/Wkq68nW6-mRVPbga2kMClY0m-uY=/0x0/filters:format(png)/pic7644967.png</image>
+  <name type="primary" sortindex="1" value="Leonardo da Vinci's Codex Leicester" />
+  <name type="alternate" sortindex="1" value="코덱스 레스터" />
+  <description>Codex Leicester is the reimplementation of Leonardo da Vinci (2006) by Acchittocca  (Flaminia Brasini, Virginio Gigli, Stefano Luperto, Antonio Tinto) in collaboration with the founder of DiceTree Games, Changhyun Baek. It is a new game using the original&amp;rsquo;s system and theme.
+
+This is a worker placement game for 1 to 5 players, featuring strong player interaction. Playtime lasts approximately 30 minutes per player.
+
+Summary:
+Players find themselves as inventors trying to breathe life into their designs, all of which draw their inspiration from the notes of the master himself:  the Codex Leicester of Leonardo da Vinci. Ranging from relatively simple to epic, all these inventions require materials and time to bring them to fruition.
+Of course, genius alone won&amp;rsquo;t get the job done. Get support from the Council and sponsors. You will need to expand your workshops and procure Automata designed by Leonardo himself &amp;ndash; all this to increase your work efficiency. Hire apprentices straight out of the academy to nab highly coveted materials from the market before your rivals.
+
+Time is of the essence. Race to be the foremost in completing inventions. You will unlock rewards and special abilities if you are the first player to complete the inventions. Otherwise, you will get less rewards without special abilities.
+
+After 7 rounds, the player who has amassed the largest fortune will be awarded victory!
+
+Who among you will be the most ingenious Renaissance inventor?
+
+-description from publisher
+
+				
+				
+					=Changes from Leonardo da Vinci (2006):
+
+- The allocation of start game resources has changed. 4 resource selection cards are distributed,  of which 2 are kept, and their corresponding resources are collected. Receive additional resources according to to turn order.
+
+- Competitive elements have been strengthened for a 2 or 3 players game, allowing enjoyment of a similar tension at any player count.
+
+- More invention cards!  An increase from 25 to 40 cards,  with each card having special effects that players can use instantly, once in a round, and permanently.
+
+- More enticing Council options!  An increase from four to eight options, with florins piling up on tiles that no one has chosen each time a new tile is placed.
+
+- Card resources have been replaced with meeples, and player screens have been added.
+
+- Invention card completion has been modified so that everyone knows what inventions are being worked on at any given time.
+
+- Invention cards are now divided into current and future spaces, adding a new dimension for strategic play.
+
+- The 15-week inventions are now only revealed at the start of the game,  allowing players to prepare in advance.
+
+- Restrictions of the workshops have been lifted so that you can upgrade them, as well as add automata,  in the middle of working on an invention.
+
+- Each player now gets six objectives, all of which yield rewards upon fulfillment.  So if you find yourself falling behind in completing inventions, these objectives will help you catch up.
+
+- New effects have been added to the Laboratory and Academy. You can buy 1 work from the Laboratory and 1 resource from the Academy. Now there&amp;rsquo;s a reason to use the Laboratory and Academy in the later of the game.
+
+- The game consists of 7 rounds. Players pay salaries to hired assistants at the end of rounds 3, 5, and 7. Some effects of the Laboratory and Academy change in rounds 4 and 6.  In round 7, players can sell resources instead of buying them.
+
+- The game comes with a double-sided game board; double-layered player boards; premium wooden, glass, and plastic resource tokens; and 12 transparent containers for storing components.
+
+</description>
+  <yearpublished value="2023" />
+  <minplayers value="1" />
+  <maxplayers value="5" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="18">
+    <results numplayers="1">
+      <result value="Best" numvotes="1" />
+      <result value="Recommended" numvotes="5" />
+      <result value="Not Recommended" numvotes="8" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="1" />
+      <result value="Recommended" numvotes="9" />
+      <result value="Not Recommended" numvotes="4" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="11" />
+      <result value="Recommended" numvotes="5" />
+      <result value="Not Recommended" numvotes="1" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="12" />
+      <result value="Recommended" numvotes="3" />
+      <result value="Not Recommended" numvotes="1" />
+    </results>
+    <results numplayers="5">
+      <result value="Best" numvotes="2" />
+      <result value="Recommended" numvotes="8" />
+      <result value="Not Recommended" numvotes="3" />
+    </results>
+    <results numplayers="5+">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="1" />
+      <result value="Not Recommended" numvotes="6" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 3–4 players" />
+    <result name="recommmendedwith" value="Recommended with 2–5 players" />
+  </poll-summary>
+  <playingtime value="150" />
+  <minplaytime value="30" />
+  <maxplaytime value="150" />
+  <minage value="14" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="1">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="0" />
+      <result value="5" numvotes="0" />
+      <result value="6" numvotes="0" />
+      <result value="8" numvotes="0" />
+      <result value="10" numvotes="1" />
+      <result value="12" numvotes="0" />
+      <result value="14" numvotes="0" />
+      <result value="16" numvotes="0" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="1">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="1" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="0" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="0" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="0" />
+      <result level="5" value="Unplayable in another language" numvotes="0" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1117" value="Book" />
+  <link type="boardgamecategory" id="1088" value="Industry / Manufacturing" />
+  <link type="boardgamecategory" id="1070" value="Renaissance" />
+  <link type="boardgamemechanic" id="2080" value="Area Majority / Influence" />
+  <link type="boardgamemechanic" id="2082" value="Worker Placement" />
+  <link type="boardgamefamily" id="18646" value="Cities: Florence (Tuscany, Italy)" />
+  <link type="boardgamefamily" id="68769" value="Components: Wooden pieces &amp; boards" />
+  <link type="boardgamefamily" id="11515" value="Country: Italy" />
+  <link type="boardgamefamily" id="27580" value="Historical Figures: Leonardo da Vinci" />
+  <link type="boardgamefamily" id="66167" value="Theme: Science" />
+  <link type="boardgameimplementation" id="21920" value="Leonardo da Vinci" inbound="true" />
+  <link type="boardgamedesigner" id="149621" value="Changhyun Baek" />
+  <link type="boardgamedesigner" id="6818" value="Flaminia Brasini" />
+  <link type="boardgamedesigner" id="6817" value="Virginio Gigli" />
+  <link type="boardgamedesigner" id="2729" value="Stefano Luperto" />
+  <link type="boardgamedesigner" id="6816" value="Antonio Tinto" />
+  <link type="boardgameartist" id="155504" value="Seongho Lee" />
+  <link type="boardgamepublisher" id="23205" value="DiceTree Games" />
+  <link type="boardgamepublisher" id="36401" value="Arrakis Games" />
+  <link type="boardgamepublisher" id="29154" value="数寄ゲームズ (Suki Games)" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="291" />
+      <average value="7.39812" />
+      <bayesaverage value="5.68616" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="6769" bayesaverage="5.68616" />
+      </ranks>
+      <stddev value="1.23727" />
+      <median value="0" />
+      <owned value="622" />
+      <trading value="16" />
+      <wanting value="53" />
+      <wishing value="226" />
+      <numcomments value="73" />
+      <numweights value="18" />
+      <averageweight value="3.1667" />
+    </ratings>
+  </statistics>
+</item>

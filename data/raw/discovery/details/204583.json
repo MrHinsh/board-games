@@ -1,0 +1,42 @@
+{
+  "id": 204583,
+  "name": "Kingdomino",
+  "description": "Kingdomino is a tile-laying game in which players take the role of monarchs expanding their kingdoms by claiming and arranging lands. Over the course of the game, players build a compact kingdom from forests, lakes, wheat fields, grasslands, swamps, and mines, carefully connecting matching terrain types while planning for valuable crown symbols that increase the prestige of their territories.\n\nEach round, players place the domino they selected on the previous turn, following placement rules that require at least one matching terrain connection (or connection to the starting castle tile). After placing a domino, they choose a new one from the available row for a future turn. The order in which dominoes are chosen also determines the turn order for the next round, creating a balance between claiming the most desirable tiles and securing an earlier turn.\n\nAt the end of the game, players score each connected territory by multiplying its number of squares by the number of crowns within that territory. Territories without crowns score no points. The player with the highest total score wins, with ties broken first by the size of the largest territory, then by the total number of crowns.\n\n&mdash;description from the publisher\n\n",
+  "year": 2016,
+  "complexity": 1.2423,
+  "players": "2-4",
+  "bgg_rating": 7.28572,
+  "bayes_average": 7.16728,
+  "play_time": "15-25 min",
+  "min_age": 8,
+  "designer": "Bruno Cathala",
+  "publisher": "Blue Orange (EU), Blue Orange Games, (Unknown), Buró, Coiledspring Games, Fantasmagoria, Feelindigo, FoxGames, FoxMind Israel, Games Factory Publishing, Gémklub, Ghenos Games, Le Grand Massif, Happy Baobab, KADABRA, Kaissa Chess & Games, Lautapelit.fi, Lifestyle Boardgames Ltd, MEBO Games, MINDOK, MIPL, Oliphante, PaperGames (III), Pegasus Spiele, Pridemage Games, Rebel Sp. z o.o., Swan Panasia Co., Ltd., テンデイズゲームズ (TendaysGames), White Goblin Games",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/c0m3gwZTcfKoLI63ASio8g__small/img/4p4Xydg0tze9UFcd6oUbCnVyxCw=/fit-in/200x150/filters:strip_icc()/pic8443569.png",
+  "image": "https://cf.geekdo-images.com/c0m3gwZTcfKoLI63ASio8g__original/img/HT6NQPT0cSFcZXjSewtjTO_NBAE=/0x0/filters:format(png)/pic8443569.png",
+  "categories": [
+    "Abstract Strategy",
+    "Medieval",
+    "Puzzle",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Enclosure",
+    "Matching",
+    "Open Drafting",
+    "Tile Placement",
+    "Turn Order: Claim Action"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    281960,
+    260941,
+    340041,
+    378001
+  ],
+  "num_ratings": 54158,
+  "owned": 93653,
+  "wishing": 5257,
+  "trading": 1173,
+  "wanting": 375
+}

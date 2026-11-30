@@ -1,0 +1,39 @@
+{
+  "id": 281152,
+  "name": "On the Underground: London / Berlin",
+  "description": "The London Underground is the world's first underground passenger railway, having opened in 1863. Its 11 lines move about 5 million passengers a day to 270 stations, along 400 km (250 mi) of track.\n\nThe massive network of London Underground stations makes up one of the most complex transportation systems in the world, and On the Underground challenges you to develop it. Build the most successful lines, connect them to landmarks, and attract passenger traffic!\n\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\tGameplay OverviewIn On the Underground, the players build the Underground lines in London or the U-Bahn lines in Berlin. Each player controls 2-4 different lines, depending on the number of players.\n\nOn each turn, four destination cards are available, corresponding to stations on the map. You can take up to four actions; an action is either building track by placing one of your track tokens on the board or taking a branch token. A player may use two branch tokens to branch out of an existing line (whereas normally lines can be extended only at the endpoints).\n\nAfter each player's turn, a passenger token is moved along players' lines, avoiding walking as much as possible, to reach one or two destinations determined at the beginning of the turn. The destination cards corresponding to the visited stations are then replaced by new ones, then the next player takes their turn.\n\nPlayers score points in two ways:\n\n\n     By building track and connecting their lines to various types of stations, by building a circular line (in London), or at the end of the game if they have collected tiles from specific landmark stations (in Berlin).\n     By having the passenger use their lines when moving.\n\n\nAfter all destination cards have been drawn and all players have taken the same number of turns, the game ends.\n\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\tDifferences from the First Edition of On the Underground\n     For their first turns only, the player first in turn order takes three actions, and the player last in turn order takes five actions. (Previously, everyone other than the start player had a few points added to their score as a balancing mechanism.)\n     The passenger is no longer removed from the board immediately when the draw deck is empty.\n     There is a new Berlin map, along with its corresponding cards and tiles.\n     On the London map, these single connections have been made double connections: Paddington-Shepherd's Bush, Shepherd's Bush-Goldhawk Road, Goldhawk Road-Hammersmith, Waterloo-Borough, London Bridge-Bank, Stratford-West Ham, and West Ham-Canning Town.\n     On the London map, this double connection has been made a triple connection: Borough-London Bridge\n     On the London map, the New Cross station has been removed, as has the connection between Aldgate and Canada Water.\n\n\n",
+  "year": 2019,
+  "complexity": 2.3158,
+  "players": "2-5",
+  "bgg_rating": 7.20253,
+  "bayes_average": 6.1589,
+  "play_time": "45-60 min",
+  "min_age": 14,
+  "designer": "Sebastian Bleasdale",
+  "publisher": "LudiCreations",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/1yZgy9tbqCEMMDmbtM-DbA__small/img/z87DcYPRg3giy_sHcUTZ-L1Hets=/fit-in/200x150/filters:strip_icc()/pic4876107.jpg",
+  "image": "https://cf.geekdo-images.com/1yZgy9tbqCEMMDmbtM-DbA__original/img/1BfvQm8o7dbI-YhAQ-cRWGFBLcY=/0x0/filters:format(jpeg)/pic4876107.jpg",
+  "categories": [
+    "Trains",
+    "Transportation"
+  ],
+  "mechanics": [
+    "Action Points",
+    "Action Queue",
+    "Network and Route Building",
+    "Point to Point Movement",
+    "Solo / Solitaire Game"
+  ],
+  "reimplements": [
+    24773
+  ],
+  "reimplemented_by": [
+    322076
+  ],
+  "num_ratings": 1515,
+  "owned": 2653,
+  "wishing": 832,
+  "trading": 65,
+  "wanting": 149
+}

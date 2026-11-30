@@ -1,0 +1,38 @@
+{
+  "id": 69789,
+  "name": "Ascension: Deckbuilding Game",
+  "description": "Ascension: Deckbuilding Game &mdash; originally released as Ascension: Chronicle of the Godslayer &mdash; is a fast-paced deck-building game designed by Magic: The Gathering Pro Tour champions Justin Gary, Rob Dougherty, and Brian Kibler, with artwork by Eric Sabee.\n\nAscension is a deck-building game in which players spend Runes to acquire more powerful cards for their deck. It offers a dynamic play experience where players have to react and adjust their strategy accordingly. Each player starts with a small deck of cards, and uses those cards to acquire more and better cards for their deck, with the goal of earning the most Honor Points by gaining cards and defeating monsters.\n\n",
+  "year": 2010,
+  "complexity": 2.1353,
+  "players": "1-4",
+  "bgg_rating": 7.04582,
+  "bayes_average": 6.75757,
+  "play_time": "30 min",
+  "min_age": 13,
+  "designer": "Robert Dougherty, John Fiorillo, Justin Gary, Brian M. Kibler",
+  "publisher": "Stone Blade Entertainment, Arclight Games, FunBox Jogos, Marabunta",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/DP20jf4R3RcsjJUwwV1vCw__small/img/SWczusxnG6IavIPNQXwvorFfqwo=/fit-in/200x150/filters:strip_icc()/pic2382123.jpg",
+  "image": "https://cf.geekdo-images.com/DP20jf4R3RcsjJUwwV1vCw__original/img/O_DcqcBQGcWqO0HhJVojg5-VMoc=/0x0/filters:format(jpeg)/pic2382123.jpg",
+  "categories": [
+    "Card Game",
+    "Fantasy"
+  ],
+  "mechanics": [
+    "Deck, Bag, and Pool Building",
+    "Hand Management",
+    "Open Drafting"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    304531,
+    145633,
+    325810,
+    469458
+  ],
+  "num_ratings": 14372,
+  "owned": 15934,
+  "wishing": 2079,
+  "trading": 503,
+  "wanting": 177
+}

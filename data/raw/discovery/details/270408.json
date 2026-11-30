@@ -1,0 +1,49 @@
+{
+  "id": 270408,
+  "name": "Exodus Chronicles",
+  "description": "In Exodus Chronicles you take on the role of one of six human factions, fighting for survival and dominance in an empire-building saga of epic proportions! Choose the primary path of your faction and elect the leader you believe is most capable of guiding your faction towards victory. Along the way, you must make clever decisions at every turn as you explore the sectors surrounding your home planet, expand the reach of your budding empire, exploit newly discovered worlds for their resources, and exterminate enemies that stand in your way.\n\nExodus Chronicles is a modern reimplementation and streamlined redesign of critically acclaimed Exodus: Proxima Centauri and its two expansions Edge of Extinction and Event Horizon. The game features six asymmetrical factions, each offering multiple choices of starting home worlds and faction leaders.\n\nWhile the loved and praised game experience remains true to its predecessor, Exodus Chronicles is not merely a reprint of Exodus: Proxima Centauri. Each game mechanism has been thoroughly revisited and redesigned with the purpose of improving, enhancing, and streamlining game play.\n\n&mdash;description from the publisher\n\n",
+  "year": 0,
+  "complexity": 0,
+  "players": "1-6",
+  "bgg_rating": 6.01925,
+  "bayes_average": 0,
+  "play_time": "60-180 min",
+  "min_age": 14,
+  "designer": "Rainer Ahlfors, Andrei Novac",
+  "publisher": "Board&Dice",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/o1c6450RHhFPoDjCVEzfZA__small/img/N6v8kyfALMjLonnSqjNiK1PP4sc=/fit-in/200x150/filters:strip_icc()/pic4615722.jpg",
+  "image": "https://cf.geekdo-images.com/o1c6450RHhFPoDjCVEzfZA__original/img/pAINoduAl0RTcGH3jvQtQ60a_qE=/0x0/filters:format(jpeg)/pic4615722.jpg",
+  "categories": [
+    "Civilization",
+    "Economic",
+    "Negotiation",
+    "Political",
+    "Science Fiction",
+    "Space Exploration",
+    "Wargame"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Auction / Bidding",
+    "Dice Rolling",
+    "Grid Movement",
+    "Modular Board",
+    "Trading",
+    "Variable Phase Order",
+    "Variable Player Powers",
+    "Voting",
+    "Worker Placement"
+  ],
+  "reimplements": [
+    170855,
+    211963,
+    122842
+  ],
+  "reimplemented_by": [],
+  "num_ratings": 4,
+  "owned": 1,
+  "wishing": 99,
+  "trading": 0,
+  "wanting": 11
+}

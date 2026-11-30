@@ -1,0 +1,46 @@
+{
+  "id": 62219,
+  "name": "Dominant Species",
+  "description": "90,000 B.C. &mdash; A great ice age is fast approaching. Another titanic struggle for global supremacy has unwittingly commenced between the varying animal species. \nDominant Species is a game that abstractly recreates a tiny portion of ancient history: the ponderous encroachment of an ice age and what that entails for the living creatures trying to adapt to the slowly-changing earth. \nEach player will assume the role of one of six major animal classes&mdash;mammal, reptile, bird, amphibian, arachnid, or insect. Each begins the game more or less in a state of natural balance in relation to one another. But that won&rsquo;t last: It is indeed \"survival of the fittest\".\nThrough wily action pawn placement, players will strive to become dominant on as many different terrain tiles as possible in order to claim powerful card effects. Players will also want to propagate their individual species in order to earn victory points for their particular animal. Players will be aided in these endeavors via speciation, migration, and adaptation actions, among others. \nAll of this eventually leads to the end game&mdash;the final ascent of the ice age&mdash;where the player having accumulated the most victory points will have his animal crowned the Dominant Species. \nBut somebody better become dominant quickly, because it&rsquo;s getting mighty cold...\n\nGame Play\nThe large hexagonal tiles are used throughout the game to create an ever-expanding interpretation of earth as it might have appeared a thousand centuries ago. The smaller tundra tiles will be placed atop the larger tiles&mdash;converting them into tundra in the process&mdash;as the ice age encroaches.\nThe cylindrical action pawns (or \"AP\"s) drive the game. Each AP will allow a player to perform the various actions that can be taken, such as speciation, environmental change, migration, or glaciation. After being placed on the action display during the Planning Phase, an AP will trigger that particular action for the owning player during the Execution Phase.\nGenerally, players will be trying to enhance their own animal&rsquo;s survivability while simultaneously trying to hinder that of their opponents&rsquo;&mdash;hopefully collecting valuable victory points (or \"VP\"s) along the way. The various cards will aid in these efforts, giving players useful one-time abilities or an opportunity for recurring VP gains.\nThroughout the game, species cubes will be added to, moved about in, and removed from the tiles in play (the \"earth\"). Element disks will be added to and removed from both animals and earth. \nWhen the game ends, players will conduct a final scoring of each tile&mdash;after which the player controlling the animal with the highest VP total wins.\n\n",
+  "year": 2010,
+  "complexity": 4.0449,
+  "players": "2-6",
+  "bgg_rating": 7.79797,
+  "bayes_average": 7.54726,
+  "play_time": "120-240 min",
+  "min_age": 14,
+  "designer": "Chad Jensen",
+  "publisher": "GMT Games, Allplay, asmodee, Asterion Press, Banana Games, Board Game Rookie, Doit Games, Filosofia Éditions, Korea Boardgames, PHALANX, Udo Grebe Gamedesign, Wargames Club Publishing, 狗吠火車",
+  "type": "boardgame",
+  "thumbnail": "https://cf.geekdo-images.com/oeygRZntjNUJWvc8SxDfww__small/img/PUmSkY6ZKL81b6YuP1U59R3VdRE=/fit-in/200x150/filters:strip_icc()/pic784193.jpg",
+  "image": "https://cf.geekdo-images.com/oeygRZntjNUJWvc8SxDfww__original/img/U-WjAGlPXS_p89z4R0V4b8IADxA=/0x0/filters:format(jpeg)/pic784193.jpg",
+  "categories": [
+    "Animals",
+    "Environmental",
+    "Prehistoric"
+  ],
+  "mechanics": [
+    "Action Drafting",
+    "Action Queue",
+    "Area Majority / Influence",
+    "End Game Bonuses",
+    "Grid Movement",
+    "Hexagon Grid",
+    "Map Addition",
+    "Take That",
+    "Tile Placement",
+    "Turn Order: Claim Action",
+    "Variable Player Powers",
+    "Worker Placement"
+  ],
+  "reimplements": [],
+  "reimplemented_by": [
+    262941,
+    96260
+  ],
+  "num_ratings": 22650,
+  "owned": 25040,
+  "wishing": 7857,
+  "trading": 507,
+  "wanting": 1041
+}
