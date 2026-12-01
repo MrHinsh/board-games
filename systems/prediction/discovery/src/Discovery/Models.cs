@@ -17,7 +17,7 @@ sealed class Prediction
     public float Score { get; set; }
 }
 
-public enum ModelKind { Ridge, LightGbm }
+public enum ModelKind { Ridge, LightGbm, Pairwise }
 
 public static class ModelSettings
 {
@@ -27,8 +27,11 @@ public static class ModelSettings
     public const double LgbmLearningRate = 0.05;
     public const int LgbmIterations = 150;
 
+    public const double PairLambda = 10.0;
+
     public static string Describe(ModelKind k) => k switch
     {
+        ModelKind.Pairwise => $"Pairwise ranking, exact least squares on every ordered pair of training games (standardised features, lambda={PairLambda} per game), score calibrated to the rating scale",
         ModelKind.Ridge => $"Ridge regression, exact solve (standardised features, lambda={RidgeLambda})",
         _ => $"LightGBM regression via ML.NET (leaves={LgbmLeaves}, minLeaf={LgbmMinLeaf}, lr={LgbmLearningRate}, iterations={LgbmIterations}, 1 thread)",
     };
@@ -50,12 +53,17 @@ public abstract class TrainedModel
         var f = new Featurizer(training);
         var x = training.Select(f.Transform).ToList();
         var y = training.Select(g => g.Rating).ToList();
-        return kind == ModelKind.Ridge ? RidgeModel.Fit(f, x, y) : LgbmModel.Fit(f, x, y, seed);
+        return kind switch
+        {
+            ModelKind.Ridge => RidgeModel.Fit(f, x, y),
+            ModelKind.Pairwise => RidgeModel.FitPairwise(f, x, y),
+            _ => LgbmModel.Fit(f, x, y, seed),
+        };
     }
 
-    /// <summary>Loads a saved model. Ridge files are .json, LightGBM files are ML.NET .zip.</summary>
+    /// <summary>Loads a saved model. Ridge and pairwise files are .json, LightGBM files are ML.NET .zip.</summary>
     public static TrainedModel Load(string path, string kind, Featurizer f) =>
-        kind == nameof(ModelKind.Ridge) ? RidgeModel.Load(path, f) : LgbmModel.Load(path, f);
+        kind == nameof(ModelKind.LightGbm) ? LgbmModel.Load(path, f) : RidgeModel.Load(path, f);
 }
 
 /// <summary>Exact ridge regression: standardise, then solve (X'X + λI) w = X'(y - ȳ).</summary>
@@ -89,6 +97,45 @@ public sealed class RidgeModel : TrainedModel
         }
         for (int j = 0; j < p; j++) a[j, j] += ModelSettings.RidgeLambda;
         return new RidgeModel(f, new State(yMean, means, scales, Solve(a, b)));
+    }
+
+    /// <summary>
+    /// Learns from order only: for every pair where game i is rated above game j, fit w·(zi − zj) ≈ 1
+    /// (exact least squares, ridge penalty). The score is then mapped onto the rating scale with a
+    /// straight line fitted on the training games, so the saved form is a linear model like ridge.
+    /// </summary>
+    public static RidgeModel FitPairwise(Featurizer f, List<float[]> x, List<double> y)
+    {
+        int n = x.Count, p = Featurizer.Count;
+        var means = new double[p]; var scales = new double[p];
+        for (int j = 0; j < p; j++)
+        {
+            means[j] = x.Average(r => r[j]);
+            double sd = Math.Sqrt(x.Average(r => (r[j] - means[j]) * (r[j] - means[j])));
+            scales[j] = sd > 1e-12 ? sd : 1;
+        }
+        var z = x.Select(r => Enumerable.Range(0, p).Select(j => (r[j] - means[j]) / scales[j]).ToArray()).ToList();
+        var a = new double[p, p]; var b = new double[p]; var d = new double[p];
+        long pairs = 0;
+        for (int i = 0; i < n; i++)
+            for (int k = 0; k < n; k++)
+            {
+                if (y[i] <= y[k]) continue;
+                pairs++;
+                for (int j = 0; j < p; j++) d[j] = z[i][j] - z[k][j];
+                for (int j = 0; j < p; j++)
+                {
+                    b[j] += d[j];
+                    for (int c = 0; c < p; c++) a[j, c] += d[j] * d[c];
+                }
+            }
+        double penalty = ModelSettings.PairLambda * pairs / Math.Max(1, n);
+        for (int j = 0; j < p; j++) a[j, j] += penalty;
+        var w = Solve(a, b);
+
+        var score = z.Select(v => v.Zip(w, (q, r) => q * r).Sum()).ToList();
+        var line = Metrics.FitLine(score, y);
+        return new RidgeModel(f, new State(line.A, means, scales, w.Select(v => v * line.B).ToArray()));
     }
 
     static double[] Solve(double[,] a, double[] b)
@@ -180,7 +227,7 @@ public sealed class LgbmModel : TrainedModel
 
 static class ModelFiles
 {
-    public static string Extension(ModelKind k) => k == ModelKind.Ridge ? ".json" : ".zip";
-    public static string Extension(string k) => k == nameof(ModelKind.Ridge) ? ".json" : ".zip";
+    public static string Extension(ModelKind k) => k == ModelKind.LightGbm ? ".zip" : ".json";
+    public static string Extension(string k) => k == nameof(ModelKind.LightGbm) ? ".zip" : ".json";
     public static readonly CultureInfo Inv = CultureInfo.InvariantCulture;
 }

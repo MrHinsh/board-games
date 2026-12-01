@@ -29,6 +29,7 @@ public static class Check
     public const string Bgg = "BGG average (calibrated)";
     public const string Ridge = "Ridge";
     public const string Lgbm = "LightGBM";
+    public const string Pair = "Pairwise";
     public const string ModeTier = "Most common tier";
 
     public static List<FoldResult> CrossValidate(IReadOnlyList<Game> games)
@@ -99,6 +100,7 @@ public static class Check
             [Bgg] = test.Select(g => line.A + line.B * g.BggAverage).ToList(),
             [Ridge] = Predict(TrainedModel.Train(ModelKind.Ridge, train, seed), test),
             [Lgbm] = Predict(TrainedModel.Train(ModelKind.LightGbm, train, seed), test),
+            [Pair] = Predict(TrainedModel.Train(ModelKind.Pairwise, train, seed), test),
         };
 
         // Tier accuracy: predictions become tiers by order, in the training games' tier proportions.
@@ -200,9 +202,11 @@ public static class Check
         var r = CrossValidate(games);
         var lgbmGate = Gate(r, Lgbm, [Mean, Bgg, Ridge], [Bgg, Ridge]);
         var ridgeGate = Gate(r, Ridge, [Mean, Bgg], [Bgg]);
+        var pairGate = Gate(r, Pair, [Mean, Bgg], [Bgg]);
         // Suggest needs both gates. Rank needs only the ranking gate (decision 2026-11-30).
-        ModelKind? suggest = lgbmGate.Pass ? ModelKind.LightGbm : ridgeGate.Pass ? ModelKind.Ridge : null;
-        ModelKind? rank = lgbmGate.SpearmanPass ? ModelKind.LightGbm : ridgeGate.SpearmanPass ? ModelKind.Ridge : null;
+        // Pairwise is preferred, then ridge (decision 2026-12-01); LightGBM only if it beats both.
+        ModelKind? suggest = lgbmGate.Pass ? ModelKind.LightGbm : pairGate.Pass ? ModelKind.Pairwise : ridgeGate.Pass ? ModelKind.Ridge : null;
+        ModelKind? rank = lgbmGate.SpearmanPass ? ModelKind.LightGbm : pairGate.SpearmanPass ? ModelKind.Pairwise : ridgeGate.SpearmanPass ? ModelKind.Ridge : null;
 
         Directory.CreateDirectory(Path.Combine(dataDir, "model"));
         Directory.CreateDirectory(Path.Combine(dataDir, "check"));
@@ -220,7 +224,7 @@ public static class Check
         string? suggestHash = suggest is { } s1 ? hashes[s1] : null;
         string? rankHash = rank is { } r1 ? hashes[r1] : null;
 
-        string report = Report(games, r, lgbmGate, ridgeGate, suggest, suggestHash, rank, rankHash, snapHash);
+        string report = Report(games, r, [lgbmGate, pairGate, ridgeGate], suggest, suggestHash, rank, rankHash, snapHash);
         string reportName = (rankHash ?? suggestHash) ?? ("no-model-" + snapHash);
         string reportPath = Path.Combine(dataDir, "check", reportName + ".md");
         File.WriteAllText(reportPath, report, Encoding.UTF8);
@@ -235,7 +239,7 @@ public static class Check
         return 0;
     }
 
-    static string Report(List<Game> games, List<FoldResult> r, GateResult lgbm, GateResult ridge,
+    static string Report(List<Game> games, List<FoldResult> r, GateResult[] gates,
         ModelKind? selected, string? modelHash, ModelKind? rank, string? rankHash, string snapHash)
     {
         var ci = CultureInfo.InvariantCulture;
@@ -256,7 +260,7 @@ public static class Check
         sb.AppendLine();
         sb.AppendLine("| Predictor | MAE (lower better) | Spearman (higher better) | 8+ games in top fifth |");
         sb.AppendLine("|---|---|---|---|");
-        foreach (var name in new[] { Mean, Bgg, Ridge, Lgbm })
+        foreach (var name in new[] { Mean, Bgg, Ridge, Pair, Lgbm })
         {
             string sp = name == Mean ? "undefined (constant)" : Fmt(r.Select(f => f.Spearman[name]));
             string tf = name == Mean ? "n/a" : Fmt(r.Select(f => f.TopFifth[name]).Where(v => !double.IsNaN(v)));
@@ -269,7 +273,7 @@ public static class Check
         sb.AppendLine();
         sb.AppendLine("| Predictor | Exact tier | Within one tier |");
         sb.AppendLine("|---|---|---|");
-        foreach (var name in new[] { ModeTier, Bgg, Ridge, Lgbm })
+        foreach (var name in new[] { ModeTier, Bgg, Ridge, Pair, Lgbm })
             sb.AppendLine($"| {name} | {Fmt(r.Select(f => f.TierExact[name]))} | {Fmt(r.Select(f => f.TierWithinOne[name]))} |");
         var all = games.Select(g => Metrics.TierOf(g.Rating)).ToList();
         sb.AppendLine();
@@ -277,7 +281,7 @@ public static class Check
         sb.AppendLine();
         sb.AppendLine("## Gates");
         sb.AppendLine();
-        foreach (var g in new[] { lgbm, ridge })
+        foreach (var g in gates)
         {
             sb.AppendLine($"**{g.Candidate}**: {(g.Pass ? "PASS" : "FAIL")}");
             sb.AppendLine($"- Rating accuracy: {(g.MaePass ? "pass" : "fail")}. {g.MaeDetail}");

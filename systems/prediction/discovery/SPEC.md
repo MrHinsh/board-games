@@ -243,3 +243,6 @@ data/working/discovery/
 - Rank needs only the ranking gate. Suggest needs both gates. (2026-11-30)
 - F-tier ratings (below 5) mean only "not for me"; the number was never considered. The model
   trains on S–D only. Rank lists F-rated games last, flagged. Suggest never offers them. (2026-12-01)
+- The ratings are a stack ranking (tiers, then head-to-head order), so the preferred model learns
+  from order: pairwise least squares on every ordered pair, calibrated back to the rating scale.
+  Ridge stays as the fallback. (2026-12-01)
