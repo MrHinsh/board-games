@@ -4,7 +4,7 @@ Set-StrictMode -Version Latest
 # raw thing XML snapshots. Fetches missing snapshots first.
 
 function ConvertFrom-DiscoveryThingXml {
-    param([Parameter(Mandatory = $true)]$Item)
+    param([Parameter(Mandatory = $true)]$Item, [string]$FalDir = '')
 
     # Not every record has every element; read children by name so StrictMode doesn't throw.
     $child = { param($name) @($Item.ChildNodes | Where-Object { $_.LocalName -eq $name }) }
@@ -49,6 +49,15 @@ function ConvertFrom-DiscoveryThingXml {
         best_players    = $best
         rec_min_players = $(if ($rec.Count) { ($rec | Measure-Object -Minimum).Minimum } else { 0 })
         rec_max_players = $(if ($rec.Count) { ($rec | Measure-Object -Maximum).Maximum } else { 0 })
+        description     = $(
+            $d = @(& $child 'description') | Select-Object -First 1
+            if ($d) { ([System.Net.WebUtility]::HtmlDecode([string]$d.InnerText) -replace '\s+', ' ').Trim() } else { '' })
+        fans_also_like  = $(
+            $falPath = if ($FalDir) { Join-Path $FalDir "$([int]$Item.id).json" } else { '' }
+            if ($falPath -and (Test-Path $falPath)) { (@((Get-Content $falPath -Raw | ConvertFrom-Json).recs) -join '|') } else { '' })
+        num_weights     = [int]([string]$Item.SelectSingleNode('statistics/ratings/numweights/@value')?.Value)
+        num_comments    = [int]([string]$Item.SelectSingleNode('statistics/ratings/numcomments/@value')?.Value)
+        expansions      = @($links | Where-Object { $_.type -eq 'boardgameexpansion' -and $_.GetAttribute('inbound') -ne 'true' }).Count
     }
 }
 
@@ -60,11 +69,14 @@ function New-DiscoveryCandidates {
         [string]$RawDir = 'data/raw/discovery/thing'
     )
     . (Join-Path $PSScriptRoot 'Collect-ThingXml.ps1')
+    . (Join-Path $PSScriptRoot 'Collect-FansAlsoLike.ps1')
     Invoke-DiscoveryCollectThings -Ids $Ids -RawDir $RawDir
+    $falDir = Join-Path (Split-Path $RawDir -Parent) 'fal'
+    Invoke-DiscoveryCollectFansAlsoLike -Ids $Ids -RawDir $falDir
     $rows = foreach ($id in ($Ids | Sort-Object -Unique)) {
         $path = Join-Path $RawDir "$id.xml"
         if (-not (Test-Path $path)) { Write-Warning "No BGG record for $id; skipped."; continue }
-        ConvertFrom-DiscoveryThingXml -Item ([xml](Get-Content $path -Raw)).item
+        ConvertFrom-DiscoveryThingXml -Item ([xml](Get-Content $path -Raw)).item -FalDir $falDir
     }
     $dir = Split-Path -Parent $OutPath
     if ($dir -and -not (Test-Path $dir)) { New-Item -ItemType Directory -Path $dir -Force | Out-Null }

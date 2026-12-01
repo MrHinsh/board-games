@@ -26,6 +26,11 @@ public sealed record Game(
     public int BestPlayers { get; init; }
     public int RecMinPlayers { get; init; }
     public int RecMaxPlayers { get; init; }
+    public string Description { get; init; } = "";
+    public int[] FansAlsoLike { get; init; } = [];
+    public int NumWeights { get; init; }
+    public int NumComments { get; init; }
+    public int Expansions { get; init; }
 
     public Game WithRating(double rating) => this with { Rating = rating };
 }
@@ -42,7 +47,9 @@ public static class GameCsv
         int Opt(string name) => Array.IndexOf(header, name);
 
         int pubs = Opt("publishers"), artists = Opt("artists"), families = Opt("families"), domains = Opt("domains"),
-            best = Opt("best_players"), recMin = Opt("rec_min_players"), recMax = Opt("rec_max_players");
+            best = Opt("best_players"), recMin = Opt("rec_min_players"), recMax = Opt("rec_max_players"),
+            desc = Opt("description"), fal = Opt("fans_also_like"),
+            numWeights = Opt("num_weights"), numComments = Opt("num_comments"), expansions = Opt("expansions");
 
         var games = new List<Game>();
         foreach (var line in lines.Skip(1))
@@ -73,6 +80,11 @@ public static class GameCsv
                 BestPlayers = I(Get(best)),
                 RecMinPlayers = I(Get(recMin)),
                 RecMaxPlayers = I(Get(recMax)),
+                Description = Get(desc),
+                FansAlsoLike = Split(Get(fal)).Select(I).Where(v => v > 0).ToArray(),
+                NumWeights = I(Get(numWeights)),
+                NumComments = I(Get(numComments)),
+                Expansions = I(Get(expansions)),
             });
         }
         return games;

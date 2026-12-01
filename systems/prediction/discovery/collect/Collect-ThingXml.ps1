@@ -63,7 +63,8 @@ function Add-DiscoveryThingColumns {
     $rows = @(Import-Csv $GamesPath)
     $out = foreach ($r in $rows) {
         $path = Join-Path $RawDir "$($r.bgg_id).xml"
-        $publishers = ''; $artists = ''; $families = ''; $domains = ''; $best = 0; $recMin = 0; $recMax = 0
+        $publishers = ''; $artists = ''; $families = ''; $domains = ''; $best = 0; $recMin = 0; $recMax = 0; $description = ''
+        $numWeights = 0; $numComments = 0; $expansions = 0
         if (Test-Path $path) {
             $item = ([xml](Get-Content $path -Raw)).item
             $links = @($item.link)
@@ -72,6 +73,11 @@ function Add-DiscoveryThingColumns {
             $artists = (& $names 'boardgameartist' | Where-Object { $_ -ne '(Uncredited)' }) -join '|'
             $families = (& $names 'boardgamefamily' | Where-Object { $_ -notmatch '^(Admin|Digital Implementations|Crowdfunding):' }) -join '|'
             $domains = (@($item.statistics.ratings.ranks.rank | Where-Object { $_.type -eq 'family' } | ForEach-Object { [string]$_.name })) -join '|'
+            $numWeights = [int]$item.statistics.ratings.numweights.value
+            $numComments = [int]$item.statistics.ratings.numcomments.value
+            $expansions = @($links | Where-Object { $_.type -eq 'boardgameexpansion' -and $_.GetAttribute('inbound') -ne 'true' }).Count
+            $descNode =@($item.ChildNodes | Where-Object { $_.LocalName -eq 'description' }) | Select-Object -First 1
+            if ($descNode) { $description = ([System.Net.WebUtility]::HtmlDecode([string]$descNode.InnerText) -replace '\s+', ' ').Trim() }
 
             $poll = @($item.poll | Where-Object { $_.name -eq 'suggested_numplayers' }) | Select-Object -First 1
             if ($poll) {
@@ -87,10 +93,14 @@ function Add-DiscoveryThingColumns {
                 if ($rec.Count) { $recMin = ($rec | Measure-Object -Minimum).Minimum; $recMax = ($rec | Measure-Object -Maximum).Maximum }
             }
         }
-        $r | Select-Object * -ExcludeProperty publishers, artists, families, domains, best_players, rec_min_players, rec_max_players |
+        $falPath = Join-Path (Split-Path $RawDir -Parent) "fal/$($r.bgg_id).json"
+        $fal = if (Test-Path $falPath) { (@((Get-Content $falPath -Raw | ConvertFrom-Json).recs) -join '|') } else { '' }
+        $r | Select-Object * -ExcludeProperty publishers, artists, families, domains, best_players, rec_min_players, rec_max_players, description, fans_also_like, num_weights, num_comments, expansions |
             Add-Member -PassThru -NotePropertyMembers ([ordered]@{
                 publishers = $publishers; artists = $artists; families = $families; domains = $domains
                 best_players = $best; rec_min_players = $recMin; rec_max_players = $recMax
+                description = $description; fans_also_like = $fal
+                num_weights = $numWeights; num_comments = $numComments; expansions = $expansions
             })
     }
     @($out) | Export-Csv -Path $GamesPath -Encoding UTF8

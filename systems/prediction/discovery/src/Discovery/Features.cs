@@ -20,9 +20,11 @@ public sealed class Featurizer
         "categoryAffinityAvg", "categoryAffinityMax",
         "weight", "minPlayers", "maxPlayers", "bestPlayers", "recMinPlayers", "recMaxPlayers",
         "logPlayTime", "year", "bggAverage", "logNumRatings",
+        "weightVotesPerRater", "commentsPerRater", "logExpansions",
     ];
 
-    public const int Count = 24;
+    // Fans Also Like and description similarity were tried (2026-11-30) and dropped: no gain.
+    public const int Count = 27;
 
     readonly double _sum;
     readonly int _n;
@@ -137,6 +139,9 @@ public sealed class Featurizer
         double recMin = g.RecMinPlayers > 0 ? g.RecMinPlayers : g.MinPlayers;
         double recMax = g.RecMaxPlayers > 0 ? g.RecMaxPlayers : g.MaxPlayers;
 
+        // Crowd engagement: how many raters also voted on weight or commented, and expansion count.
+        double raters = Math.Max(1, g.NumRatings);
+
         return
         [
             (float)d.Avg, (float)d.Max, d.Evidence,
@@ -148,6 +153,7 @@ public sealed class Featurizer
             (float)c.Avg, (float)c.Max,
             (float)weight, g.MinPlayers, g.MaxPlayers, (float)best, (float)recMin, (float)recMax,
             (float)Math.Log(1 + time), (float)year, (float)g.BggAverage, (float)Math.Log(1 + g.NumRatings),
+            (float)(g.NumWeights / raters), (float)(g.NumComments / raters), (float)Math.Log(1 + g.Expansions),
         ];
     }
 }

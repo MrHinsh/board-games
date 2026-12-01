@@ -6,7 +6,11 @@ using System.Text.Json;
 
 namespace Discovery;
 
-public sealed record FoldResult(int Seed, int Fold, Dictionary<string, double> Mae, Dictionary<string, double> Spearman, Dictionary<string, double> TopFifth);
+public sealed record FoldResult(int Seed, int Fold, Dictionary<string, double> Mae, Dictionary<string, double> Spearman, Dictionary<string, double> TopFifth)
+{
+    public Dictionary<string, double> TierExact { get; init; } = [];
+    public Dictionary<string, double> TierWithinOne { get; init; } = [];
+}
 
 public sealed record GateResult(string Candidate, bool MaePass, bool SpearmanPass, string MaeDetail, string SpearmanDetail)
 {
@@ -25,23 +29,51 @@ public static class Check
     public const string Bgg = "BGG average (calibrated)";
     public const string Ridge = "Ridge";
     public const string Lgbm = "LightGBM";
+    public const string ModeTier = "Most common tier";
 
     public static List<FoldResult> CrossValidate(IReadOnlyList<Game> games)
     {
         var results = new List<FoldResult>();
         foreach (var seed in Seeds)
-        {
-            var order = games.OrderBy(g => g.BggId).ToArray();
-            new Random(seed).Shuffle(order);
             for (int fold = 0; fold < Folds; fold++)
             {
                 // Test games are set aside before anything rating-derived is calculated.
-                var test = order.Where((_, i) => i % Folds == fold).ToList();
-                var train = order.Where((_, i) => i % Folds != fold).ToList();
+                var (train, test) = Split(games, seed, fold);
                 results.Add(RunFold(seed, fold, train, test));
             }
-        }
         return results;
+    }
+
+    /// <summary>Games in one series (same title before any ':') always share a fold.</summary>
+    public static string SeriesKey(Game g)
+    {
+        int i = g.Name.IndexOf(':');
+        return (i > 0 ? g.Name[..i] : g.Name).Trim().ToLowerInvariant();
+    }
+
+    public static (List<Game> Train, List<Game> Test) Split(IReadOnlyList<Game> games, int seed, int fold)
+    {
+        var groups = games.GroupBy(SeriesKey).OrderBy(g => g.Key, StringComparer.Ordinal).ToArray();
+        new Random(seed).Shuffle(groups);
+        var testKeys = groups.Where((_, i) => i % Folds == fold).Select(g => g.Key).ToHashSet();
+        return (games.Where(g => !testKeys.Contains(SeriesKey(g))).ToList(), games.Where(g => testKeys.Contains(SeriesKey(g))).ToList());
+    }
+
+    /// <summary>Keeps one row per game: linked editions in equivalent-games.json collapse to the primary id.</summary>
+    public static List<Game> CollapseEditions(List<Game> games, string equivalentPath)
+    {
+        if (!File.Exists(equivalentPath)) return games;
+        using var doc = JsonDocument.Parse(File.ReadAllText(equivalentPath));
+        var drop = new HashSet<int>();
+        var ids = games.Select(g => g.BggId).ToHashSet();
+        foreach (var e in doc.RootElement.EnumerateArray())
+        {
+            int primary = e.GetProperty("primary_bgg_id").GetInt32();
+            foreach (var l in e.GetProperty("linked_bgg_ids").EnumerateArray())
+                // Keep the linked row only if the primary isn't rated.
+                if (ids.Contains(primary)) drop.Add(l.GetInt32());
+        }
+        return games.Where(g => !drop.Contains(g.BggId)).ToList();
     }
 
     public static FoldResult RunFold(int seed, int fold, List<Game> train, List<Game> test)
@@ -58,13 +90,52 @@ public static class Check
             [Lgbm] = Predict(TrainedModel.Train(ModelKind.LightGbm, train, seed), test),
         };
 
+        // Tier accuracy: predictions become tiers by order, in the training games' tier proportions.
+        // "Mode" always guesses the training set's most common tier.
+        var trainTiers = train.Select(g => Metrics.TierOf(g.Rating)).ToList();
+        var actualTiers = actual.Select(Metrics.TierOf).ToList();
+        int mode = trainTiers.GroupBy(t => t).OrderByDescending(g => g.Count()).ThenBy(g => g.Key).First().Key;
+        var tierAcc = preds.Where(p => p.Key != Mean)
+            .ToDictionary(p => p.Key, p => Metrics.TierAccuracy(actualTiers, Metrics.TiersByOrder(p.Value, trainTiers)));
+        tierAcc[ModeTier] = Metrics.TierAccuracy(actualTiers, actualTiers.Select(_ => mode).ToList());
+
         return new FoldResult(seed, fold,
             preds.ToDictionary(p => p.Key, p => Metrics.Mae(actual, p.Value)),
             preds.ToDictionary(p => p.Key, p => Metrics.Spearman(actual, p.Value)),
-            preds.ToDictionary(p => p.Key, p => Metrics.TopFifthHit(actual, p.Value)));
+            preds.ToDictionary(p => p.Key, p => Metrics.TopFifthHit(actual, p.Value)))
+        {
+            TierExact = tierAcc.ToDictionary(t => t.Key, t => t.Value.Exact),
+            TierWithinOne = tierAcc.ToDictionary(t => t.Key, t => t.Value.WithinOne),
+        };
     }
 
     static List<double> Predict(TrainedModel m, List<Game> test) => test.Select(m.Predict).ToList();
+
+    /// <summary>Out-of-fold ridge predictions for every game (first seed), for the misses list.</summary>
+    public static List<(Game Game, double Predicted, int PredictedTier)> OutOfFold(IReadOnlyList<Game> games)
+    {
+        var result = new List<(Game, double, int)>();
+        for (int fold = 0; fold < Folds; fold++)
+        {
+            var (train, test) = Split(games, Seeds[0], fold);
+            var model = TrainedModel.Train(ModelKind.Ridge, train, Seeds[0]);
+            var p = test.Select(model.Predict).ToList();
+            var tiers = Metrics.TiersByOrder(p, train.Select(g => Metrics.TierOf(g.Rating)).ToList());
+            for (int i = 0; i < test.Count; i++) result.Add((test[i], p[i], tiers[i]));
+        }
+        return result;
+    }
+
+    static string MissesCsv(List<(Game Game, double Predicted, int PredictedTier)> oof)
+    {
+        var sb = new StringBuilder("bgg_id,name,rating,actual_tier,predicted_tier,tier_gap,predicted_rank_score,designers,weight,year\n");
+        foreach (var (g, p, t) in oof.OrderByDescending(x => Math.Abs(Metrics.TierOf(x.Game.Rating) - x.PredictedTier)).ThenByDescending(x => Math.Abs(x.Game.Rating - x.Predicted)))
+            sb.AppendLine(string.Join(",", g.BggId, "\"" + g.Name.Replace("\"", "\"\"") + "\"", g.Rating.ToString("F3", CultureInfo.InvariantCulture),
+                Metrics.Tiers[Metrics.TierOf(g.Rating)], Metrics.Tiers[t], t - Metrics.TierOf(g.Rating),
+                p.ToString("F2", CultureInfo.InvariantCulture), "\"" + string.Join("|", g.Designers) + "\"",
+                g.Weight.ToString("F2", CultureInfo.InvariantCulture), g.Year));
+        return sb.ToString();
+    }
 
     public static GateResult Gate(List<FoldResult> r, string candidate, string[] maeBaselines, string[] spearmanBaselines)
     {
@@ -106,8 +177,9 @@ public static class Check
     public static int Run(string dataDir)
     {
         string gamesPath = Path.Combine(dataDir, "games.csv");
-        var games = GameCsv.Load(gamesPath);
-        Console.WriteLine($"Loaded {games.Count} rated games.");
+        var loaded = GameCsv.Load(gamesPath);
+        var games = CollapseEditions(loaded, Path.Combine(dataDir, "..", "canonical", "equivalent-games.json"));
+        Console.WriteLine($"Loaded {loaded.Count} rated games; {games.Count} after merging duplicate editions.");
 
         string snapHash = Sha256(gamesPath);
         Directory.CreateDirectory(Path.Combine(dataDir, "snapshots"));
@@ -141,6 +213,7 @@ public static class Check
         string reportName = (rankHash ?? suggestHash) ?? ("no-model-" + snapHash);
         string reportPath = Path.Combine(dataDir, "check", reportName + ".md");
         File.WriteAllText(reportPath, report, Encoding.UTF8);
+        File.WriteAllText(Path.Combine(dataDir, "check", reportName + "-misses.csv"), MissesCsv(OutOfFold(games)), new UTF8Encoding(false));
 
         File.WriteAllText(Path.Combine(dataDir, "check", "latest.json"), JsonSerializer.Serialize(new LatestCheck(
             suggest?.ToString(), suggestHash, rank?.ToString(), rankHash, snapHash, reportName + ".md",
@@ -162,7 +235,7 @@ public static class Check
         sb.AppendLine($"- Rated games: {games.Count}");
         sb.AppendLine($"- Ratings snapshot (SHA-256 of games.csv): `{snapHash}`");
         sb.AppendLine($"- Git commit: `{GitCommit()}`");
-        sb.AppendLine($"- Fold seeds: {string.Join(", ", Seeds)} × {Folds} folds = {r.Count} folds");
+        sb.AppendLine($"- Fold seeds: {string.Join(", ", Seeds)} × {Folds} folds = {r.Count} folds; duplicate editions merged, and games in one series (same title before ':') always share a fold");
         sb.AppendLine($"- Suggest model (both gates): **{(selected is null ? "none: no model passed both gates" : selected.ToString())}**");
         if (selected is { } k) sb.AppendLine($"  - Settings: {ModelSettings.Describe(k)}; file SHA-256 `{modelHash}`");
         sb.AppendLine($"- Rank model (ranking gate only): **{(rank is null ? "none: no model passed the ranking gate" : rank.ToString())}**");
@@ -178,6 +251,18 @@ public static class Check
             string tf = name == Mean ? "n/a" : Fmt(r.Select(f => f.TopFifth[name]).Where(v => !double.IsNaN(v)));
             sb.AppendLine($"| {name} | {Fmt(r.Select(f => f.Mae[name]))} | {sp} | {tf} |");
         }
+        sb.AppendLine();
+        sb.AppendLine("## Tier accuracy (reported, not a gate)");
+        sb.AppendLine();
+        sb.AppendLine("Tiers come from the rating bands in `.agents/context/tier-ranking-formula.md`. Each predictor's scores become tiers by order, in the training games' tier proportions, so only the order matters, not the decimal scale.");
+        sb.AppendLine();
+        sb.AppendLine("| Predictor | Exact tier | Within one tier |");
+        sb.AppendLine("|---|---|---|");
+        foreach (var name in new[] { ModeTier, Bgg, Ridge, Lgbm })
+            sb.AppendLine($"| {name} | {Fmt(r.Select(f => f.TierExact[name]))} | {Fmt(r.Select(f => f.TierWithinOne[name]))} |");
+        var all = games.Select(g => Metrics.TierOf(g.Rating)).ToList();
+        sb.AppendLine();
+        sb.AppendLine("Tier counts (all rated games): " + string.Join(", ", Metrics.Tiers.Select((t, i) => $"{t} {all.Count(x => x == i)}")));
         sb.AppendLine();
         sb.AppendLine("## Gates");
         sb.AppendLine();

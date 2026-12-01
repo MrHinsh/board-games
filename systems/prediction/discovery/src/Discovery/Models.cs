@@ -21,7 +21,7 @@ public enum ModelKind { Ridge, LightGbm }
 
 public static class ModelSettings
 {
-    public const double RidgeLambda = 1.0;
+    public const double RidgeLambda = 100.0;
     public const int LgbmLeaves = 8;
     public const int LgbmMinLeaf = 15;
     public const double LgbmLearningRate = 0.05;

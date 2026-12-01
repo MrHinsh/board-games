@@ -9,6 +9,10 @@ public class FeatureTests
         new(id, $"Game {id}", rating, 2020, 3.0, 1, 4, 90, 7.5, 1000, [designer], ["Pub"], mechanics, ["Economic"])
         {
             Families = [$"Series: {designer}"], Artists = ["Artist"], Domains = ["strategygames"], BestPlayers = 3,
+            // Fans Also Like links across the train/test split, and shared description words,
+            // so the leakage tests cover both new feature groups.
+            FansAlsoLike = [id % 8 + 1, (id + 2) % 8 + 1],
+            Description = $"{designer} builds railway networks {string.Join(' ', mechanics)} trading ships harbour",
         };
 
     static List<Game> Sample() =>
@@ -78,6 +82,36 @@ public class FeatureTests
             Assert.Equal(a.Predict(g), b.Predict(g), 12);
             Assert.Equal(a.Predict(g), loaded.Predict(g), 12);
         }
+    }
+
+    [Fact]
+    public void Tiers_follow_the_rating_bands()
+    {
+        Assert.Equal([0, 1, 2, 3, 4, 5, 5], new[] { 9.999, 8.0, 7.5, 6.0, 5.2, 4.999, 1.0 }.Select(Metrics.TierOf));
+    }
+
+    [Fact]
+    public void Tiers_by_order_use_training_proportions_and_ignore_scale()
+    {
+        // Training: half S, half F. Four predictions: top two become S, bottom two F.
+        int[] train = [0, 0, 5, 5];
+        Assert.Equal([5, 0, 0, 5], Metrics.TiersByOrder([1.0, 50.0, 40.0, 2.0], train));
+        Assert.Equal(Metrics.TiersByOrder([1.0, 50.0, 40.0, 2.0], train), Metrics.TiersByOrder([0.1, 5.0, 4.0, 0.2], train));
+    }
+
+    [Fact]
+    public void Series_share_a_fold_and_linked_editions_collapse()
+    {
+        var games = new List<Game> { G(1, 9, "A"), G(2, 8, "A") with { Name = "Dune: Imperium" }, G(3, 7, "B") with { Name = "Dune: Uprising" } };
+        for (int fold = 0; fold < Check.Folds; fold++)
+        {
+            var (_, test) = Check.Split(games, 1, fold);
+            Assert.Equal(test.Any(g => g.BggId == 2), test.Any(g => g.BggId == 3));
+        }
+        string path = Path.GetTempFileName();
+        File.WriteAllText(path, "[{\"primary_bgg_id\":1,\"linked_bgg_ids\":[2]}]");
+        Assert.Equal([1, 3], Check.CollapseEditions(games, path).Select(g => g.BggId));
+        File.Delete(path);
     }
 
     [Fact]

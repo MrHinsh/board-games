@@ -2,8 +2,8 @@
   "SuggestModel": null,
   "SuggestModelHash": null,
   "RankModel": "Ridge",
-  "RankModelHash": "5ea40d344e701b4c16be3df09f1167cb62608e48aea2664dd5768b2c26b71bc3",
-  "RatingsSnapshot": "d9b12c58421d814f13009ad180dd87daad951cc8140056118d732fcba55d1fd4",
-  "Report": "5ea40d344e701b4c16be3df09f1167cb62608e48aea2664dd5768b2c26b71bc3.md",
-  "CheckedAt": "2026-11-30T11:56:42.7506864Z"
+  "RankModelHash": "8274c59466292f57c586e178bedcb0a73e199691381298f006b495c387c90242",
+  "RatingsSnapshot": "f49e15afda1a4d0d66c22bfb5cc17e8a19a019b0383f3037882581c9cf2e20cd",
+  "Report": "8274c59466292f57c586e178bedcb0a73e199691381298f006b495c387c90242.md",
+  "CheckedAt": "2026-12-01T10:33:04.6852279Z"
 }

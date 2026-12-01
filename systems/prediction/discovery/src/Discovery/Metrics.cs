@@ -49,6 +49,41 @@ public static class Metrics
         return liked.Count(topSet.Contains) / (double)liked.Count;
     }
 
+    public static readonly string[] Tiers = ["S", "A", "B", "C", "D", "F"];
+
+    /// <summary>
+    /// Tier from a decimal rating, per .agents/context/tier-ranking-formula.md:
+    /// S 9.000-9.999, A 8.x, B 7.x, C 6.x, D 5.x, F 1.000-4.999. Index 0 = S ... 5 = F.
+    /// </summary>
+    public static int TierOf(double rating) => rating >= 9 ? 0 : rating >= 8 ? 1 : rating >= 7 ? 2 : rating >= 6 ? 3 : rating >= 5 ? 4 : 5;
+
+    /// <summary>
+    /// Assigns tiers to predictions by order: the highest-scored games get S, and so on, in the
+    /// proportions the training games have. The scale of the scores doesn't matter, only the order.
+    /// </summary>
+    public static int[] TiersByOrder(IReadOnlyList<double> predicted, IReadOnlyList<int> trainTiers)
+    {
+        var share = Enumerable.Range(0, Tiers.Length).Select(t => trainTiers.Count(x => x == t) / (double)trainTiers.Count).ToArray();
+        var order = Enumerable.Range(0, predicted.Count).OrderByDescending(i => predicted[i]).ToArray();
+        var result = new int[predicted.Count];
+        double cumulative = 0;
+        int tier = 0;
+        for (int k = 0; k < order.Length; k++)
+        {
+            double position = (k + 0.5) / order.Length;
+            while (tier < Tiers.Length - 1 && position > cumulative + share[tier]) { cumulative += share[tier]; tier++; }
+            result[order[k]] = tier;
+        }
+        return result;
+    }
+
+    public static (double Exact, double WithinOne) TierAccuracy(IReadOnlyList<int> actual, IReadOnlyList<int> predicted)
+    {
+        int n = actual.Count;
+        return (Enumerable.Range(0, n).Count(i => actual[i] == predicted[i]) / (double)n,
+                Enumerable.Range(0, n).Count(i => Math.Abs(actual[i] - predicted[i]) <= 1) / (double)n);
+    }
+
     /// <summary>Least-squares line rating = a + b * x, fitted on training data.</summary>
     public static (double A, double B) FitLine(IReadOnlyList<double> x, IReadOnlyList<double> y)
     {
