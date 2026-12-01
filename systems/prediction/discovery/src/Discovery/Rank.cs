@@ -33,10 +33,13 @@ public static class Rank
             return 3;
         }
         string snapPath = Path.Combine(dataDir, "snapshots", latest.RatingsSnapshot + ".csv");
-        var rated = GameCsv.Load(snapPath);
+        var all = GameCsv.Load(snapPath);
+        var rated = Check.TrainingSet(all, dataDir);
         var model = TrainedModel.Load(modelPath, latest.RankModel!, new Featurizer(rated));
 
         var ratedIds = rated.ToDictionary(g => g.BggId, g => g.Rating);
+        // Games already marked F are listed last, flagged, whatever they score.
+        var notForMe = all.Where(g => Check.NotForMe(g.Rating)).Select(g => g.BggId).ToHashSet();
         var candidates = GameCsv.Load(candidatesPath)
             // A rated candidate keeps its real rating so leave-one-out applies to it.
             .Select(g => ratedIds.TryGetValue(g.BggId, out var r) ? g.WithRating(r) : g)
@@ -44,7 +47,11 @@ public static class Rank
 
         var rows = candidates
             .Select(g => (g, p: model.Predict(g), e: model.Featurizer.Explain(g)))
-            .OrderByDescending(x => x.p)
+            .Select(x => notForMe.Contains(x.g.BggId)
+                ? (x.g, x.p, e: (["You rated this F (not for me)", .. x.e.Evidence], x.e.LimitedHistory))
+                : x)
+            .OrderBy(x => notForMe.Contains(x.g.BggId))
+            .ThenByDescending(x => x.p)
             .ToList();
 
         var sb = new StringBuilder();

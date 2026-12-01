@@ -59,6 +59,17 @@ public static class Check
         return (games.Where(g => !testKeys.Contains(SeriesKey(g))).ToList(), games.Where(g => testKeys.Contains(SeriesKey(g))).ToList());
     }
 
+    /// <summary>Lowest rating used for training. F-tier ratings (below 5) only mark "not for me";
+    /// the number itself was never considered (decision 2026-12-01), so they are not trained on.</summary>
+    public const double MinTrainingRating = 5.0;
+
+    public static bool NotForMe(double rating) => rating < MinTrainingRating;
+
+    /// <summary>The games the model learns from: one row per game, F tier left out.</summary>
+    public static List<Game> TrainingSet(List<Game> loaded, string dataDir) =>
+        CollapseEditions(loaded, Path.Combine(dataDir, "..", "canonical", "equivalent-games.json"))
+            .Where(g => !NotForMe(g.Rating)).ToList();
+
     /// <summary>Keeps one row per game: linked editions in equivalent-games.json collapse to the primary id.</summary>
     public static List<Game> CollapseEditions(List<Game> games, string equivalentPath)
     {
@@ -178,8 +189,8 @@ public static class Check
     {
         string gamesPath = Path.Combine(dataDir, "games.csv");
         var loaded = GameCsv.Load(gamesPath);
-        var games = CollapseEditions(loaded, Path.Combine(dataDir, "..", "canonical", "equivalent-games.json"));
-        Console.WriteLine($"Loaded {loaded.Count} rated games; {games.Count} after merging duplicate editions.");
+        var games = TrainingSet(loaded, dataDir);
+        Console.WriteLine($"Loaded {loaded.Count} rated games; {games.Count} after merging duplicate editions and leaving out F tier.");
 
         string snapHash = Sha256(gamesPath);
         Directory.CreateDirectory(Path.Combine(dataDir, "snapshots"));
@@ -235,7 +246,7 @@ public static class Check
         sb.AppendLine($"- Rated games: {games.Count}");
         sb.AppendLine($"- Ratings snapshot (SHA-256 of games.csv): `{snapHash}`");
         sb.AppendLine($"- Git commit: `{GitCommit()}`");
-        sb.AppendLine($"- Fold seeds: {string.Join(", ", Seeds)} × {Folds} folds = {r.Count} folds; duplicate editions merged, and games in one series (same title before ':') always share a fold");
+        sb.AppendLine($"- Fold seeds: {string.Join(", ", Seeds)} × {Folds} folds = {r.Count} folds; duplicate editions merged, and games in one series (same title before ':') always share a fold; F-tier games (\"not for me\", rating below {MinTrainingRating}) are left out");
         sb.AppendLine($"- Suggest model (both gates): **{(selected is null ? "none: no model passed both gates" : selected.ToString())}**");
         if (selected is { } k) sb.AppendLine($"  - Settings: {ModelSettings.Describe(k)}; file SHA-256 `{modelHash}`");
         sb.AppendLine($"- Rank model (ranking gate only): **{(rank is null ? "none: no model passed the ranking gate" : rank.ToString())}**");

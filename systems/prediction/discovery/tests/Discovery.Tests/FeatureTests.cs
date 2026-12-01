@@ -115,6 +115,13 @@ public class FeatureTests
     }
 
     [Fact]
+    public void F_tier_is_not_trained_on()
+    {
+        Assert.True(Check.NotForMe(4.999));
+        Assert.False(Check.NotForMe(5.0));
+    }
+
+    [Fact]
     public void Csv_parser_handles_quotes_and_commas()
     {
         Assert.Equal(["a", "b,c", "d\"e"], GameCsv.ParseLine("\"a\",\"b,c\",\"d\"\"e\""));

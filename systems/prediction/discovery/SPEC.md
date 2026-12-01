@@ -241,3 +241,5 @@ data/working/discovery/
 - The club score is shown from day one, labelled experimental, and saved before play.
 - `minNumRatings = 100` is an adjustable Suggest default.
 - Rank needs only the ranking gate. Suggest needs both gates. (2026-11-30)
+- F-tier ratings (below 5) mean only "not for me"; the number was never considered. The model
+  trains on S–D only. Rank lists F-rated games last, flagged. Suggest never offers them. (2026-12-01)
