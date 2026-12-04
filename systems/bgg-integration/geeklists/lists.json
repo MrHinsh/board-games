@@ -1,5 +1,12 @@
 [
   {
+    "key": "all-time-2026",
+    "title": "Top 10 Games of All Time 2026",
+    "description": "My top 10 games of all time for 2026, taken from my own ratings. Kept up to date until the end of 2026, then left as a record of the year.",
+    "geeklistId": 388985,
+    "until": "2026-12-31"
+  },
+  {
     "key": "heavy-euros",
     "title": "Top 10 Heavy Euros",
     "description": "My top 10 heavy euros (BGG weight 3.5 or more), taken from my own ratings. Kept up to date as my ratings change.",

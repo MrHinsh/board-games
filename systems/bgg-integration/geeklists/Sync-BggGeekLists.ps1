@@ -20,6 +20,9 @@ $ErrorActionPreference = 'Stop'
 $api = 'https://api.geekdo.com/api'
 $defs = @(Get-Content $ListsPath -Raw | ConvertFrom-Json)
 if ($Only) { $defs = @($defs | Where-Object key -eq $Only) }
+# A year list ("until" set) is kept in sync only up to that date, then stays as the year's record.
+$today = (Get-Date).Date
+$defs = @($defs | Where-Object { -not ($_.PSObject.Properties['until'] -and $_.until -and [datetime]$_.until -lt $today) })
 
 $cookie = Resolve-BggCookieForComments -SessionFile $SessionFile
 # The site's own API token for the signed-in user; held in memory only, never printed or stored.
