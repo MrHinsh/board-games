@@ -1,0 +1,32 @@
+[
+  {
+    "key": "heavy-euros",
+    "title": "Top 10 Heavy Euros",
+    "description": "My top 10 heavy euros (BGG weight 3.5 or more), taken from my own ratings. Kept up to date as my ratings change.",
+    "geeklistId": 388981,
+    "minWeight": 3.5,
+    "excludeCategories": [
+      "Wargame",
+      "Fantasy",
+      "Science Fiction"
+    ]
+  },
+  {
+    "key": "space",
+    "title": "Top 10 Space Games",
+    "description": "My top 10 space games (BGG category Space Exploration), taken from my own ratings. Kept up to date as my ratings change.",
+    "geeklistId": 388982,
+    "includeCategories": [
+      "Space Exploration"
+    ]
+  },
+  {
+    "key": "worker-placement",
+    "title": "Top 10 Worker Placement Games",
+    "description": "My top 10 worker placement games (BGG mechanic Worker Placement), taken from my own ratings. Kept up to date as my ratings change.",
+    "geeklistId": 388983,
+    "includeMechanics": [
+      "Worker Placement"
+    ]
+  }
+]

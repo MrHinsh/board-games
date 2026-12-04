@@ -28,3 +28,6 @@ if ($WhatIfPreference) {
 # Ratings may have changed the top 10: bring the profile Top 10 in line (respects -WhatIf).
 $top10Script = Join-Path $PSScriptRoot '../top10/Sync-BggProfileTop10.ps1'
 & $top10Script -WhatIf:$WhatIfPreference
+
+# The same for the themed Top 10 GeekLists in geeklists/lists.json.
+& (Join-Path $PSScriptRoot '../geeklists/Sync-BggGeekLists.ps1') -WhatIf:$WhatIfPreference
