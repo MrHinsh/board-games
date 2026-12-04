@@ -24,3 +24,7 @@ if ($WhatIfPreference) {
 }
 
 & $scriptPath @forwarded
+
+# Ratings may have changed the top 10: bring the profile Top 10 in line (respects -WhatIf).
+$top10Script = Join-Path $PSScriptRoot '../top10/Sync-BggProfileTop10.ps1'
+& $top10Script -WhatIf:$WhatIfPreference
