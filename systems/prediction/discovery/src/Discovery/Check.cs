@@ -125,13 +125,13 @@ public static class Check
     static List<double> Predict(TrainedModel m, List<Game> test) => test.Select(m.Predict).ToList();
 
     /// <summary>Out-of-fold ridge predictions for every game (first seed), for the misses list.</summary>
-    public static List<(Game Game, double Predicted, int PredictedTier)> OutOfFold(IReadOnlyList<Game> games)
+    public static List<(Game Game, double Predicted, int PredictedTier)> OutOfFold(IReadOnlyList<Game> games, ModelKind kind = ModelKind.Ridge)
     {
         var result = new List<(Game, double, int)>();
         for (int fold = 0; fold < Folds; fold++)
         {
             var (train, test) = Split(games, Seeds[0], fold);
-            var model = TrainedModel.Train(ModelKind.Ridge, train, Seeds[0]);
+            var model = TrainedModel.Train(kind, train, Seeds[0]);
             var p = test.Select(model.Predict).ToList();
             var tiers = Metrics.TiersByOrder(p, train.Select(g => Metrics.TierOf(g.Rating)).ToList());
             for (int i = 0; i < test.Count; i++) result.Add((test[i], p[i], tiers[i]));

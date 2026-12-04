@@ -25,8 +25,9 @@ This file defines non-negotiable rules for agents working in this repository.
 - Integer game ratings (1-10) are the operator's personal judgment from playing the game.
 - Game ordering (stack rank, rank-within-tier, tier moves) is also the operator's judgment,
   entered directly or via external human-comparison tools (e.g. PubMeeple pairwise ranking).
-- Agents must never propose, infer, auto-fill, or reorder ratings or rankings from BGG
-  metadata (community rating, weight, mechanics) or any other signal.
+- Agents must never change, auto-fill or reorder ratings or rankings. An agent may produce an
+  advisory tier review, listing games whose model prediction disagrees with their current tier,
+  only when the operator asks for one. Any move is made by the operator in their own ranking tools.
 - Agent responsibilities end at: preparing/enriching intake and ranking sheets, applying
   ratings/orderings the operator entered, and rebuilding derived artifacts. The conversion
   of operator-chosen order into decimal ratings is deterministic script work only.

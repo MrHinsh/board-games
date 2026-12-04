@@ -246,3 +246,5 @@ data/working/discovery/
 - The ratings are a stack ranking (tiers, then head-to-head order), so the preferred model learns
   from order: pairwise least squares on every ordered pair, calibrated back to the rating scale.
   Ridge stays as the fallback. (2026-12-01)
+- Writing the model's view to BGG private comments is allowed. Ratings, tiers and public comments
+  are never written by the model. (2026-12-04)

@@ -3,11 +3,13 @@
 #   -Step check   : cross-validate ridge and LightGBM against baselines, write the check report
 #   -Step rank    : rank a list with the model the latest check approved for ranking
 #                   -Games <club ranked.csv with a bgg_id column> or <comma-separated BGG ids>
-#   -Step test    : run the unit tests
+#   -Step notes   : model view of every rated game -> BGG private-comment queue and tier review
+#                   (push with systems/bgg-integration/comments/run.ps1, -WhatIf first)
+#   -Step test   : run the unit tests
 # Run from the repository root. collect needs the bgg-mcp server; collect and rank need $env:BGG_API_KEY.
 
 param(
-    [Parameter(Mandatory = $true)][ValidateSet('collect', 'check', 'rank', 'test')][string]$Step,
+    [Parameter(Mandatory = $true)][ValidateSet('collect', 'check', 'rank', 'notes', 'test')][string]$Step,
     [string]$Games
 )
 
@@ -57,6 +59,15 @@ switch ($Step) {
         } | Export-Csv -Path $out -Encoding UTF8
         Write-Host (Import-Csv $out | Format-Table rank, name, experimental_predicted, current_club_predicted, limited_rating_history -AutoSize | Out-String)
         Write-Host "Saved -> $out (experimental score; saved before play for the discovery check)"
+    }
+    'notes' {
+        # Model view of every rated game -> private-comment queue + tier review. Advisory only.
+        $stamp = Get-Date -Format 'yyyy-MM-dd'
+        $view = Join-Path $data "runs/$stamp-notes.csv"
+        dotnet run --project $project -c Release -- notes --data $data --out $view
+        if ($LASTEXITCODE -ne 0) { throw "notes failed ($LASTEXITCODE)" }
+        . (Join-Path $PSScriptRoot 'collect/Build-Notes.ps1')
+        New-DiscoveryNotes -ViewPath $view -Date $stamp
     }
     'test' {
         dotnet test (Join-Path $PSScriptRoot 'tests/Discovery.Tests') --nologo
