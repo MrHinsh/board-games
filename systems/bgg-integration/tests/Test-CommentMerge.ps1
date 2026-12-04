@@ -20,6 +20,17 @@ $html = @'
 <textarea name="privatecomment">Mine &amp; yours</textarea><input type="submit" name="B1" value="Save"></form>
 '@
 $f = ConvertFrom-BggEditForm -Html $html
+$bgg = @'
+<input type='hidden' name='collid' 	   value="9"><select name='pp_currency' id='x'><option><option  value="EUR" selected>EUR</select>
+<input type='hidden' name='acquisitiondate' value="2024-01-02"><input name="dateinput" type="date" value="2024-01-02" />
+<textarea style='width:100%' name='privatecomment' id='privatecomment'>Own note</textarea>
+'@
+$b = ConvertFrom-BggEditForm -Html $bgg
+Assert-Equal $b['collid'] '9' 'single-quoted name'
+Assert-Equal $b['pp_currency'] 'EUR' 'selected currency'
+Assert-Equal $b['acquisitiondate'] '2024-01-02' 'hidden date kept'
+Assert-Equal $b.Contains('dateinput') $false 'date picker left out'
+Assert-Equal $b['privatecomment'] 'Own note' 'single-quoted textarea'
 Assert-Equal $f['collid'] '123' 'hidden input'
 Assert-Equal $f['pricepaid'] '45.00' 'price paid kept'
 Assert-Equal $f['own'] '1' 'checked box kept'

@@ -40,22 +40,35 @@ function Get-BggPrivateCollectionItems {
 # Reads every field of BGG's edit form so a save sends back what was there, changing one field only.
 function ConvertFrom-BggEditForm {
     param([Parameter(Mandatory)][string]$Html)
+    # Attribute values may be in single or double quotes.
+    function Get-Attr([string]$Tag, [string]$Name) {
+        $m = [regex]::Match($Tag, "\b$Name\s*=\s*(?:""([^""]*)""|'([^']*)'|([^\s>]+))", 'IgnoreCase')
+        if (-not $m.Success) { return $null }
+        return $m.Groups[1].Value + $m.Groups[2].Value + $m.Groups[3].Value
+    }
     $form = [ordered]@{}
     foreach ($m in [regex]::Matches($Html, '<input\b[^>]*>', 'IgnoreCase')) {
         $tag = $m.Value
-        $name = [regex]::Match($tag, 'name\s*=\s*"([^"]*)"', 'IgnoreCase').Groups[1].Value
+        $name = Get-Attr $tag 'name'
         if (-not $name) { continue }
-        $type = [regex]::Match($tag, 'type\s*=\s*"([^"]*)"', 'IgnoreCase').Groups[1].Value.ToLowerInvariant()
+        $type = ([string](Get-Attr $tag 'type')).ToLowerInvariant()
         if ($type -in 'button', 'submit', 'reset') { continue }
+        # Browser-only date pickers; the hidden field next to each carries the real value.
+        if ($type -eq 'date') { continue }
         if ($type -in 'checkbox', 'radio' -and $tag -notmatch '\bchecked\b') { continue }
-        $form[$name] = [Net.WebUtility]::HtmlDecode([regex]::Match($tag, 'value\s*=\s*"([^"]*)"', 'IgnoreCase').Groups[1].Value)
+        $form[$name] = [Net.WebUtility]::HtmlDecode([string](Get-Attr $tag 'value'))
     }
-    foreach ($m in [regex]::Matches($Html, '<textarea\b[^>]*name\s*=\s*"([^"]*)"[^>]*>(.*?)</textarea>', 'IgnoreCase, Singleline')) {
-        $form[$m.Groups[1].Value] = [Net.WebUtility]::HtmlDecode($m.Groups[2].Value)
+    foreach ($m in [regex]::Matches($Html, '(<textarea\b[^>]*>)(.*?)</textarea>', 'IgnoreCase, Singleline')) {
+        $name = Get-Attr $m.Groups[1].Value 'name'
+        if ($name) { $form[$name] = [Net.WebUtility]::HtmlDecode($m.Groups[2].Value) }
     }
-    foreach ($m in [regex]::Matches($Html, '<select\b[^>]*name\s*=\s*"([^"]*)"[^>]*>(.*?)</select>', 'IgnoreCase, Singleline')) {
-        $sel = [regex]::Match($m.Groups[2].Value, '<option\b[^>]*\bselected\b[^>]*value\s*=\s*"([^"]*)"|<option\b[^>]*value\s*=\s*"([^"]*)"[^>]*\bselected\b', 'IgnoreCase')
-        if ($sel.Success) { $form[$m.Groups[1].Value] = [Net.WebUtility]::HtmlDecode($sel.Groups[1].Value + $sel.Groups[2].Value) }
+    foreach ($m in [regex]::Matches($Html, '(<select\b[^>]*>)(.*?)</select>', 'IgnoreCase, Singleline')) {
+        $name = Get-Attr $m.Groups[1].Value 'name'
+        if (-not $name) { continue }
+        $form[$name] = ''
+        foreach ($o in [regex]::Matches($m.Groups[2].Value, '<option\b[^>]*>', 'IgnoreCase')) {
+            if ($o.Value -match '\bselected\b') { $form[$name] = [Net.WebUtility]::HtmlDecode([string](Get-Attr $o.Value 'value')) }
+        }
     }
     return $form
 }
