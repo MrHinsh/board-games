@@ -11,10 +11,10 @@ function Format-DiscoveryNote {
     $lines = [System.Collections.Generic.List[string]]::new()
     $manual = ([double]$Row.manual).ToString('0.000', $inv)
     if ($Row.tier -eq 'F') {
-        $lines.Add("Manual: $manual (F, not for me)")
+        $lines.Add("Manual: $manual, tier F (not for me)")
     } else {
-        $lines.Add("Model: $($Row.model) (#$($Row.model_rank) of $($Row.of), $Date)")
-        $lines.Add("Manual: $manual (#$($Row.manual_rank) of $($Row.of), $($Row.tier) #$($Row.tier_pos) of $($Row.tier_size))")
+        $lines.Add("Model: $($Row.model), tier $($Row.model_tier) (#$($Row.model_rank) of $($Row.of), $Date)")
+        $lines.Add("Manual: $manual, tier $($Row.tier) (#$($Row.manual_rank) of $($Row.of), #$($Row.tier_pos) of $($Row.tier_size) in $($Row.tier))")
         $gap = [int]$Row.rank_gap
         $lines.Add($(if ($gap -gt 0) { "Gap: model $gap places higher" } elseif ($gap -lt 0) { "Gap: model $(-$gap) places lower" } else { 'Gap: none' }))
     }
