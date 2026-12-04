@@ -21,7 +21,7 @@ $headers = @{ Authorization = "GeekAuth $token"; Origin = 'https://boardgamegeek
 $list = (Invoke-WebRequest "$api/geeklist/$GeekListId" -Headers $headers).Content | ConvertFrom-Json
 if ($list.submitted) { "$($list.name) ($GeekListId) is already published."; return }
 if ($PSCmdlet.ShouldProcess("$($list.name) ($GeekListId)", 'Publish GeekList (cannot be undone)')) {
-    Invoke-WebRequest "$api/geeklist/$GeekListId" -Method Patch -Headers $headers -ContentType 'application/json' -Body '{"submitted":true}' | Out-Null
+    Invoke-WebRequest "$api/geeklist/$GeekListId" -Method Patch -Headers $headers -ContentType 'application/merge-patch+json' -Body '{"submitted":true}' | Out-Null
     $after = (Invoke-WebRequest "$api/geeklist/$GeekListId" -Headers $headers).Content | ConvertFrom-Json
     if (-not $after.submitted) { throw "Publish did not take: $GeekListId is still a draft." }
     "Published $($list.name): https://boardgamegeek.com/geeklist/$GeekListId"
