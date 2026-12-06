@@ -1,0 +1,122 @@
+<item type="boardgame" id="469594">
+  <thumbnail>https://cf.geekdo-images.com/Fd_I2jjp3A3RQTrWKO3Tow__small/img/0f-PJq-BTqKYoOGikSLh34-8Wt0=/fit-in/200x150/filters:strip_icc()/pic9552704.png</thumbnail>
+  <image>https://cf.geekdo-images.com/Fd_I2jjp3A3RQTrWKO3Tow__original/img/MzeKVRVybrWonEi9Tqn1BRDjGFM=/0x0/filters:format(png)/pic9552704.png</image>
+  <name type="primary" sortindex="1" value="Carcassonne Labyrinth" />
+  <description>Two popular classic games with a twist &amp;ndash; Carcassonne Labyrinth combines the best of both worlds. For 40 years, Labyrinth has been thrilling families worldwide &amp;ndash; and for 25 years, Carcassonne has been an international game night favorite. Now, both classics come together in a completely new game.
+
+Players push tiles into the layout of the maze to shift the Labyrinth so they may find a path that leads to the treasure they seek. Any treasure tiles they collect and tiles pushed out of the Labyrinth can then be used to build the cities and roads of Carcassonne!
+ The player who moves the most cleverly and builds the most skillfully wins this creative reinterpretation of two timeless games.
+
+&amp;mdash;description from the publisher
+
+</description>
+  <yearpublished value="2026" />
+  <minplayers value="1" />
+  <maxplayers value="4" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="14">
+    <results numplayers="1">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="6" />
+      <result value="Not Recommended" numvotes="1" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="3" />
+      <result value="Recommended" numvotes="8" />
+      <result value="Not Recommended" numvotes="0" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="11" />
+      <result value="Recommended" numvotes="1" />
+      <result value="Not Recommended" numvotes="0" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="2" />
+      <result value="Recommended" numvotes="7" />
+      <result value="Not Recommended" numvotes="0" />
+    </results>
+    <results numplayers="4+">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="0" />
+      <result value="Not Recommended" numvotes="6" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 3 players" />
+    <result name="recommmendedwith" value="Recommended with 1–4 players" />
+  </poll-summary>
+  <playingtime value="0" />
+  <minplaytime value="30" />
+  <maxplaytime value="0" />
+  <minage value="8" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="5">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="0" />
+      <result value="5" numvotes="0" />
+      <result value="6" numvotes="0" />
+      <result value="8" numvotes="5" />
+      <result value="10" numvotes="0" />
+      <result value="12" numvotes="0" />
+      <result value="14" numvotes="0" />
+      <result value="16" numvotes="0" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="2">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="2" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="0" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="0" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="0" />
+      <result level="5" value="Unplayable in another language" numvotes="0" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1059" value="Maze" />
+  <link type="boardgamecategory" id="1035" value="Medieval" />
+  <link type="boardgamecategory" id="1028" value="Puzzle" />
+  <link type="boardgamecategory" id="1086" value="Territory Building" />
+  <link type="boardgamemechanic" id="2043" value="Enclosure" />
+  <link type="boardgamemechanic" id="2959" value="Map Addition" />
+  <link type="boardgamemechanic" id="2961" value="Map Deformation" />
+  <link type="boardgamemechanic" id="2011" value="Modular Board" />
+  <link type="boardgamemechanic" id="2081" value="Network and Route Building" />
+  <link type="boardgamemechanic" id="2048" value="Pattern Building" />
+  <link type="boardgamemechanic" id="3005" value="Slide / Push" />
+  <link type="boardgamemechanic" id="2940" value="Square Grid" />
+  <link type="boardgamemechanic" id="2002" value="Tile Placement" />
+  <link type="boardgamefamily" id="22184" value="Admin: Upcoming Releases" />
+  <link type="boardgamefamily" id="67858" value="Cities: Carcassonne (France)" />
+  <link type="boardgamefamily" id="79006" value="Components:  Meeples" />
+  <link type="boardgamefamily" id="81601" value="Components: Map (Regional scale)" />
+  <link type="boardgamefamily" id="2" value="Game: Carcassonne" />
+  <link type="boardgamefamily" id="114" value="Game: Labyrinth (Ravensburger)" />
+  <link type="boardgameexpansion" id="481110" value="Carcassonne Labyrinth: Crown Quests" />
+  <link type="boardgameexpansion" id="481113" value="Carcassonne Labyrinth: Dragon Treasure" />
+  <link type="boardgamedesigner" id="217" value="Max J. Kobbert" />
+  <link type="boardgamedesigner" id="398" value="Klaus-Jürgen Wrede" />
+  <link type="boardgameartist" id="127899" value="Marcel Gröber" />
+  <link type="boardgameartist" id="145317" value="Franz-Georg Stämmele" />
+  <link type="boardgamepublisher" id="133" value="Hans im Glück" />
+  <link type="boardgamepublisher" id="34" value="Ravensburger AG" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="452" />
+      <average value="7.28827" />
+      <bayesaverage value="5.75367" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="5526" bayesaverage="5.75367" />
+      </ranks>
+      <stddev value="1.30257" />
+      <median value="0" />
+      <owned value="1383" />
+      <trading value="5" />
+      <wanting value="77" />
+      <wishing value="421" />
+      <numcomments value="119" />
+      <numweights value="18" />
+      <averageweight value="1.8333" />
+    </ratings>
+  </statistics>
+</item>

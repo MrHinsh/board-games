@@ -182,7 +182,8 @@ function Get-BggCollectionItems {
         }
 
         [xml]$xml = $response.Content
-        $items = @($xml.items.item)
+        # An empty collection result has no <item>; StrictMode throws on the missing property.
+        $items = @($xml.SelectNodes('/items/item'))
         if ($items.Count -eq 0) {
             return @()
         }

@@ -1,27 +1,5 @@
 [
   {
-    "bgg_id": 434367,
-    "name": "Nippon: Zaibatsu",
-    "tier": "A",
-    "source_bucket": 9,
-    "rank_in_tier": 35,
-    "current_rating": 0.0,
-    "target_rating": 8.5,
-    "delta": 8.5,
-    "status": "queued"
-  },
-  {
-    "bgg_id": 143519,
-    "name": "Quantum",
-    "tier": "B",
-    "source_bucket": 8,
-    "rank_in_tier": 21,
-    "current_rating": 0.0,
-    "target_rating": 7.8,
-    "delta": 7.8,
-    "status": "queued"
-  },
-  {
     "bgg_id": 173442,
     "name": "Empires: Age of Discovery",
     "tier": "B",
@@ -118,28 +96,6 @@
     "current_rating": 0.0,
     "target_rating": 6.7,
     "delta": 6.7,
-    "status": "queued"
-  },
-  {
-    "bgg_id": 328479,
-    "name": "Living Forest",
-    "tier": "C",
-    "source_bucket": 7,
-    "rank_in_tier": 42,
-    "current_rating": 0.0,
-    "target_rating": 6.67,
-    "delta": 6.67,
-    "status": "queued"
-  },
-  {
-    "bgg_id": 264055,
-    "name": "Draftosaurus",
-    "tier": "C",
-    "source_bucket": 7,
-    "rank_in_tier": 54,
-    "current_rating": 0.0,
-    "target_rating": 6.57,
-    "delta": 6.57,
     "status": "queued"
   },
   {
@@ -470,28 +426,6 @@
     "current_rating": 0.0,
     "target_rating": 4.0,
     "delta": 4.0,
-    "status": "queued"
-  },
-  {
-    "bgg_id": 428099,
-    "name": "Revenant",
-    "tier": "S",
-    "source_bucket": 10,
-    "rank_in_tier": 15,
-    "current_rating": 0.0,
-    "target_rating": 9.499,
-    "delta": 9.499,
-    "status": "queued"
-  },
-  {
-    "bgg_id": 429895,
-    "name": "Vestige",
-    "tier": "S",
-    "source_bucket": 10,
-    "rank_in_tier": 16,
-    "current_rating": 0.0,
-    "target_rating": 9.498,
-    "delta": 9.498,
     "status": "queued"
   }
 ]
