@@ -177,29 +177,22 @@
   {
     "tier": "S",
     "source_bucket": 10,
-    "bgg_id": 270408,
+    "bgg_id": 132531,
     "rank_in_tier": 26,
     "import_file": "tier-S-ranking.csv"
   },
   {
     "tier": "S",
     "source_bucket": 10,
-    "bgg_id": 132531,
+    "bgg_id": 329500,
     "rank_in_tier": 27,
     "import_file": "tier-S-ranking.csv"
   },
   {
     "tier": "S",
     "source_bucket": 10,
-    "bgg_id": 329500,
-    "rank_in_tier": 28,
-    "import_file": "tier-S-ranking.csv"
-  },
-  {
-    "tier": "S",
-    "source_bucket": 10,
     "bgg_id": 447746,
-    "rank_in_tier": 29,
+    "rank_in_tier": 28,
     "import_file": "tier-S-ranking.csv"
   }
 ]

@@ -2,11 +2,11 @@
   {
     "tier": "S",
     "tier_sort": 0,
-    "count": 29,
+    "count": 28,
     "source_buckets": [
       {
         "bucket": 10,
-        "count": 29
+        "count": 28
       }
     ]
   },
@@ -78,6 +78,17 @@
       {
         "bucket": 1,
         "count": 2
+      }
+    ]
+  },
+  {
+    "tier": "X",
+    "tier_sort": 7,
+    "count": 1,
+    "source_buckets": [
+      {
+        "bucket": 0,
+        "count": 1
       }
     ]
   }

@@ -414,10 +414,10 @@
     "tier_count": 69,
     "bgg_id": 434367,
     "name": "Nippon: Zaibatsu",
-    "current_rating": 0.0,
+    "current_rating": 8.5,
     "proposed_rating": 8.5,
     "num_plays": 2,
-    "delta": 8.5
+    "delta": 0.0
   },
   {
     "tier": "A",
@@ -1074,10 +1074,10 @@
     "tier_count": 104,
     "bgg_id": 143519,
     "name": "Quantum",
-    "current_rating": 0.0,
+    "current_rating": 7.8,
     "proposed_rating": 7.8,
     "num_plays": 1,
-    "delta": 7.8
+    "delta": 0.0
   },
   {
     "tier": "B",
@@ -1446,10 +1446,10 @@
     "tier_count": 104,
     "bgg_id": 173442,
     "name": "Empires: Age of Discovery",
-    "current_rating": 0.0,
+    "current_rating": 7.5,
     "proposed_rating": 7.5,
     "num_plays": 1,
-    "delta": 7.5
+    "delta": 0.0
   },
   {
     "tier": "B",
@@ -1878,10 +1878,10 @@
     "tier_count": 104,
     "bgg_id": 234277,
     "name": "Nusfjord",
-    "current_rating": 0.0,
+    "current_rating": 7.15,
     "proposed_rating": 7.15,
     "num_plays": 1,
-    "delta": 7.15
+    "delta": 0.0
   },
   {
     "tier": "B",
@@ -2070,10 +2070,10 @@
     "tier_count": 104,
     "bgg_id": 140620,
     "name": "Lewis & Clark: The Expedition",
-    "current_rating": 0.0,
+    "current_rating": 7.0,
     "proposed_rating": 7.0,
     "num_plays": 1,
-    "delta": 7.0
+    "delta": 0.0
   },
   {
     "tier": "C",
@@ -2166,10 +2166,10 @@
     "tier_count": 133,
     "bgg_id": 199383,
     "name": "Calimala",
-    "current_rating": 0.0,
+    "current_rating": 6.94,
     "proposed_rating": 6.94,
     "num_plays": 1,
-    "delta": 6.94
+    "delta": 0.0
   },
   {
     "tier": "C",
@@ -2226,10 +2226,10 @@
     "tier_count": 133,
     "bgg_id": 256589,
     "name": "Rallyman: GT",
-    "current_rating": 0.0,
+    "current_rating": 6.9,
     "proposed_rating": 6.9,
     "num_plays": 3,
-    "delta": 6.9
+    "delta": 0.0
   },
   {
     "tier": "C",
@@ -2310,10 +2310,10 @@
     "tier_count": 133,
     "bgg_id": 407318,
     "name": "Cascadia: Rolling Rivers",
-    "current_rating": 0.0,
+    "current_rating": 6.84,
     "proposed_rating": 6.84,
     "num_plays": 1,
-    "delta": 6.84
+    "delta": 0.0
   },
   {
     "tier": "C",
@@ -2394,10 +2394,10 @@
     "tier_count": 133,
     "bgg_id": 231038,
     "name": "Dreamscape",
-    "current_rating": 0.0,
+    "current_rating": 6.789,
     "proposed_rating": 6.789,
     "num_plays": 1,
-    "delta": 6.789
+    "delta": 0.0
   },
   {
     "tier": "C",
@@ -2466,10 +2466,10 @@
     "tier_count": 133,
     "bgg_id": 225694,
     "name": "Decrypto",
-    "current_rating": 0.0,
+    "current_rating": 6.74,
     "proposed_rating": 6.74,
     "num_plays": 1,
-    "delta": 6.74
+    "delta": 0.0
   },
   {
     "tier": "C",
@@ -2526,10 +2526,10 @@
     "tier_count": 133,
     "bgg_id": 4390,
     "name": "Carcassonne: Hunters and Gatherers",
-    "current_rating": 0.0,
+    "current_rating": 6.7,
     "proposed_rating": 6.7,
     "num_plays": 3,
-    "delta": 6.7
+    "delta": 0.0
   },
   {
     "tier": "C",
@@ -2574,10 +2574,10 @@
     "tier_count": 133,
     "bgg_id": 328479,
     "name": "Living Forest",
-    "current_rating": 0.0,
+    "current_rating": 6.67,
     "proposed_rating": 6.67,
     "num_plays": 1,
-    "delta": 6.67
+    "delta": 0.0
   },
   {
     "tier": "C",
@@ -2718,10 +2718,10 @@
     "tier_count": 133,
     "bgg_id": 264055,
     "name": "Draftosaurus",
-    "current_rating": 0.0,
+    "current_rating": 6.57,
     "proposed_rating": 6.57,
     "num_plays": 3,
-    "delta": 6.57
+    "delta": 0.0
   },
   {
     "tier": "C",
@@ -2730,10 +2730,10 @@
     "tier_count": 133,
     "bgg_id": 248861,
     "name": "Metro X",
-    "current_rating": 0.0,
+    "current_rating": 6.569,
     "proposed_rating": 6.569,
     "num_plays": 1,
-    "delta": 6.569
+    "delta": 0.0
   },
   {
     "tier": "C",
@@ -3462,10 +3462,10 @@
     "tier_count": 133,
     "bgg_id": 54137,
     "name": "Battle Sheep",
-    "current_rating": 0.0,
+    "current_rating": 6.0,
     "proposed_rating": 6.0,
     "num_plays": 2,
-    "delta": 6.0
+    "delta": 0.0
   },
   {
     "tier": "C",
@@ -3474,10 +3474,10 @@
     "tier_count": 133,
     "bgg_id": 5782,
     "name": "Coloretto",
-    "current_rating": 0.0,
+    "current_rating": 6.0,
     "proposed_rating": 6.0,
     "num_plays": 2,
-    "delta": 6.0
+    "delta": 0.0
   },
   {
     "tier": "C",
@@ -3486,10 +3486,10 @@
     "tier_count": 133,
     "bgg_id": 334320,
     "name": "Langskip",
-    "current_rating": 0.0,
+    "current_rating": 6.0,
     "proposed_rating": 6.0,
     "num_plays": 2,
-    "delta": 6.0
+    "delta": 0.0
   },
   {
     "tier": "C",
@@ -3498,10 +3498,10 @@
     "tier_count": 133,
     "bgg_id": 108745,
     "name": "Seasons",
-    "current_rating": 0.0,
+    "current_rating": 6.0,
     "proposed_rating": 6.0,
     "num_plays": 2,
-    "delta": 6.0
+    "delta": 0.0
   },
   {
     "tier": "C",
@@ -3510,10 +3510,10 @@
     "tier_count": 133,
     "bgg_id": 206327,
     "name": "The King's Guild",
-    "current_rating": 0.0,
+    "current_rating": 6.0,
     "proposed_rating": 6.0,
     "num_plays": 2,
-    "delta": 6.0
+    "delta": 0.0
   },
   {
     "tier": "C",
@@ -3522,10 +3522,10 @@
     "tier_count": 133,
     "bgg_id": 155987,
     "name": "Abyss",
-    "current_rating": 0.0,
+    "current_rating": 6.0,
     "proposed_rating": 6.0,
     "num_plays": 1,
-    "delta": 6.0
+    "delta": 0.0
   },
   {
     "tier": "C",
@@ -3534,10 +3534,10 @@
     "tier_count": 133,
     "bgg_id": 298635,
     "name": "Alice's Garden",
-    "current_rating": 0.0,
+    "current_rating": 6.0,
     "proposed_rating": 6.0,
     "num_plays": 1,
-    "delta": 6.0
+    "delta": 0.0
   },
   {
     "tier": "C",
@@ -3546,10 +3546,10 @@
     "tier_count": 133,
     "bgg_id": 269789,
     "name": "Caravan",
-    "current_rating": 0.0,
+    "current_rating": 6.0,
     "proposed_rating": 6.0,
     "num_plays": 1,
-    "delta": 6.0
+    "delta": 0.0
   },
   {
     "tier": "C",
@@ -3558,10 +3558,10 @@
     "tier_count": 133,
     "bgg_id": 155703,
     "name": "Evolution",
-    "current_rating": 0.0,
+    "current_rating": 6.0,
     "proposed_rating": 6.0,
     "num_plays": 1,
-    "delta": 6.0
+    "delta": 0.0
   },
   {
     "tier": "C",
@@ -3570,10 +3570,10 @@
     "tier_count": 133,
     "bgg_id": 207336,
     "name": "Honshū",
-    "current_rating": 0.0,
+    "current_rating": 6.0,
     "proposed_rating": 6.0,
     "num_plays": 1,
-    "delta": 6.0
+    "delta": 0.0
   },
   {
     "tier": "C",
@@ -3582,10 +3582,10 @@
     "tier_count": 133,
     "bgg_id": 122515,
     "name": "Keyflower",
-    "current_rating": 0.0,
+    "current_rating": 6.0,
     "proposed_rating": 6.0,
     "num_plays": 1,
-    "delta": 6.0
+    "delta": 0.0
   },
   {
     "tier": "C",
@@ -3594,10 +3594,10 @@
     "tier_count": 133,
     "bgg_id": 148205,
     "name": "Penny Press",
-    "current_rating": 0.0,
+    "current_rating": 6.0,
     "proposed_rating": 6.0,
     "num_plays": 1,
-    "delta": 6.0
+    "delta": 0.0
   },
   {
     "tier": "C",
@@ -3606,10 +3606,10 @@
     "tier_count": 133,
     "bgg_id": 379706,
     "name": "Quartermaster General: East Front",
-    "current_rating": 0.0,
+    "current_rating": 6.0,
     "proposed_rating": 6.0,
     "num_plays": 1,
-    "delta": 6.0
+    "delta": 0.0
   },
   {
     "tier": "C",
@@ -3618,10 +3618,10 @@
     "tier_count": 133,
     "bgg_id": 262712,
     "name": "Res Arcana",
-    "current_rating": 0.0,
+    "current_rating": 6.0,
     "proposed_rating": 6.0,
     "num_plays": 1,
-    "delta": 6.0
+    "delta": 0.0
   },
   {
     "tier": "C",
@@ -3630,10 +3630,10 @@
     "tier_count": 133,
     "bgg_id": 358284,
     "name": "Rome in a Day",
-    "current_rating": 0.0,
+    "current_rating": 6.0,
     "proposed_rating": 6.0,
     "num_plays": 1,
-    "delta": 6.0
+    "delta": 0.0
   },
   {
     "tier": "C",
@@ -3642,10 +3642,10 @@
     "tier_count": 133,
     "bgg_id": 75358,
     "name": "SNCF: France & Germany",
-    "current_rating": 0.0,
+    "current_rating": 6.0,
     "proposed_rating": 6.0,
     "num_plays": 1,
-    "delta": 6.0
+    "delta": 0.0
   },
   {
     "tier": "C",
@@ -3654,10 +3654,10 @@
     "tier_count": 133,
     "bgg_id": 162263,
     "name": "Temporum",
-    "current_rating": 0.0,
+    "current_rating": 6.0,
     "proposed_rating": 6.0,
     "num_plays": 1,
-    "delta": 6.0
+    "delta": 0.0
   },
   {
     "tier": "C",
@@ -3666,10 +3666,10 @@
     "tier_count": 133,
     "bgg_id": 105037,
     "name": "Tournay",
-    "current_rating": 0.0,
+    "current_rating": 6.0,
     "proposed_rating": 6.0,
     "num_plays": 1,
-    "delta": 6.0
+    "delta": 0.0
   },
   {
     "tier": "D",
@@ -4302,10 +4302,10 @@
     "tier_count": 80,
     "bgg_id": 2375,
     "name": "Sequence",
-    "current_rating": 0.0,
+    "current_rating": 5.26,
     "proposed_rating": 5.26,
     "num_plays": 1,
-    "delta": 5.26
+    "delta": 0.0
   },
   {
     "tier": "D",
@@ -4542,10 +4542,10 @@
     "tier_count": 80,
     "bgg_id": 40004,
     "name": "Contract Rummy",
-    "current_rating": 0.0,
+    "current_rating": 5.0,
     "proposed_rating": 5.0,
     "num_plays": 2,
-    "delta": 5.0
+    "delta": 0.0
   },
   {
     "tier": "D",
@@ -4554,10 +4554,10 @@
     "tier_count": 80,
     "bgg_id": 296167,
     "name": "Boomerang: Australia",
-    "current_rating": 0.0,
+    "current_rating": 5.0,
     "proposed_rating": 5.0,
     "num_plays": 1,
-    "delta": 5.0
+    "delta": 0.0
   },
   {
     "tier": "D",
@@ -4566,10 +4566,10 @@
     "tier_count": 80,
     "bgg_id": 15512,
     "name": "Diamant",
-    "current_rating": 0.0,
+    "current_rating": 5.0,
     "proposed_rating": 5.0,
     "num_plays": 1,
-    "delta": 5.0
+    "delta": 0.0
   },
   {
     "tier": "D",
@@ -4578,10 +4578,10 @@
     "tier_count": 80,
     "bgg_id": 88594,
     "name": "Eruption",
-    "current_rating": 0.0,
+    "current_rating": 5.0,
     "proposed_rating": 5.0,
     "num_plays": 1,
-    "delta": 5.0
+    "delta": 0.0
   },
   {
     "tier": "D",
@@ -4590,10 +4590,10 @@
     "tier_count": 80,
     "bgg_id": 221230,
     "name": "Farlight",
-    "current_rating": 0.0,
+    "current_rating": 5.0,
     "proposed_rating": 5.0,
     "num_plays": 1,
-    "delta": 5.0
+    "delta": 0.0
   },
   {
     "tier": "D",
@@ -4602,10 +4602,10 @@
     "tier_count": 80,
     "bgg_id": 176803,
     "name": "Overseers",
-    "current_rating": 0.0,
+    "current_rating": 5.0,
     "proposed_rating": 5.0,
     "num_plays": 1,
-    "delta": 5.0
+    "delta": 0.0
   },
   {
     "tier": "D",
@@ -4614,10 +4614,10 @@
     "tier_count": 80,
     "bgg_id": 419793,
     "name": "Pyramido: Forgotten Treasures",
-    "current_rating": 0.0,
+    "current_rating": 5.0,
     "proposed_rating": 5.0,
     "num_plays": 1,
-    "delta": 5.0
+    "delta": 0.0
   },
   {
     "tier": "D",
@@ -4626,10 +4626,10 @@
     "tier_count": 80,
     "bgg_id": 9220,
     "name": "Saboteur",
-    "current_rating": 0.0,
+    "current_rating": 5.0,
     "proposed_rating": 5.0,
     "num_plays": 1,
-    "delta": 5.0
+    "delta": 0.0
   },
   {
     "tier": "F",
@@ -4674,10 +4674,10 @@
     "tier_count": 2,
     "bgg_id": 2136,
     "name": "Pachisi",
-    "current_rating": 0.0,
+    "current_rating": 1.0,
     "proposed_rating": 1.0,
     "num_plays": 1,
-    "delta": 1.0
+    "delta": 0.0
   },
   {
     "tier": "F",
@@ -4866,10 +4866,10 @@
     "tier_count": 15,
     "bgg_id": 121015,
     "name": "Tea Time",
-    "current_rating": 0.0,
+    "current_rating": 4.0,
     "proposed_rating": 4.0,
     "num_plays": 1,
-    "delta": 4.0
+    "delta": 0.0
   },
   {
     "tier": "F",
@@ -4971,7 +4971,7 @@
     "tier": "S",
     "source_bucket": 10,
     "rank_in_tier": 1,
-    "tier_count": 29,
+    "tier_count": 28,
     "bgg_id": 381715,
     "name": "Teotihuacan: City of Gods – Deluxe Master Set",
     "current_rating": 9.999,
@@ -4983,7 +4983,7 @@
     "tier": "S",
     "source_bucket": 10,
     "rank_in_tier": 2,
-    "tier_count": 29,
+    "tier_count": 28,
     "bgg_id": 382518,
     "name": "Sankoré: The Pride of Mansa Musa",
     "current_rating": 9.961,
@@ -4995,7 +4995,7 @@
     "tier": "S",
     "source_bucket": 10,
     "rank_in_tier": 3,
-    "tier_count": 29,
+    "tier_count": 28,
     "bgg_id": 337627,
     "name": "Voidfall",
     "current_rating": 9.922,
@@ -5007,7 +5007,7 @@
     "tier": "S",
     "source_bucket": 10,
     "rank_in_tier": 4,
-    "tier_count": 29,
+    "tier_count": 28,
     "bgg_id": 367150,
     "name": "Dune: War for Arrakis",
     "current_rating": 9.884,
@@ -5019,7 +5019,7 @@
     "tier": "S",
     "source_bucket": 10,
     "rank_in_tier": 5,
-    "tier_count": 29,
+    "tier_count": 28,
     "bgg_id": 391137,
     "name": "Galactic Cruise",
     "current_rating": 9.845,
@@ -5031,7 +5031,7 @@
     "tier": "S",
     "source_bucket": 10,
     "rank_in_tier": 6,
-    "tier_count": 29,
+    "tier_count": 28,
     "bgg_id": 375459,
     "name": "Speakeasy",
     "current_rating": 9.807,
@@ -5043,7 +5043,7 @@
     "tier": "S",
     "source_bucket": 10,
     "rank_in_tier": 7,
-    "tier_count": 29,
+    "tier_count": 28,
     "bgg_id": 122842,
     "name": "Exodus: Proxima Centauri",
     "current_rating": 9.768,
@@ -5055,7 +5055,7 @@
     "tier": "S",
     "source_bucket": 10,
     "rank_in_tier": 8,
-    "tier_count": 29,
+    "tier_count": 28,
     "bgg_id": 297030,
     "name": "Tekhenu: Obelisk of the Sun",
     "current_rating": 9.73,
@@ -5067,7 +5067,7 @@
     "tier": "S",
     "source_bucket": 10,
     "rank_in_tier": 9,
-    "tier_count": 29,
+    "tier_count": 28,
     "bgg_id": 82222,
     "name": "Xia: Legends of a Drift System",
     "current_rating": 9.692,
@@ -5079,7 +5079,7 @@
     "tier": "S",
     "source_bucket": 10,
     "rank_in_tier": 10,
-    "tier_count": 29,
+    "tier_count": 28,
     "bgg_id": 304510,
     "name": "Pampero",
     "current_rating": 9.653,
@@ -5091,7 +5091,7 @@
     "tier": "S",
     "source_bucket": 10,
     "rank_in_tier": 11,
-    "tier_count": 29,
+    "tier_count": 28,
     "bgg_id": 347305,
     "name": "Inventions: Evolution of Ideas",
     "current_rating": 9.615,
@@ -5103,7 +5103,7 @@
     "tier": "S",
     "source_bucket": 10,
     "rank_in_tier": 12,
-    "tier_count": 29,
+    "tier_count": 28,
     "bgg_id": 348877,
     "name": "Lobotomy 2: Manhunt",
     "current_rating": 9.576,
@@ -5115,7 +5115,7 @@
     "tier": "S",
     "source_bucket": 10,
     "rank_in_tier": 13,
-    "tier_count": 29,
+    "tier_count": 28,
     "bgg_id": 358661,
     "name": "Andromeda's Edge",
     "current_rating": 9.538,
@@ -5127,7 +5127,7 @@
     "tier": "S",
     "source_bucket": 10,
     "rank_in_tier": 14,
-    "tier_count": 29,
+    "tier_count": 28,
     "bgg_id": 246900,
     "name": "Eclipse: Second Dawn for the Galaxy",
     "current_rating": 9.5,
@@ -5139,31 +5139,31 @@
     "tier": "S",
     "source_bucket": 10,
     "rank_in_tier": 15,
-    "tier_count": 29,
+    "tier_count": 28,
     "bgg_id": 428099,
     "name": "Revenant",
-    "current_rating": 0.0,
+    "current_rating": 9.499,
     "proposed_rating": 9.499,
     "num_plays": 2,
-    "delta": 9.499
+    "delta": 0.0
   },
   {
     "tier": "S",
     "source_bucket": 10,
     "rank_in_tier": 16,
-    "tier_count": 29,
+    "tier_count": 28,
     "bgg_id": 429895,
     "name": "Vestige",
-    "current_rating": 0.0,
+    "current_rating": 9.498,
     "proposed_rating": 9.498,
     "num_plays": 1,
-    "delta": 9.498
+    "delta": 0.0
   },
   {
     "tier": "S",
     "source_bucket": 10,
     "rank_in_tier": 17,
-    "tier_count": 29,
+    "tier_count": 28,
     "bgg_id": 418059,
     "name": "SETI: Search for Extraterrestrial Intelligence",
     "current_rating": 9.461,
@@ -5175,7 +5175,7 @@
     "tier": "S",
     "source_bucket": 10,
     "rank_in_tier": 18,
-    "tier_count": 29,
+    "tier_count": 28,
     "bgg_id": 345868,
     "name": "Federation",
     "current_rating": 9.423,
@@ -5187,7 +5187,7 @@
     "tier": "S",
     "source_bucket": 10,
     "rank_in_tier": 19,
-    "tier_count": 29,
+    "tier_count": 28,
     "bgg_id": 167355,
     "name": "Nemesis",
     "current_rating": 9.384,
@@ -5199,7 +5199,7 @@
     "tier": "S",
     "source_bucket": 10,
     "rank_in_tier": 20,
-    "tier_count": 29,
+    "tier_count": 28,
     "bgg_id": 425630,
     "name": "Baghdad: The City of Peace",
     "current_rating": 9.346,
@@ -5211,7 +5211,7 @@
     "tier": "S",
     "source_bucket": 10,
     "rank_in_tier": 21,
-    "tier_count": 29,
+    "tier_count": 28,
     "bgg_id": 253344,
     "name": "Cthulhu: Death May Die",
     "current_rating": 9.307,
@@ -5223,7 +5223,7 @@
     "tier": "S",
     "source_bucket": 10,
     "rank_in_tier": 22,
-    "tier_count": 29,
+    "tier_count": 28,
     "bgg_id": 290484,
     "name": "Unsettled",
     "current_rating": 9.269,
@@ -5235,7 +5235,7 @@
     "tier": "S",
     "source_bucket": 10,
     "rank_in_tier": 23,
-    "tier_count": 29,
+    "tier_count": 28,
     "bgg_id": 277659,
     "name": "Final Girl",
     "current_rating": 9.231,
@@ -5247,7 +5247,7 @@
     "tier": "S",
     "source_bucket": 10,
     "rank_in_tier": 24,
-    "tier_count": 29,
+    "tier_count": 28,
     "bgg_id": 37111,
     "name": "Battlestar Galactica: The Board Game",
     "current_rating": 9.192,
@@ -5259,7 +5259,7 @@
     "tier": "S",
     "source_bucket": 10,
     "rank_in_tier": 25,
-    "tier_count": 29,
+    "tier_count": 28,
     "bgg_id": 403150,
     "name": "World Order",
     "current_rating": 9.154,
@@ -5271,19 +5271,7 @@
     "tier": "S",
     "source_bucket": 10,
     "rank_in_tier": 26,
-    "tier_count": 29,
-    "bgg_id": 270408,
-    "name": "Exodus Chronicles",
-    "current_rating": 9.115,
-    "proposed_rating": 9.115,
-    "num_plays": 0,
-    "delta": 0.0
-  },
-  {
-    "tier": "S",
-    "source_bucket": 10,
-    "rank_in_tier": 27,
-    "tier_count": 29,
+    "tier_count": 28,
     "bgg_id": 132531,
     "name": "Roll for the Galaxy",
     "current_rating": 9.077,
@@ -5294,8 +5282,8 @@
   {
     "tier": "S",
     "source_bucket": 10,
-    "rank_in_tier": 28,
-    "tier_count": 29,
+    "rank_in_tier": 27,
+    "tier_count": 28,
     "bgg_id": 329500,
     "name": "Unconscious Mind",
     "current_rating": 9.038,
@@ -5306,8 +5294,8 @@
   {
     "tier": "S",
     "source_bucket": 10,
-    "rank_in_tier": 29,
-    "tier_count": 29,
+    "rank_in_tier": 28,
+    "tier_count": 28,
     "bgg_id": 447746,
     "name": "Tianxia",
     "current_rating": 9.0,
