@@ -71,6 +71,7 @@ foreach ($group in ($membership | Where-Object { -not (Test-IsNonRankedTier -Tie
                     else { [int]$_.rank_in_tier }
                 } }, @{ Expression = { [double]$_.current_rating }; Descending = $true }, @{ Expression = { [int]$_.num_plays }; Descending = $true }, name)
     $groupCount = $ordered.Count
+    $capped = @(Get-CappedRatings -Ordered $ordered)
     $index = 0
     foreach ($item in $ordered) {
         $index++
@@ -80,7 +81,7 @@ foreach ($group in ($membership | Where-Object { -not (Test-IsNonRankedTier -Tie
             $item | Add-Member -NotePropertyName rank_in_tier -NotePropertyValue $index
         }
 
-        $proposedRating = Convert-TierRankToBggRating -Tier ([string]$item.tier) -SourceBucket ([int]$item.source_bucket) -RankInTier $index -TierCount $groupCount
+        $proposedRating = [double]$capped[$index - 1]
         if ($item.PSObject.Properties['proposed_rating']) {
             $item.proposed_rating = $proposedRating
         } else {

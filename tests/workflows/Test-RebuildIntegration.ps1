@@ -38,6 +38,6 @@ foreach ($relative in @(
     if (-not (Test-Path "$fixture/$relative")) { throw "Rebuild failed to produce $relative" }
 }
 $final=@(Get-Content "$fixture/data/working/canonical/games.json" -Raw | ConvertFrom-Json)
-if ($final.Count -ne 3 -or ($final | Where-Object bgg_id -eq 1).rating -ne 9.999 -or ($final | Where-Object bgg_id -eq 2).rating -ne 8.999) { throw 'Real Rebuild did not produce expected singleton tier ratings.' }
+if ($final.Count -ne 3 -or ($final | Where-Object bgg_id -eq 1).rating -ne 9.999 -or ($final | Where-Object bgg_id -eq 2).rating -ne 9) { throw 'Real Rebuild did not keep the given ratings (10 caps at 9.999, 9 stays 9).' }
 if (($final | Where-Object bgg_id -eq 3).rating -ne 0) { throw 'Rebuild rated the unrated fixture game.' }
 Write-Host 'Rebuild integration: real stages produced expected artifacts/ratings and preserved raw input.'

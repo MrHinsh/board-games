@@ -1,0 +1,246 @@
+<item type="boardgame" id="9220">
+  <thumbnail>https://cf.geekdo-images.com/oeN-MHAJKsC2KCI3avKj9w__small/img/y8tkP8BdgOoiErg2macZ1JG847Q=/fit-in/200x150/filters:strip_icc()/pic8679622.jpg</thumbnail>
+  <image>https://cf.geekdo-images.com/oeN-MHAJKsC2KCI3avKj9w__original/img/TgwkFfJF5IrhjwNm8OVwdn34sJE=/0x0/filters:format(jpeg)/pic8679622.jpg</image>
+  <name type="primary" sortindex="1" value="Saboteur" />
+  <name type="alternate" sortindex="1" value="Aranyásók" />
+  <name type="alternate" sortindex="1" value="Sabotażysta" />
+  <name type="alternate" sortindex="1" value="Saboter" />
+  <name type="alternate" sortindex="1" value="Sabotér" />
+  <name type="alternate" sortindex="1" value="Saboteur (خرابکار)" />
+  <name type="alternate" sortindex="1" value="Σαμποτέρ" />
+  <name type="alternate" sortindex="1" value="Гномы-вредители" />
+  <name type="alternate" sortindex="1" value="Саботер" />
+  <name type="alternate" sortindex="1" value="סבאטור" />
+  <name type="alternate" sortindex="1" value="المخرب" />
+  <name type="alternate" sortindex="1" value="お邪魔者" />
+  <name type="alternate" sortindex="1" value="矮人掘金" />
+  <name type="alternate" sortindex="1" value="矮人礦坑" />
+  <name type="alternate" sortindex="1" value="사보타지" />
+  <description>Players take on the role of dwarves. As miners, they are in a mine, hunting for gold. Suddenly, a pick axe swings down and shatters the mine lamp. The saboteur has struck. But which of the players are saboteurs? Will you find the gold, or will the fiendish actions of the saboteurs lead them to it first? After three rounds, the player with the most gold is the winner.
+
+With the help of Dwarf Cards, the players are assigned their role: either miner or saboteur. The roles are kept secret- they are only revealed at the end of the round.
+
+The Start Card and the three Goal Cards are placed onto the table, each seven cards away from the start and one card between each Goal Card. The Goal Cards are placed face-down. The gold is on one of the Goal Cards, but nobody knows which.
+
+Players have cards in hand. On a player's turn, he must do one of three things: place a Path Card into the mine, play an Action Card in front of a player, or pass.
+
+The Path Cards form paths leading to the Goal Cards. Path Cards must be played next to a already-played Path Card. All paths on the Path Card must match those on the already-played cards, and Path Cards may not be played sideways.
+
+The miners are trying to build an uninterrupted path from the Start Card to a Goal Card, while the saboteurs are trying to prevent this. They shouldn't try and be too obvious about it, however, lest they be immediately discovered.
+
+Action Cards can be placed in front of any player, including oneself. Action Cards let the players help or hinder one another, as well as obtain information about the Goal Cards.
+
+Once a player places a Path Card that reaches the gold, the round is over. The miners have won and receive cards with gold pieces as their reward.
+
+The round is also over if the gold could not be reached. In that case, the saboteurs have won and receive the gold pieces.
+
+Once the Gold Cards have been distributed, the next round begins. The game is over at the end of the third round, with the player with the most gold pieces being the winner.
+
+</description>
+  <yearpublished value="2004" />
+  <minplayers value="3" />
+  <maxplayers value="10" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="428">
+    <results numplayers="1">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="1" />
+      <result value="Not Recommended" numvotes="301" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="0" />
+      <result value="Not Recommended" numvotes="304" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="5" />
+      <result value="Recommended" numvotes="58" />
+      <result value="Not Recommended" numvotes="275" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="18" />
+      <result value="Recommended" numvotes="139" />
+      <result value="Not Recommended" numvotes="189" />
+    </results>
+    <results numplayers="5">
+      <result value="Best" numvotes="84" />
+      <result value="Recommended" numvotes="236" />
+      <result value="Not Recommended" numvotes="25" />
+    </results>
+    <results numplayers="6">
+      <result value="Best" numvotes="160" />
+      <result value="Recommended" numvotes="175" />
+      <result value="Not Recommended" numvotes="13" />
+    </results>
+    <results numplayers="7">
+      <result value="Best" numvotes="241" />
+      <result value="Recommended" numvotes="98" />
+      <result value="Not Recommended" numvotes="5" />
+    </results>
+    <results numplayers="8">
+      <result value="Best" numvotes="195" />
+      <result value="Recommended" numvotes="112" />
+      <result value="Not Recommended" numvotes="13" />
+    </results>
+    <results numplayers="9">
+      <result value="Best" numvotes="82" />
+      <result value="Recommended" numvotes="162" />
+      <result value="Not Recommended" numvotes="49" />
+    </results>
+    <results numplayers="10">
+      <result value="Best" numvotes="64" />
+      <result value="Recommended" numvotes="161" />
+      <result value="Not Recommended" numvotes="67" />
+    </results>
+    <results numplayers="10+">
+      <result value="Best" numvotes="6" />
+      <result value="Recommended" numvotes="12" />
+      <result value="Not Recommended" numvotes="184" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 7–8 players" />
+    <result name="recommmendedwith" value="Recommended with 5–10 players" />
+  </poll-summary>
+  <playingtime value="30" />
+  <minplaytime value="30" />
+  <maxplaytime value="30" />
+  <minage value="8" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="132">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="0" />
+      <result value="5" numvotes="2" />
+      <result value="6" numvotes="36" />
+      <result value="8" numvotes="75" />
+      <result value="10" numvotes="18" />
+      <result value="12" numvotes="1" />
+      <result value="14" numvotes="0" />
+      <result value="16" numvotes="0" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="115">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="110" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="4" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="0" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="1" />
+      <result level="5" value="Unplayable in another language" numvotes="0" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1023" value="Bluffing" />
+  <link type="boardgamecategory" id="1002" value="Card Game" />
+  <link type="boardgamecategory" id="1039" value="Deduction" />
+  <link type="boardgamecategory" id="1020" value="Exploration" />
+  <link type="boardgamecategory" id="1010" value="Fantasy" />
+  <link type="boardgamecategory" id="1030" value="Party Game" />
+  <link type="boardgamemechanic" id="2040" value="Hand Management" />
+  <link type="boardgamemechanic" id="2891" value="Hidden Roles" />
+  <link type="boardgamemechanic" id="2987" value="Hidden Victory Points" />
+  <link type="boardgamemechanic" id="2959" value="Map Addition" />
+  <link type="boardgamemechanic" id="2081" value="Network and Route Building" />
+  <link type="boardgamemechanic" id="2823" value="Score-and-Reset Game" />
+  <link type="boardgamemechanic" id="2686" value="Take That" />
+  <link type="boardgamemechanic" id="2814" value="Traitor Game" />
+  <link type="boardgamefamily" id="73583" value="Creatures: Dwarves &amp; Gnomes" />
+  <link type="boardgamefamily" id="70360" value="Digital Implementations: Board Game Arena" />
+  <link type="boardgamefamily" id="76458" value="Digital Implementations: BrettspielWelt" />
+  <link type="boardgamefamily" id="28418" value="Game: Saboteur" />
+  <link type="boardgamefamily" id="115268" value="Series: Beveled Boxes (Gigamic)" />
+  <link type="boardgamefamily" id="21425" value="Theme: Mining" />
+  <link type="boardgameexpansion" id="204573" value="Brettspiel Adventskalender 2016" />
+  <link type="boardgameexpansion" id="91072" value="Saboteur 2 (expansion-only editions)" />
+  <link type="boardgameexpansion" id="334146" value="Saboteur: 15 Jahre Jubiläums-Sticker" />
+  <link type="boardgameexpansion" id="213290" value="Saboteur: Brettspiel Adventskalender 2016 Promo" />
+  <link type="boardgameexpansion" id="353383" value="Saboteur: Change Order promo card" />
+  <link type="boardgameexpansion" id="290696" value="Saboteur: Das Stollenfest" />
+  <link type="boardgameexpansion" id="403111" value="Saboteur: Deviation Promo Card" />
+  <link type="boardgameexpansion" id="227424" value="Saboteur: Map Swap" />
+  <link type="boardgameexpansion" id="353384" value="Saboteur: Master Craftsman promo card" />
+  <link type="boardgameexpansion" id="473083" value="Saboteur: Pass Card Promo Card" />
+  <link type="boardgameexpansion" id="373704" value="Saboteur: Pathfinder" />
+  <link type="boardgameexpansion" id="158605" value="Saboteur: Rock Gold" />
+  <link type="boardgameexpansion" id="336179" value="Saboteur: Sabotage Shift" />
+  <link type="boardgameexpansion" id="201027" value="Saboteur: Selfish Dwarf" />
+  <link type="boardgameexpansion" id="460224" value="Saboteur: Spy Promo Card" />
+  <link type="boardgameexpansion" id="233013" value="Saboteur: The Wardrobe Cavern" />
+  <link type="boardgameexpansion" id="420062" value="Saboteur: Thwart Promo Card" />
+  <link type="boardgameexpansion" id="279956" value="Saboteur: Treasure Trove" />
+  <link type="boardgameexpansion" id="281313" value="Saboteur: Veto" />
+  <link type="boardgameaccessory" id="201444" value="Saboteur: Playmat" />
+  <link type="boardgameaccessory" id="401537" value="Saboteur: Playmaty Rubber Mat" />
+  <link type="boardgameintegration" id="168215" value="Saboteur: The Duel" />
+  <link type="boardgamecompilation" id="143147" value="Saboteur Gold" />
+  <link type="boardgamecompilation" id="406322" value="Saboteur: 20th Anniversary Edition" />
+  <link type="boardgamecompilation" id="294508" value="Saboteur: The Mother Lode Bonus Pack" />
+  <link type="boardgameimplementation" id="365702" value="Saboteur: The Dark Cave" />
+  <link type="boardgameimplementation" id="245214" value="Saboteur: The Lost Mines" />
+  <link type="boardgamedesigner" id="1379" value="Fréderic Moyersoen" />
+  <link type="boardgameartist" id="12035" value="Andrea Boekhoff" />
+  <link type="boardgameartist" id="12123" value="Alexander Jung" />
+  <link type="boardgameartist" id="1379" value="Fréderic Moyersoen" />
+  <link type="boardgamepublisher" id="8" value="AMIGO" />
+  <link type="boardgamepublisher" id="267" value="999 Games" />
+  <link type="boardgamepublisher" id="4304" value="Albi" />
+  <link type="boardgamepublisher" id="157" value="asmodee" />
+  <link type="boardgamepublisher" id="34501" value="Boardgame Space" />
+  <link type="boardgamepublisher" id="7162" value="Brain Games" />
+  <link type="boardgamepublisher" id="26638" value="Bureau de Juegos" />
+  <link type="boardgamepublisher" id="44144" value="Buró" />
+  <link type="boardgamepublisher" id="65025" value="Chokolhá games" />
+  <link type="boardgamepublisher" id="6818" value="Corfix" />
+  <link type="boardgamepublisher" id="485" value="Dal Negro" />
+  <link type="boardgamepublisher" id="4819" value="Dr. Wood Challenge Centre" />
+  <link type="boardgamepublisher" id="33618" value="Fractal Juegos" />
+  <link type="boardgamepublisher" id="8845" value="G3" />
+  <link type="boardgamepublisher" id="155" value="Gigamic" />
+  <link type="boardgamepublisher" id="5530" value="Giochi Uniti" />
+  <link type="boardgamepublisher" id="23382" value="HaKubia" />
+  <link type="boardgamepublisher" id="31372" value="Igroljub" />
+  <link type="boardgamepublisher" id="6214" value="Kaissa Chess &amp; Games" />
+  <link type="boardgamepublisher" id="5640" value="Kikigagne?" />
+  <link type="boardgamepublisher" id="8291" value="Korea Boardgames" />
+  <link type="boardgamepublisher" id="40841" value="Land of Beautiful Mind (سرزمین ذهن زیبا)" />
+  <link type="boardgamepublisher" id="3218" value="Lautapelit.fi" />
+  <link type="boardgamepublisher" id="9325" value="Lifestyle Boardgames Ltd" />
+  <link type="boardgamepublisher" id="10" value="Mayfair Games" />
+  <link type="boardgamepublisher" id="25069" value="Meeples Cafe" />
+  <link type="boardgamepublisher" id="7772" value="Mercurio" />
+  <link type="boardgamepublisher" id="51614" value="MIPL" />
+  <link type="boardgamepublisher" id="3504" value="Möbius Games" />
+  <link type="boardgamepublisher" id="21847" value="Pandasaurus Games" />
+  <link type="boardgamepublisher" id="32581" value="PaperGames (III)" />
+  <link type="boardgamepublisher" id="44109" value="Paradigm Infinitum Pte Ltd" />
+  <link type="boardgamepublisher" id="22" value="Piatnik" />
+  <link type="boardgamepublisher" id="62145" value="Piatnik Distribution" />
+  <link type="boardgamepublisher" id="7466" value="Rebel Sp. z o.o." />
+  <link type="boardgamepublisher" id="17473" value="Sun Team Day Hobby Company" />
+  <link type="boardgamepublisher" id="9234" value="Swan Panasia Co., Ltd." />
+  <link type="boardgamepublisher" id="38709" value="VR Distribution" />
+  <link type="boardgamepublisher" id="538" value="Z-Man Games" />
+  <link type="boardgamepublisher" id="10739" value="Взрослые дети" />
+  <link type="boardgamepublisher" id="44209" value="Ігромаг" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="37216" />
+      <average value="6.53733" />
+      <bayesaverage value="6.40963" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="1584" bayesaverage="6.40963" />
+        <rank type="family" id="5498" name="partygames" friendlyname="Party Game Rank" value="169" bayesaverage="6.35748" />
+        <rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="596" bayesaverage="6.40395" />
+      </ranks>
+      <stddev value="1.32107" />
+      <median value="0" />
+      <owned value="69090" />
+      <trading value="1020" />
+      <wanting value="222" />
+      <wishing value="2557" />
+      <numcomments value="6167" />
+      <numweights value="1684" />
+      <averageweight value="1.3153" />
+    </ratings>
+  </statistics>
+</item>

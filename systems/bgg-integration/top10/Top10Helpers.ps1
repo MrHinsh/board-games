@@ -3,13 +3,13 @@ Set-StrictMode -Version Latest
 # The operator's top N rated base games, highest rating first. Expansions are left out, and
 # duplicate editions count once (the higher-rated row), matching the top-10 report.
 function Get-WantedTop10 {
-    param([string]$CanonicalPath, [string]$EquivalentPath, [int]$Top = 10)
+    param([string]$CanonicalPath, [string]$EquivalentPath, [int]$Top = 10, [scriptblock]$Filter = { $true })
     $games = @(Get-Content $CanonicalPath -Raw | ConvertFrom-Json)
     $rated = @($games | Where-Object {
             $_.PSObject.Properties['rating'] -and $null -ne $_.rating -and [double]$_.rating -gt 0 -and
             -not ($_.PSObject.Properties['is_expansion'] -and $_.is_expansion) -and
             -not ($_.PSObject.Properties['subtype'] -and $_.subtype -eq 'boardgameexpansion')
-        })
+        } | Where-Object $Filter)
     # Editions listed as equivalent count as one game: [primary, linked...].
     $group = @{}
     if ($EquivalentPath -and (Test-Path $EquivalentPath)) {

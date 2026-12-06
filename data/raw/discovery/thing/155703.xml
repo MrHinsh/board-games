@@ -1,0 +1,189 @@
+<item type="boardgame" id="155703">
+  <thumbnail>https://cf.geekdo-images.com/wo_EYno7S66psGPMl_JtiQ__small/img/_30uXRkyUuk9vMeeedlSqQ3oJwA=/fit-in/200x150/filters:strip_icc()/pic3543505.jpg</thumbnail>
+  <image>https://cf.geekdo-images.com/wo_EYno7S66psGPMl_JtiQ__original/img/buKqUQr48Cb41noIhoaAJzWBLQA=/0x0/filters:format(jpeg)/pic3543505.jpg</image>
+  <name type="primary" sortindex="1" value="Evolution" />
+  <name type="alternate" sortindex="1" value="Evolúció" />
+  <name type="alternate" sortindex="1" value="Ewolucja" />
+  <name type="alternate" sortindex="1" value="Эволюция: Естественный отбор" />
+  <name type="alternate" sortindex="1" value="เกมวิวัฒนาการ" />
+  <name type="alternate" sortindex="1" value="エヴォリューション" />
+  <name type="alternate" sortindex="1" value="物种演化" />
+  <description>In Evolution, players adapt their species in a dynamic ecosystem where food is scarce and predators lurk.  Traits like Hard Shell and Horns will protect your species from Carnivores, while a Long Neck will help them get food that others cannot reach. With over 4,000 ways to evolve your species, every game becomes a different adventure.
+
+Evolution is played in a variable number of rounds. Each round, players draw 3 Trait cards to enhance their species, create new species or feed their existing animals. Play continues until the Trait deck has been finished and needs to be reshuffled.  Reshuffling the Trait cards signals the final round of the game.  At the end of the game the player with the most food, traits, and population wins.
+
+Evolution packs a surprising amount of variety for a game with simple rules.  The variety comes from the synergies between the trait cards and from the different personalities at the table.  Some players thrive on creating Carnivores to wreak havoc on their fellow players.  Others prefer to stay protected and mind their own business.  Evolution encourages both play styles by giving each of them multiple paths to victory.  And it is the mix of play styles at the table that ultimately determines the ecosystem in which the players are adapting.  So gather your friends and see who can best adapt to the changing world around them.
+
+</description>
+  <yearpublished value="2014" />
+  <minplayers value="2" />
+  <maxplayers value="6" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="254">
+    <results numplayers="1">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="5" />
+      <result value="Not Recommended" numvotes="146" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="18" />
+      <result value="Recommended" numvotes="107" />
+      <result value="Not Recommended" numvotes="80" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="66" />
+      <result value="Recommended" numvotes="134" />
+      <result value="Not Recommended" numvotes="5" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="170" />
+      <result value="Recommended" numvotes="47" />
+      <result value="Not Recommended" numvotes="4" />
+    </results>
+    <results numplayers="5">
+      <result value="Best" numvotes="55" />
+      <result value="Recommended" numvotes="112" />
+      <result value="Not Recommended" numvotes="21" />
+    </results>
+    <results numplayers="6">
+      <result value="Best" numvotes="15" />
+      <result value="Recommended" numvotes="93" />
+      <result value="Not Recommended" numvotes="62" />
+    </results>
+    <results numplayers="6+">
+      <result value="Best" numvotes="1" />
+      <result value="Recommended" numvotes="1" />
+      <result value="Not Recommended" numvotes="114" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 4 players" />
+    <result name="recommmendedwith" value="Recommended with 2–6 players" />
+  </poll-summary>
+  <playingtime value="60" />
+  <minplaytime value="60" />
+  <maxplaytime value="60" />
+  <minage value="12" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="77">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="0" />
+      <result value="5" numvotes="0" />
+      <result value="6" numvotes="2" />
+      <result value="8" numvotes="21" />
+      <result value="10" numvotes="34" />
+      <result value="12" numvotes="16" />
+      <result value="14" numvotes="4" />
+      <result value="16" numvotes="0" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="41">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="0" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="4" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="30" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="7" />
+      <result level="5" value="Unplayable in another language" numvotes="0" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1089" value="Animals" />
+  <link type="boardgamecategory" id="1002" value="Card Game" />
+  <link type="boardgamecategory" id="1094" value="Educational" />
+  <link type="boardgamecategory" id="1084" value="Environmental" />
+  <link type="boardgamecategory" id="1036" value="Prehistoric" />
+  <link type="boardgamecategory" id="1120" value="Print &amp; Play" />
+  <link type="boardgamemechanic" id="2001" value="Action Points" />
+  <link type="boardgamemechanic" id="2040" value="Hand Management" />
+  <link type="boardgamemechanic" id="2661" value="Push Your Luck" />
+  <link type="boardgamemechanic" id="2070" value="Simulation" />
+  <link type="boardgamemechanic" id="2020" value="Simultaneous Action Selection" />
+  <link type="boardgamemechanic" id="2686" value="Take That" />
+  <link type="boardgamemechanic" id="2828" value="Turn Order: Progressive" />
+  <link type="boardgamefamily" id="7559" value="Animals: Dinosaurs" />
+  <link type="boardgamefamily" id="64997" value="Components: Meeples (Dinosaur) / Dinomeeples" />
+  <link type="boardgamefamily" id="8374" value="Crowdfunding: Kickstarter" />
+  <link type="boardgamefamily" id="104952" value="Digital Implementations: Apple App Store" />
+  <link type="boardgamefamily" id="70360" value="Digital Implementations: Board Game Arena" />
+  <link type="boardgamefamily" id="76458" value="Digital Implementations: BrettspielWelt" />
+  <link type="boardgamefamily" id="78432" value="Digital Implementations: Google Play" />
+  <link type="boardgamefamily" id="77349" value="Digital Implementations: Steam" />
+  <link type="boardgamefamily" id="27646" value="Mechanism: Tableau Building" />
+  <link type="boardgamefamily" id="78198" value="Misc: Watch It Played How To Videos" />
+  <link type="boardgamefamily" id="48786" value="Series: Evolution (North Star Games)" />
+  <link type="boardgamefamily" id="59442" value="Theme: Biology" />
+  <link type="boardgamefamily" id="16886" value="Theme: Evolution" />
+  <link type="boardgamefamily" id="48871" value="Theme: Nature" />
+  <link type="boardgamefamily" id="66167" value="Theme: Science" />
+  <link type="boardgameexpansion" id="240267" value="Evolution: Claws" />
+  <link type="boardgameexpansion" id="214358" value="Evolution: Climate – Extra Sensory Perception Promo Pack" />
+  <link type="boardgameexpansion" id="217577" value="Evolution: Cybernetic Limbs" />
+  <link type="boardgameexpansion" id="176173" value="Evolution: Flight" />
+  <link type="boardgameexpansion" id="207293" value="Evolution: Gigantism Promo" />
+  <link type="boardgameexpansion" id="240266" value="Evolution: Last Stand" />
+  <link type="boardgameexpansion" id="167504" value="Evolution: Promo Pack I" />
+  <link type="boardgameexpansion" id="181592" value="Evolution: Promo Pack II" />
+  <link type="boardgameexpansion" id="206072" value="Evolution: Promo Pack III" />
+  <link type="boardgameexpansion" id="291341" value="Evolution: Promo Pack IV" />
+  <link type="boardgameexpansion" id="195586" value="Evolution: Scenario Cards" />
+  <link type="boardgameexpansion" id="297276" value="Evolution: Venom" />
+  <link type="boardgameaccessory" id="315724" value="Evolution: Climate – Climbing Alternate Art Promo Pack" />
+  <link type="boardgameaccessory" id="212760" value="Evolution: Climate – Conversion Kit" />
+  <link type="boardgameaccessory" id="267891" value="Evolution: Climate – Long Neck Alternate Artwork Promo Pack" />
+  <link type="boardgameaccessory" id="308161" value="Evolution: Foiled Promo Card Pack #1" />
+  <link type="boardgameaccessory" id="308163" value="Evolution: Foiled Promo Card Pack #2" />
+  <link type="boardgameaccessory" id="308164" value="Evolution: Foiled Promo Card Pack #3" />
+  <link type="boardgameaccessory" id="326327" value="Evolution: Hard Shell Alternative Art" />
+  <link type="boardgameaccessory" id="306198" value="Evolution: Laserox Darwin's Coffer Organizer" />
+  <link type="boardgameaccessory" id="414755" value="Evolution: Levity Games Dinosaur Meeple Sticker/Decals Upgrade Kit" />
+  <link type="boardgameaccessory" id="223313" value="Evolution: Ready to Dive Deeper?" />
+  <link type="boardgameaccessory" id="290479" value="Evolution: Symbiosis Alternate Art Card" />
+  <link type="boardgameaccessory" id="245105" value="Evolution: T-Rex Meeple" />
+  <link type="boardgameaccessory" id="188061" value="Evolution: Trait Card Deck" />
+  <link type="boardgameaccessory" id="354926" value="Evolution: Warning Call Alternate Art Card" />
+  <link type="boardgameaccessory" id="257271" value="Evolution: Watering Hole Playmat and Dino Stickers" />
+  <link type="boardgameimplementation" id="182134" value="Evolution: Climate" />
+  <link type="boardgameimplementation" id="330152" value="Nature" />
+  <link type="boardgameimplementation" id="451486" value="Nature: Big Box Edition" />
+  <link type="boardgameimplementation" id="71021" value="Evolution: The Origin of Species" inbound="true" />
+  <link type="boardgamedesigner" id="3245" value="Dominic Crapuchettes" />
+  <link type="boardgamedesigner" id="39262" value="Dmitry Knorre" />
+  <link type="boardgamedesigner" id="9247" value="Sergey Machin" />
+  <link type="boardgameartist" id="29142" value="JJ Ariosa" />
+  <link type="boardgameartist" id="50670" value="Giorgio De Michele" />
+  <link type="boardgameartist" id="75342" value="Catherine Hamilton" />
+  <link type="boardgameartist" id="11872" value="Kurt Miller" />
+  <link type="boardgameartist" id="20351" value="Jacoby O'Connor" />
+  <link type="boardgamepublisher" id="2164" value="North Star Games, LLC" />
+  <link type="boardgamepublisher" id="1001" value="(Web published)" />
+  <link type="boardgamepublisher" id="3475" value="Arclight Games" />
+  <link type="boardgamepublisher" id="7496" value="Egmont Polska" />
+  <link type="boardgamepublisher" id="8832" value="Funforge" />
+  <link type="boardgamepublisher" id="38209" value="Gameland 游戏大陆" />
+  <link type="boardgamepublisher" id="8820" value="Gémklub" />
+  <link type="boardgamepublisher" id="27654" value="Pendragon Game Studio" />
+  <link type="boardgamepublisher" id="17748" value="Rightgames RBG SIA" />
+  <link type="boardgamepublisher" id="38" value="Schmidt Spiele" />
+  <link type="boardgamepublisher" id="33998" value="Siam Board Games" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="18303" />
+      <average value="6.99657" />
+      <bayesaverage value="6.77258" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="812" bayesaverage="6.77258" />
+        <rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="585" bayesaverage="6.78563" />
+      </ranks>
+      <stddev value="1.33729" />
+      <median value="0" />
+      <owned value="25492" />
+      <trading value="734" />
+      <wanting value="361" />
+      <wishing value="3566" />
+      <numcomments value="3352" />
+      <numweights value="659" />
+      <averageweight value="2.4294" />
+    </ratings>
+  </statistics>
+</item>

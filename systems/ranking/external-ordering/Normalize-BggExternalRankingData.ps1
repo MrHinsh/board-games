@@ -157,19 +157,20 @@ function Get-ReorderedRowsFromPubMeeple {
         return [pscustomobject]$result
     }
 
-    $reorderedRows = [System.Collections.Generic.List[object]]::new()
+    # Games in the PubMeeple file take its order, in the slots those games hold locally; a game
+    # not in the file (newly rated) keeps the slot the tier mapping placed it in.
+    $importQueue = [System.Collections.Generic.Queue[object]]::new()
     $consumed = @{}
-
     foreach ($item in @($orderedImports | Sort-Object @{ Expression = { [double]$_.rank } }, @{ Expression = { [int]$_.sequence } })) {
-        [void]$reorderedRows.Add($rankingByKey[$item.key])
+        $importQueue.Enqueue($rankingByKey[$item.key])
         $consumed[$item.key] = $true
     }
 
+    $reorderedRows = [System.Collections.Generic.List[object]]::new()
     foreach ($row in $localRankingRows) {
         $key = Get-NormalizedTitleKey -Value ([string]$row.$RankingTitleColumn)
-        if (-not $consumed.ContainsKey($key)) {
-            [void]$reorderedRows.Add($row)
-        }
+        if ($consumed.ContainsKey($key)) { [void]$reorderedRows.Add($importQueue.Dequeue()) }
+        else { [void]$reorderedRows.Add($row) }
     }
 
     $result.Rows = @($reorderedRows)
@@ -271,7 +272,8 @@ if ($pendingRows.Count -gt 0) {
     $pendingRows | Export-Csv -Path $pendingRankingFilePath -NoTypeInformation -Encoding UTF8
 }
 
-foreach ($group in ($membership | Where-Object { $_.tier -ne 'U' } | Group-Object ranking_group)) {
+# F is ranked per band but kept in one PubMeeple file, so its bands are handled together.
+foreach ($group in ($membership | Where-Object { $_.tier -ne 'U' } | Group-Object { if ($_.tier -eq 'F') { 'F' } else { $_.ranking_group } })) {
     $first = $group.Group | Select-Object -First 1
     $fileName = if ([string]$first.tier -eq 'F') {
         'tier-F-ranking.csv'
@@ -279,7 +281,7 @@ foreach ($group in ($membership | Where-Object { $_.tier -ne 'U' } | Group-Objec
         "tier-$($first.tier)-ranking.csv"
     }
 
-    $rows = @($group.Group | Sort-Object @{ Expression = { if ($null -eq $_.rank_in_tier -or $_.rank_in_tier -eq '') { [int]::MaxValue } else { [int]$_.rank_in_tier } } }, @{ Expression = { [int]$_.num_plays }; Descending = $true }, name | Select-Object tier, source_bucket, rank_in_tier, bgg_id, name, current_rating, num_plays, collection, previously_owned, want_to_play, want_to_buy, collection_to_exit, collection_status, bgg_comment, notes, bgg_game_url)
+    $rows = @($group.Group | Sort-Object @{ Expression = { -[int]$_.source_bucket } }, @{ Expression = { if ($null -eq $_.rank_in_tier -or $_.rank_in_tier -eq '') { [int]::MaxValue } else { [int]$_.rank_in_tier } } }, @{ Expression = { [int]$_.num_plays }; Descending = $true }, name | Select-Object tier, source_bucket, rank_in_tier, bgg_id, name, current_rating, num_plays, collection, previously_owned, want_to_play, want_to_buy, collection_to_exit, collection_status, bgg_comment, notes, bgg_game_url)
 
     $pubMeepleFilePath = Join-Path $PubMeepleOutputDir $fileName
     $pubMeepleImport = Get-ReorderedRowsFromPubMeeple -RankingRows $rows -PubMeepleCsvPath $pubMeepleFilePath -TitleAliases $titleAliases

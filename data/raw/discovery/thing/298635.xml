@@ -1,0 +1,129 @@
+<item type="boardgame" id="298635">
+  <thumbnail>https://cf.geekdo-images.com/JhLSvQu1cOBg4Dg5l3BgHw__small/img/vCrs7JWz87NWlMnaYGRfr9PsVAY=/fit-in/200x150/filters:strip_icc()/pic5177326.jpg</thumbnail>
+  <image>https://cf.geekdo-images.com/JhLSvQu1cOBg4Dg5l3BgHw__original/img/mk1IkndkEo9ZA5nm4RumY9lBiCI=/0x0/filters:format(jpeg)/pic5177326.jpg</image>
+  <name type="primary" sortindex="1" value="Alice's Garden" />
+  <name type="alternate" sortindex="1" value="Alenčina zahrádka" />
+  <name type="alternate" sortindex="1" value="Alice's Garden: 巧筑花庭" />
+  <name type="alternate" sortindex="4" value="El Jardín de Alicia" />
+  <name type="alternate" sortindex="1" value="Wald der Wunder" />
+  <name type="alternate" sortindex="1" value="Сад Алисы" />
+  <name type="alternate" sortindex="1" value="アリスガーデン" />
+  <name type="alternate" sortindex="1" value="이상한 정원의 앨리스" />
+  <description>Wandering through the winding paths of a magic forest Alice stumbles upon a royal garden. Poor gardeners have been rushed off their feet trying to arrange it according to the Queen's wishes. The trees must be as far apart as possible, the rose bushes must be the most sumptuous in the whole Wonderland, and the chess pieces must have a neat path to walk on. Is it possible to achieve all that and be spared the Queen's wrath?
+
+In Alice's Garden, you arrange the garden plants in the most advantageous way and help Alice and the gardeners appease the Queen and grow the best garden in Wonderland. To do this, you place tiles on your individual player boards, with the tiles being of different shapes, 'Tetris-style, and depicting flowers, trees, etc. To win more points, you should fulfill as many requirements as possible.
+
+The game ends after the round in which a player can't place a tile from the supply on their player board. The player with the most points wins.
+
+&amp;mdash;description from the publisher
+
+</description>
+  <yearpublished value="2020" />
+  <minplayers value="1" />
+  <maxplayers value="4" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="41">
+    <results numplayers="1">
+      <result value="Best" numvotes="7" />
+      <result value="Recommended" numvotes="20" />
+      <result value="Not Recommended" numvotes="6" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="9" />
+      <result value="Recommended" numvotes="21" />
+      <result value="Not Recommended" numvotes="0" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="15" />
+      <result value="Recommended" numvotes="8" />
+      <result value="Not Recommended" numvotes="1" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="12" />
+      <result value="Recommended" numvotes="9" />
+      <result value="Not Recommended" numvotes="1" />
+    </results>
+    <results numplayers="4+">
+      <result value="Best" numvotes="1" />
+      <result value="Recommended" numvotes="0" />
+      <result value="Not Recommended" numvotes="16" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 3–4 players" />
+    <result name="recommmendedwith" value="Recommended with 1–4 players" />
+  </poll-summary>
+  <playingtime value="45" />
+  <minplaytime value="30" />
+  <maxplaytime value="45" />
+  <minage value="8" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="19">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="0" />
+      <result value="5" numvotes="0" />
+      <result value="6" numvotes="5" />
+      <result value="8" numvotes="12" />
+      <result value="10" numvotes="2" />
+      <result value="12" numvotes="0" />
+      <result value="14" numvotes="0" />
+      <result value="16" numvotes="0" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="9">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="9" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="0" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="0" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="0" />
+      <result level="5" value="Unplayable in another language" numvotes="0" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1093" value="Novel-based" />
+  <link type="boardgamecategory" id="1086" value="Territory Building" />
+  <link type="boardgamemechanic" id="2978" value="Grid Coverage" />
+  <link type="boardgamemechanic" id="2906" value="I Cut, You Choose" />
+  <link type="boardgamemechanic" id="2041" value="Open Drafting" />
+  <link type="boardgamemechanic" id="2002" value="Tile Placement" />
+  <link type="boardgamefamily" id="6819" value="Books: Alice in Wonderland" />
+  <link type="boardgamefamily" id="78577" value="Components: 6 x 8 Grids" />
+  <link type="boardgamefamily" id="24571" value="Components: Polyominoes" />
+  <link type="boardgamefamily" id="110262" value="Components: Scoring pad" />
+  <link type="boardgamefamily" id="70948" value="Digital Implementations: Tabletopia" />
+  <link type="boardgamefamily" id="19528" value="Organizations: Forgenext" />
+  <link type="boardgamedesigner" id="111776" value="Ikhwan Kwon" />
+  <link type="boardgameartist" id="132242" value="Eugenia Smolenceva" />
+  <link type="boardgamepublisher" id="9325" value="Lifestyle Boardgames Ltd" />
+  <link type="boardgamepublisher" id="454" value="Goliath Games" />
+  <link type="boardgamepublisher" id="21640" value="GP Games" />
+  <link type="boardgamepublisher" id="46507" value="Happy Meeple Games" />
+  <link type="boardgamepublisher" id="30677" value="Maldito Games" />
+  <link type="boardgamepublisher" id="30521" value="Mandoo Games" />
+  <link type="boardgamepublisher" id="7992" value="MINDOK" />
+  <link type="boardgamepublisher" id="30552" value="One Moment Games" />
+  <link type="boardgamepublisher" id="41167" value="Popcorn Games" />
+  <link type="boardgamepublisher" id="51867" value="Red Cat Games" />
+  <link type="boardgamepublisher" id="38" value="Schmidt Spiele" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="1693" />
+      <average value="7.10209" />
+      <bayesaverage value="6.13848" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="2520" bayesaverage="6.13848" />
+        <rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="760" bayesaverage="6.28495" />
+      </ranks>
+      <stddev value="1.08891" />
+      <median value="0" />
+      <owned value="3900" />
+      <trading value="46" />
+      <wanting value="53" />
+      <wishing value="516" />
+      <numcomments value="310" />
+      <numweights value="64" />
+      <averageweight value="1.4531" />
+    </ratings>
+  </statistics>
+</item>

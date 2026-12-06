@@ -91,10 +91,7 @@ function Get-TierRankingGroupKey {
         [int]$SourceBucket
     )
 
-    if ($Tier -eq 'F') {
-        return 'F'
-    }
-
+    # F is ranked per band (4.x apart from 3.x...), so a game rated 4 is never ordered below a 1.
     if ($Tier -eq 'X') {
         return 'X'
     }
@@ -118,15 +115,36 @@ function Get-InitialBucketFromRating {
         return 0
     }
 
-    if ($Rating -eq [math]::Floor($Rating)) {
-        return [int]$Rating
-    }
+    # A rating sits in the band that contains it: 6 and 6.9 are both 6.x (bucket 7, tier C).
+    return [int][math]::Min(10, [math]::Floor($Rating) + 1)
+}
 
-    if ($Rating -ge 2) {
-        return [int]([math]::Floor($Rating) + 1)
-    }
+# The number to aim for: the operator's own given rating, else the game's current rating.
+function Get-TargetRating {
+    param([Parameter(Mandatory = $true)]$Item)
+    $p = $Item.PSObject.Properties['given_rating']
+    if ($p -and $null -ne $p.Value -and "$($p.Value)" -ne '') { return [double]$p.Value }
+    return [double]$Item.current_rating
+}
 
-    return 1
+# Option A: each game gets its target, capped just below the game ranked above it, and kept
+# inside its band. Order is the operator's; numbers move only where order disagrees.
+function Get-CappedRatings {
+    param([Parameter(Mandatory = $true)][object[]]$Ordered)
+    $previous = [double]::MaxValue
+    foreach ($item in $Ordered) {
+        $bucket = [int]$item.source_bucket
+        # F is "below 5": each game keeps its own number anywhere from 1 to 4.999.
+        if ([string]$item.tier -eq 'F') { $floor = 1.0; $ceiling = 4.999 }
+        else {
+            $floor = [double][math]::Max($bucket - 1, 1)
+            $ceiling = if ($bucket -ge 10) { 9.999 } else { $bucket - 0.001 }
+        }
+        $value = [math]::Min((Get-TargetRating -Item $item), $previous - 0.001)
+        $value = [math]::Round([math]::Max($floor, [math]::Min($ceiling, $value)), 3)
+        $previous = $value
+        $value
+    }
 }
 
 function Convert-TierRankToBggRating {

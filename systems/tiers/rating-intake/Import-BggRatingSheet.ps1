@@ -67,10 +67,12 @@ foreach ($row in $sheet) {
         continue
     }
 
-    $parsed = 0
-    if (-not [int]::TryParse($text, [ref]$parsed)) {
+    # Whole or decimal ratings (6, 6.9, 6.57), always with a dot.
+    $parsed = 0.0
+    if (-not [double]::TryParse($text, [System.Globalization.NumberStyles]::Float, [System.Globalization.CultureInfo]::InvariantCulture, [ref]$parsed)) {
         continue
     }
+    $parsed = [math]::Round($parsed, 3)
 
     if ($parsed -lt 1 -or $parsed -gt 10) {
         continue
@@ -99,7 +101,10 @@ $updatedPlayed = 0
 foreach ($item in $played) {
     $id = [int]$item.bgg_id
     if ($updates.ContainsKey($id)) {
-        $item.rating = [double]$updates[$id]
+        # The operator's own number goes in given_rating, never in 'rating': 'rating' stays the value
+        # BGG holds, so the rebuild queues the change and given_rating is never lost.
+        Set-ObjectProperty -Target $item -Name 'given_rating' -Value ([double]$updates[$id])
+        Set-ObjectProperty -Target $item -Name 'given_rating_date' -Value ((Get-Date).ToString('yyyy-MM-dd'))
         $updatedPlayed++
     }
 

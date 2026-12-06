@@ -1041,7 +1041,7 @@
     "bgg_id": 298635,
     "name": "Alice's Garden",
     "year_published": 2020,
-    "rating": 0.0,
+    "rating": 6.0,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -1065,7 +1065,9 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "given_rating": 6,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "1-4",
@@ -1479,7 +1481,7 @@
     "bgg_id": 407318,
     "name": "Cascadia: Rolling Rivers",
     "year_published": 2024,
-    "rating": 0.0,
+    "rating": 6.84,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -1514,7 +1516,9 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "given_rating": 6.84,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "1-4",
@@ -1926,7 +1930,7 @@
     "bgg_id": 231038,
     "name": "Dreamscape",
     "year_published": 2019,
-    "rating": 0.0,
+    "rating": 6.789,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -1952,7 +1956,9 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "given_rating": 6.79,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "1-4",
@@ -2931,7 +2937,7 @@
     "bgg_id": 328479,
     "name": "Living Forest",
     "year_published": 2021,
-    "rating": 0.0,
+    "rating": 6.67,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -2962,7 +2968,9 @@
     "reimplements": [],
     "reimplemented_by": [
       427260
-    ]
+    ],
+    "given_rating": 6.67,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "1-4",
@@ -3340,7 +3348,7 @@
     "bgg_id": 434367,
     "name": "Nippon: Zaibatsu",
     "year_published": 2026,
-    "rating": 0.0,
+    "rating": 8.5,
     "num_plays": 2,
     "collection": false,
     "previously_owned": false,
@@ -3369,7 +3377,9 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "given_rating": 8.5,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "1-4",
@@ -3682,7 +3692,7 @@
     "bgg_id": 419793,
     "name": "Pyramido: Forgotten Treasures",
     "year_published": 2025,
-    "rating": 0.0,
+    "rating": 5.0,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -3709,7 +3719,9 @@
     "reimplements": [
       329484
     ],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "given_rating": 5,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "1-4",
@@ -3816,7 +3828,7 @@
     "bgg_id": 428099,
     "name": "Revenant",
     "year_published": 2026,
-    "rating": 0.0,
+    "rating": 9.499,
     "num_plays": 2,
     "collection": true,
     "previously_owned": false,
@@ -3837,7 +3849,9 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "given_rating": 9.5,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "1-4",
@@ -5808,7 +5822,7 @@
     "bgg_id": 429895,
     "name": "Vestige",
     "year_published": 2026,
-    "rating": 0.0,
+    "rating": 9.498,
     "num_plays": 1,
     "collection": true,
     "previously_owned": false,
@@ -5832,7 +5846,10 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "notes": "Great game, liked it a lot. Still prefer Vindication, but this is faster and easier.",
+    "given_rating": 9.5,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "1-4",
@@ -6671,7 +6688,7 @@
     "bgg_id": 140620,
     "name": "Lewis & Clark: The Expedition",
     "year_published": 2013,
-    "rating": 0.0,
+    "rating": 7.0,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -6704,7 +6721,9 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "given_rating": 7,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "1-5",
@@ -7192,7 +7211,7 @@
     "bgg_id": 234277,
     "name": "Nusfjord",
     "year_published": 2017,
-    "rating": 0.0,
+    "rating": 7.15,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -7215,7 +7234,9 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "given_rating": 7.15,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "1-5",
@@ -8108,7 +8129,7 @@
     "bgg_id": 248861,
     "name": "Metro X",
     "year_published": 2018,
-    "rating": 0.0,
+    "rating": 6.569,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -8136,7 +8157,9 @@
     "reimplements": [],
     "reimplemented_by": [
       346482
-    ]
+    ],
+    "given_rating": 6.57,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "1-6",
@@ -8309,7 +8332,7 @@
     "bgg_id": 256589,
     "name": "Rallyman: GT",
     "year_published": 2020,
-    "rating": 0.0,
+    "rating": 6.9,
     "num_plays": 3,
     "collection": false,
     "previously_owned": false,
@@ -8341,7 +8364,9 @@
     "reimplements": [
       60435
     ],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "given_rating": 6.9,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "1-6",
@@ -8427,7 +8452,7 @@
     "bgg_id": 206327,
     "name": "The King's Guild",
     "year_published": 2018,
-    "rating": 0.0,
+    "rating": 6.0,
     "num_plays": 2,
     "collection": false,
     "previously_owned": false,
@@ -8450,7 +8475,10 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "notes": "Not memorable.",
+    "given_rating": 6,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "1-6",
@@ -9458,7 +9486,7 @@
     "bgg_id": 379706,
     "name": "Quartermaster General: East Front",
     "year_published": 2023,
-    "rating": 0.0,
+    "rating": 6.0,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -9483,7 +9511,9 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "given_rating": 6,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "2",
@@ -10082,7 +10112,7 @@
     "bgg_id": 2375,
     "name": "Sequence",
     "year_published": 1982,
-    "rating": 0.0,
+    "rating": 5.26,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -10115,7 +10145,9 @@
       32885,
       457524,
       22035
-    ]
+    ],
+    "given_rating": 5.26,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "2-13",
@@ -10156,7 +10188,7 @@
     "bgg_id": 155987,
     "name": "Abyss",
     "year_published": 2014,
-    "rating": 0.0,
+    "rating": 6.0,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -10184,7 +10216,10 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "notes": "Did not like how it worked.",
+    "given_rating": 6,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "2-4",
@@ -10467,7 +10502,7 @@
     "bgg_id": 54137,
     "name": "Battle Sheep",
     "year_published": 2010,
-    "rating": 0.0,
+    "rating": 6.0,
     "num_plays": 2,
     "collection": false,
     "previously_owned": false,
@@ -10491,7 +10526,10 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "notes": "Not memorable.",
+    "given_rating": 6,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "2-4",
@@ -10580,7 +10618,7 @@
     "bgg_id": 296167,
     "name": "Boomerang: Australia",
     "year_published": 2020,
-    "rating": 0.0,
+    "rating": 5.0,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -10608,7 +10646,10 @@
     "reimplements": [
       254213
     ],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "notes": "No idea.",
+    "given_rating": 5,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "2-4",
@@ -10775,7 +10816,7 @@
     "bgg_id": 269789,
     "name": "Caravan",
     "year_published": 2019,
-    "rating": 0.0,
+    "rating": 6.0,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -10799,7 +10840,10 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "notes": "Do not remember it.",
+    "given_rating": 6,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "2-4",
@@ -12193,7 +12237,7 @@
     "bgg_id": 334320,
     "name": "Langskip",
     "year_published": 2022,
-    "rating": 0.0,
+    "rating": 6.0,
     "num_plays": 2,
     "collection": false,
     "previously_owned": false,
@@ -12209,7 +12253,10 @@
     "mechanics": "Race",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "notes": "Not memorable at all.",
+    "given_rating": 6,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "2-4",
@@ -12788,7 +12835,7 @@
     "bgg_id": 143519,
     "name": "Quantum",
     "year_published": 2013,
-    "rating": 0.0,
+    "rating": 7.8,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -12815,7 +12862,9 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "given_rating": 7.8,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "2-4",
@@ -12997,7 +13046,7 @@
     "bgg_id": 262712,
     "name": "Res Arcana",
     "year_published": 2019,
-    "rating": 0.0,
+    "rating": 6.0,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -13026,7 +13075,10 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "notes": "Did not connect with the theme or mechanisms.",
+    "given_rating": 6,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "2-4",
@@ -13205,7 +13257,7 @@
     "bgg_id": 108745,
     "name": "Seasons",
     "year_published": 2012,
-    "rating": 0.0,
+    "rating": 6.0,
     "num_plays": 2,
     "collection": false,
     "previously_owned": false,
@@ -13234,7 +13286,9 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "given_rating": 6,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "2-4",
@@ -13568,7 +13622,7 @@
     "bgg_id": 121015,
     "name": "Tea Time",
     "year_published": 2012,
-    "rating": 0.0,
+    "rating": 4.0,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -13587,7 +13641,9 @@
     "mechanics": "Set Collection",
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "given_rating": 4,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "2-4",
@@ -13943,7 +13999,7 @@
     "bgg_id": 105037,
     "name": "Tournay",
     "year_published": 2011,
-    "rating": 0.0,
+    "rating": 6.0,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -13974,7 +14030,10 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "notes": "Do not remember it.",
+    "given_rating": 6,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "2-4",
@@ -14562,7 +14621,7 @@
     "bgg_id": 199383,
     "name": "Calimala",
     "year_published": 2017,
-    "rating": 0.0,
+    "rating": 6.94,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -14591,7 +14650,10 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "notes": "Do not remember it.",
+    "given_rating": 6.94,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "2-5",
@@ -14632,7 +14694,7 @@
     "bgg_id": 4390,
     "name": "Carcassonne: Hunters and Gatherers",
     "year_published": 2002,
-    "rating": 0.0,
+    "rating": 6.7,
     "num_plays": 3,
     "collection": false,
     "previously_owned": false,
@@ -14661,7 +14723,9 @@
     "reimplements": [
       822
     ],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "given_rating": 6.7,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "2-5",
@@ -14778,7 +14842,7 @@
     "bgg_id": 5782,
     "name": "Coloretto",
     "year_published": 2003,
-    "rating": 0.0,
+    "rating": 6.0,
     "num_plays": 2,
     "collection": false,
     "previously_owned": false,
@@ -14804,7 +14868,9 @@
     "reimplements": [],
     "reimplemented_by": [
       27588
-    ]
+    ],
+    "given_rating": 6,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "2-5",
@@ -14984,7 +15050,7 @@
     "bgg_id": 264055,
     "name": "Draftosaurus",
     "year_published": 2019,
-    "rating": 0.0,
+    "rating": 6.57,
     "num_plays": 3,
     "collection": false,
     "previously_owned": false,
@@ -15011,7 +15077,9 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "given_rating": 6.57,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "2-5",
@@ -15119,7 +15187,7 @@
     "bgg_id": 221230,
     "name": "Farlight",
     "year_published": 2017,
-    "rating": 0.0,
+    "rating": 5.0,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -15146,7 +15214,10 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "notes": "Do not even remember it.",
+    "given_rating": 5,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "2-5",
@@ -15306,7 +15377,7 @@
     "bgg_id": 207336,
     "name": "Honshū",
     "year_published": 2016,
-    "rating": 0.0,
+    "rating": 6.0,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -15340,7 +15411,9 @@
     "reimplemented_by": [
       454136,
       454137
-    ]
+    ],
+    "given_rating": 6,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "2-5",
@@ -15625,7 +15698,7 @@
     "bgg_id": 148205,
     "name": "Penny Press",
     "year_published": 2015,
-    "rating": 0.0,
+    "rating": 6.0,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -15645,7 +15718,9 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "given_rating": 6,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "2-5",
@@ -15738,7 +15813,7 @@
     "bgg_id": 358284,
     "name": "Rome in a Day",
     "year_published": 2023,
-    "rating": 0.0,
+    "rating": 6.0,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -15764,7 +15839,9 @@
     "reimplements": [],
     "reimplemented_by": [],
     "bgg_comment": "",
-    "notes": ""
+    "notes": "",
+    "given_rating": 6,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "2-5",
@@ -15902,7 +15979,7 @@
     "bgg_id": 162263,
     "name": "Temporum",
     "year_published": 2014,
-    "rating": 0.0,
+    "rating": 6.0,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -15929,7 +16006,9 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "given_rating": 6,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "2-5",
@@ -17019,7 +17098,7 @@
     "bgg_id": 173442,
     "name": "Empires: Age of Discovery",
     "year_published": 2015,
-    "rating": 0.0,
+    "rating": 7.5,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -17049,14 +17128,17 @@
     ],
     "reimplemented_by": [
       187785
-    ]
+    ],
+    "notes": "Do not remember it.",
+    "given_rating": 7.5,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "2-6",
     "bgg_id": 88594,
     "name": "Eruption",
     "year_published": 2011,
-    "rating": 0.0,
+    "rating": 5.0,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -17076,7 +17158,9 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "given_rating": 5,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "2-6",
@@ -17115,7 +17199,7 @@
     "bgg_id": 155703,
     "name": "Evolution",
     "year_published": 2014,
-    "rating": 0.0,
+    "rating": 6.0,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -17152,7 +17236,9 @@
       182134,
       330152,
       451486
-    ]
+    ],
+    "given_rating": 6,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "2-6",
@@ -17391,7 +17477,7 @@
     "bgg_id": 122515,
     "name": "Keyflower",
     "year_published": 2012,
-    "rating": 0.0,
+    "rating": 6.0,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -17433,7 +17519,9 @@
     "reimplemented_by": [
       252446,
       205507
-    ]
+    ],
+    "given_rating": 6,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "2-6",
@@ -17587,7 +17675,7 @@
     "bgg_id": 2136,
     "name": "Pachisi",
     "year_published": 400,
-    "rating": 0.0,
+    "rating": 1.0,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -17611,7 +17699,9 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "given_rating": 1,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "2-6",
@@ -18373,7 +18463,7 @@
     "bgg_id": 9220,
     "name": "Saboteur",
     "year_published": 2004,
-    "rating": 0.0,
+    "rating": 5.0,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -18408,7 +18498,9 @@
     "reimplemented_by": [
       365702,
       245214
-    ]
+    ],
+    "given_rating": 5,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "3-4",
@@ -19107,7 +19199,7 @@
     "bgg_id": 176803,
     "name": "Overseers",
     "year_published": 2015,
-    "rating": 0.0,
+    "rating": 5.0,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -19133,14 +19225,16 @@
     "reimplements": [
       155452
     ],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "given_rating": 5,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "3-6",
     "bgg_id": 75358,
     "name": "SNCF: France & Germany",
     "year_published": 2010,
-    "rating": 0.0,
+    "rating": 6.0,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -19166,7 +19260,9 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "given_rating": 6,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "3-6",
@@ -19414,7 +19510,7 @@
     "bgg_id": 40004,
     "name": "Contract Rummy",
     "year_published": 1930,
-    "rating": 0.0,
+    "rating": 5.0,
     "num_plays": 2,
     "collection": false,
     "previously_owned": false,
@@ -19433,14 +19529,16 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "given_rating": 5,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "3-8",
     "bgg_id": 225694,
     "name": "Decrypto",
     "year_published": 2018,
-    "rating": 0.0,
+    "rating": 6.74,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -19466,14 +19564,16 @@
     ],
     "bgg_comment": "",
     "reimplements": [],
-    "reimplemented_by": []
+    "reimplemented_by": [],
+    "given_rating": 6.74,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "3-8",
     "bgg_id": 15512,
     "name": "Diamant",
     "year_published": 2005,
-    "rating": 0.0,
+    "rating": 5.0,
     "num_plays": 1,
     "collection": false,
     "previously_owned": false,
@@ -19499,7 +19599,9 @@
     "reimplements": [],
     "reimplemented_by": [
       46800
-    ]
+    ],
+    "given_rating": 5,
+    "given_rating_date": "2026-12-06"
   },
   {
     "group_key": "3-8",

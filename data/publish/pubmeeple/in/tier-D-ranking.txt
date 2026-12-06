@@ -50,6 +50,7 @@ King of Tokyo
 Labyrinth
 Marvel Champions: The Card Game
 Nations
+Sequence
 New Frontiers
 Ninja Taisen
 Omerta
@@ -69,3 +70,11 @@ Kingdomino
 K2
 Potion Explosion
 Cities
+Contract Rummy
+Boomerang: Australia
+Diamant
+Eruption
+Farlight
+Overseers
+Pyramido: Forgotten Treasures
+Saboteur

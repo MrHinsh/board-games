@@ -63,22 +63,30 @@ $membership = foreach ($group in ($canonicalGroups.GetEnumerator() | Sort-Object
         $tier = Get-TierLabelFromBucket -Bucket $sourceBucket
     }
 
+    # The operator's own given rating decides the band; a new or changed one also means the
+    # game is placed again (see the ranking below) rather than keeping an old position.
+    $givenValues = @($games | Where-Object { $_.PSObject.Properties['given_rating'] -and $null -ne $_.given_rating } | ForEach-Object { [double]$_.given_rating })
+    $givenRating = if ($givenValues.Count) { ($givenValues | Measure-Object -Maximum).Maximum } else { $null }
+    $existingGiven = if ($null -ne $existing -and $existing.PSObject.Properties['given_rating']) { $existing.given_rating } else { $null }
+    $reslot = $null -ne $givenRating -and ($null -eq $existingGiven -or [double]$existingGiven -ne $givenRating)
+    if ($null -ne $givenRating -and $existingTier -ne 'X') {
+        $sourceBucket = Get-InitialBucketFromRating -Rating $givenRating
+        $tier = Get-TierLabelFromBucket -Bucket $sourceBucket
+    }
+
     if (-not $IncludeUnrated -and $tier -eq 'U') {
         continue
     }
 
     $rankInTier = $null
     $rankingGroup = Get-TierRankingGroupKey -Tier $tier -SourceBucket $sourceBucket
-    if (-not (Test-IsNonRankedTier -Tier $tier) -and -not $ForceRebuildRanks -and $null -ne $existing -and $existing.PSObject.Properties['rank_in_tier']) {
+    if (-not $reslot -and -not (Test-IsNonRankedTier -Tier $tier) -and -not $ForceRebuildRanks -and $null -ne $existing -and $existing.PSObject.Properties['rank_in_tier']) {
         $existingGroup = if ($existing.PSObject.Properties['ranking_group']) { [string]$existing.ranking_group } else { '' }
         if ($existingGroup -eq $rankingGroup) {
             $rankInTier = $existing.rank_in_tier
         }
     }
 
-    if ($tier -eq 'F' -and -not $ForceRebuildRanks -and $null -ne $existing -and -not $existing.PSObject.Properties['ranking_group']) {
-        $rankInTier = $existing.rank_in_tier
-    }
 
     $collection = @($games | Where-Object { $_.PSObject.Properties['collection'] -and [bool]$_.collection }).Count -gt 0
     $previouslyOwned = @($games | Where-Object { $_.PSObject.Properties['previously_owned'] -and [bool]$_.previously_owned }).Count -gt 0
@@ -102,6 +110,7 @@ $membership = foreach ($group in ($canonicalGroups.GetEnumerator() | Sort-Object
         bgg_id = $gameId
         name = [string]$game.name
         current_rating = $currentRating
+        given_rating = $givenRating
         num_plays = $numPlays
         collection = $collection
         previously_owned = $previouslyOwned
@@ -126,15 +135,21 @@ $membership = foreach ($group in ($canonicalGroups.GetEnumerator() | Sort-Object
 }
 
 $rankedMembership = foreach ($group in ($membership | Group-Object ranking_group)) {
-    $ordered = @($group.Group | Sort-Object @{ Expression = { if ($null -eq $_.rank_in_tier -or $_.rank_in_tier -eq '') { [int]::MaxValue } else { [int]$_.rank_in_tier } } }, @{ Expression = { [double]$_.current_rating }; Descending = $true }, @{ Expression = { [int]$_.num_plays }; Descending = $true }, name)
+    $isRanked = { param($i) -not $ForceRebuildRanks -and $null -ne $i.rank_in_tier -and $i.rank_in_tier -ne '' }
+    # Games with a position keep it, in order.
+    $ordered = [System.Collections.Generic.List[object]]::new()
+    foreach ($item in @($group.Group | Where-Object { & $isRanked $_ } | Sort-Object @{ Expression = { [int]$_.rank_in_tier } }, name)) { $ordered.Add($item) }
+    # A game without one goes directly below the last game whose rating is at least its own.
+    foreach ($item in @($group.Group | Where-Object { -not (& $isRanked $_) } | Sort-Object @{ Expression = { Get-TargetRating -Item $_ }; Descending = $true }, @{ Expression = { [int]$_.num_plays }; Descending = $true }, name)) {
+        $target = Get-TargetRating -Item $item
+        $at = 0
+        for ($i = 0; $i -lt $ordered.Count; $i++) { if ((Get-TargetRating -Item $ordered[$i]) -ge $target) { $at = $i + 1 } }
+        $ordered.Insert($at, $item)
+    }
     $index = 0
     foreach ($item in $ordered) {
         $index++
-        if (Test-IsNonRankedTier -Tier ([string]$item.tier)) {
-            $item.rank_in_tier = $null
-        } elseif ($ForceRebuildRanks -or $null -eq $item.rank_in_tier -or $item.rank_in_tier -eq '') {
-            $item.rank_in_tier = $index
-        }
+        $item.rank_in_tier = if (Test-IsNonRankedTier -Tier ([string]$item.tier)) { $null } else { $index }
         $item
     }
 }

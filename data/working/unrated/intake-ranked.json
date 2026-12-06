@@ -87,7 +87,7 @@
     "complexity": 1.4639,
     "bgg_rating": 6.59987,
     "bgg_comment": "",
-    "notes": "",
+    "notes": "Not memorable.",
     "categories": [
       "Abstract Strategy",
       "Animals"
@@ -148,9 +148,36 @@
     "complexity": null,
     "bgg_rating": 7.3,
     "bgg_comment": "",
-    "notes": "",
+    "notes": "Not memorable at all.",
     "categories": "Bluffing",
     "mechanics": "Race"
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 434367,
+    "name": "Nippon: Zaibatsu",
+    "current_rating": 0.0,
+    "num_plays": 2,
+    "players": "1-4",
+    "complexity": 3.6146,
+    "bgg_rating": 8.49613,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Economic",
+      "Industry / Manufacturing"
+    ],
+    "mechanics": [
+      "Area Majority / Influence",
+      "Contracts",
+      "End Game Bonuses",
+      "Income",
+      "Open Drafting",
+      "Solo / Solitaire Game",
+      "Variable Set-up",
+      "Worker Placement",
+      "Worker Placement, Different Worker Types"
+    ]
   },
   {
     "group_key": "1-4",
@@ -159,8 +186,8 @@
     "current_rating": 0.0,
     "num_plays": 2,
     "players": "1-4",
-    "complexity": 4.1558,
-    "bgg_rating": 7.91275,
+    "complexity": 4.1778,
+    "bgg_rating": 7.90724,
     "bgg_comment": "",
     "notes": "",
     "categories": "Science Fiction",
@@ -208,7 +235,7 @@
     "complexity": 2.3556,
     "bgg_rating": 7.01646,
     "bgg_comment": "",
-    "notes": "",
+    "notes": "Not memorable.",
     "categories": [
       "Fantasy",
       "Medieval"
@@ -229,7 +256,7 @@
     "complexity": 2.3201,
     "bgg_rating": 7.31895,
     "bgg_comment": "",
-    "notes": "",
+    "notes": "Did not like how it worked.",
     "categories": [
       "Card Game",
       "Fantasy",
@@ -277,7 +304,7 @@
     "complexity": 1.5263,
     "bgg_rating": 6.83367,
     "bgg_comment": "",
-    "notes": "",
+    "notes": "No idea.",
     "categories": [
       "Card Game",
       "Travel"
@@ -301,7 +328,7 @@
     "complexity": 2.8039,
     "bgg_rating": 7.31661,
     "bgg_comment": "",
-    "notes": "",
+    "notes": "Do not remember it.",
     "categories": [
       "Economic",
       "Industry / Manufacturing",
@@ -328,7 +355,7 @@
     "complexity": 1.7692,
     "bgg_rating": 6.5601,
     "bgg_comment": "",
-    "notes": "",
+    "notes": "Do not remember it.",
     "categories": [
       "Abstract Strategy",
       "Arabian"
@@ -453,7 +480,7 @@
     "complexity": 3.3125,
     "bgg_rating": 7.81072,
     "bgg_comment": "",
-    "notes": "",
+    "notes": "Do not remember it.",
     "categories": [
       "Civilization",
       "Exploration",
@@ -524,7 +551,7 @@
     "complexity": 2.4762,
     "bgg_rating": 6.78716,
     "bgg_comment": "",
-    "notes": "",
+    "notes": "Do not even remember it.",
     "categories": [
       "Bluffing",
       "Dice",
@@ -694,8 +721,8 @@
     "current_rating": 0.0,
     "num_plays": 1,
     "players": "1-5",
-    "complexity": 3.7794,
-    "bgg_rating": 8.66293,
+    "complexity": 3.7676,
+    "bgg_rating": 8.63749,
     "bgg_comment": "April 2025",
     "notes": "",
     "categories": [
@@ -715,33 +742,6 @@
       "Solo / Solitaire Game",
       "Traitor Game",
       "Variable Player Powers"
-    ]
-  },
-  {
-    "group_key": "1-4",
-    "bgg_id": 434367,
-    "name": "Nippon: Zaibatsu",
-    "current_rating": 0.0,
-    "num_plays": 1,
-    "players": "1-4",
-    "complexity": 3.601,
-    "bgg_rating": 8.50447,
-    "bgg_comment": "",
-    "notes": "",
-    "categories": [
-      "Economic",
-      "Industry / Manufacturing"
-    ],
-    "mechanics": [
-      "Area Majority / Influence",
-      "Contracts",
-      "End Game Bonuses",
-      "Income",
-      "Open Drafting",
-      "Solo / Solitaire Game",
-      "Variable Set-up",
-      "Worker Placement",
-      "Worker Placement, Different Worker Types"
     ]
   },
   {
@@ -908,7 +908,7 @@
     "complexity": 2.6566,
     "bgg_rating": 7.60498,
     "bgg_comment": "",
-    "notes": "",
+    "notes": "Did not connect with the theme or mechanisms.",
     "categories": [
       "Card Game",
       "Fantasy"
@@ -1076,7 +1076,7 @@
     "complexity": 2.9,
     "bgg_rating": 6.93697,
     "bgg_comment": "",
-    "notes": "",
+    "notes": "Do not remember it.",
     "categories": [
       "Card Game",
       "City Building",
@@ -1103,9 +1103,9 @@
     "num_plays": 1,
     "players": "1-4",
     "complexity": 3,
-    "bgg_rating": 7.74003,
+    "bgg_rating": 7.73486,
     "bgg_comment": "",
-    "notes": "",
+    "notes": "Great game, liked it a lot. Still prefer Vindication, but this is faster and easier.",
     "categories": [
       "Exploration",
       "Science Fiction"
@@ -1138,8 +1138,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "2-5",
-    "complexity": 1.2268,
-    "bgg_rating": 6.69037,
+    "complexity": 1.2347,
+    "bgg_rating": 6.68704,
     "bgg_comment": "",
     "notes": "",
     "categories": "Card Game",
@@ -1159,7 +1159,7 @@
     "num_plays": 0,
     "players": "1-4",
     "complexity": 3.096,
-    "bgg_rating": 7.53293,
+    "bgg_rating": 7.53345,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -1187,7 +1187,7 @@
     "num_plays": 0,
     "players": "2",
     "complexity": 1.7838,
-    "bgg_rating": 7.71671,
+    "bgg_rating": 7.71809,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -1258,7 +1258,7 @@
     "num_plays": 0,
     "players": "1-4",
     "complexity": 3.25,
-    "bgg_rating": 7.02107,
+    "bgg_rating": 7.02005,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -1277,8 +1277,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "1-4",
-    "complexity": 3.2623,
-    "bgg_rating": 7.86876,
+    "complexity": 3.2462,
+    "bgg_rating": 7.86377,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -1304,8 +1304,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "3-5",
-    "complexity": 2.5605,
-    "bgg_rating": 7.44727,
+    "complexity": 2.5633,
+    "bgg_rating": 7.44634,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -1333,8 +1333,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "2-4",
-    "complexity": 1.8203,
-    "bgg_rating": 7.06992,
+    "complexity": 1.8208,
+    "bgg_rating": 7.06934,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -1360,8 +1360,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "1-2",
-    "complexity": 1.9453,
-    "bgg_rating": 7.48644,
+    "complexity": 1.9462,
+    "bgg_rating": 7.48312,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -1383,8 +1383,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "2-4",
-    "complexity": 2.5532,
-    "bgg_rating": 7.26566,
+    "complexity": 2.56,
+    "bgg_rating": 7.26305,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -1408,7 +1408,7 @@
     "num_plays": 0,
     "players": "1-5",
     "complexity": 2.55,
-    "bgg_rating": 7.2431,
+    "bgg_rating": 7.24026,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -1430,7 +1430,7 @@
     "num_plays": 0,
     "players": "2-5",
     "complexity": 3.8667,
-    "bgg_rating": 7.87535,
+    "bgg_rating": 7.87337,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -1456,8 +1456,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "1-4",
-    "complexity": 4.0905,
-    "bgg_rating": 7.46152,
+    "complexity": 4.0943,
+    "bgg_rating": 7.46096,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -1507,7 +1507,7 @@
     "num_plays": 0,
     "players": "2-4",
     "complexity": 2.6515,
-    "bgg_rating": 7.41206,
+    "bgg_rating": 7.41242,
     "bgg_comment": "",
     "notes": "",
     "categories": "City Building",
@@ -1550,7 +1550,7 @@
     "num_plays": 0,
     "players": "1-5",
     "complexity": 2.9355,
-    "bgg_rating": 7.53627,
+    "bgg_rating": 7.53624,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -1576,7 +1576,7 @@
     "num_plays": 0,
     "players": "2-4",
     "complexity": 2.6316,
-    "bgg_rating": 6.65085,
+    "bgg_rating": 6.64682,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -1598,7 +1598,7 @@
     "num_plays": 0,
     "players": "1-5",
     "complexity": 2.5231,
-    "bgg_rating": 7.36898,
+    "bgg_rating": 7.36556,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -1622,7 +1622,7 @@
     "num_plays": 0,
     "players": "2-5",
     "complexity": 2.0357,
-    "bgg_rating": 6.66201,
+    "bgg_rating": 6.66146,
     "bgg_comment": "",
     "notes": "",
     "categories": "Fantasy",
@@ -1639,8 +1639,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "1-6",
-    "complexity": 2.4615,
-    "bgg_rating": 6.15092,
+    "complexity": 2.6429,
+    "bgg_rating": 6.14853,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -1661,8 +1661,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "1-5",
-    "complexity": 3.6824,
-    "bgg_rating": 7.47499,
+    "complexity": 3.688,
+    "bgg_rating": 7.47529,
     "bgg_comment": "",
     "notes": "",
     "categories": "Adventure",
@@ -1685,7 +1685,7 @@
     "num_plays": 0,
     "players": "1-4",
     "complexity": 3.5865,
-    "bgg_rating": 7.82602,
+    "bgg_rating": 7.82096,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -1715,7 +1715,7 @@
     "num_plays": 0,
     "players": "1-4",
     "complexity": 4,
-    "bgg_rating": 7.47553,
+    "bgg_rating": 7.46823,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -1739,8 +1739,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "1-6",
-    "complexity": 3,
-    "bgg_rating": 7.79265,
+    "complexity": 3.25,
+    "bgg_rating": 7.66838,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -1769,8 +1769,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "1-4",
-    "complexity": 3.8482,
-    "bgg_rating": 8.12476,
+    "complexity": 3.8489,
+    "bgg_rating": 8.12219,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -1795,8 +1795,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "1-5",
-    "complexity": 2.2297,
-    "bgg_rating": 7.40102,
+    "complexity": 2.2286,
+    "bgg_rating": 7.39934,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -1830,7 +1830,7 @@
     "num_plays": 0,
     "players": "2-6",
     "complexity": 1.3333,
-    "bgg_rating": 6.65008,
+    "bgg_rating": 6.65197,
     "bgg_comment": "",
     "notes": "",
     "categories": "Card Game",
@@ -1846,8 +1846,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "1-4",
-    "complexity": 4.1594,
-    "bgg_rating": 6.34452,
+    "complexity": 4.1587,
+    "bgg_rating": 6.34383,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -1876,7 +1876,7 @@
     "num_plays": 0,
     "players": "2-5",
     "complexity": 2.2982,
-    "bgg_rating": 6.95628,
+    "bgg_rating": 6.95263,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -1914,7 +1914,7 @@
     "num_plays": 0,
     "players": "2-4",
     "complexity": 3.569,
-    "bgg_rating": 7.49288,
+    "bgg_rating": 7.4977,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -1943,7 +1943,7 @@
     "num_plays": 0,
     "players": "1-4",
     "complexity": 3.5333,
-    "bgg_rating": 7.63525,
+    "bgg_rating": 7.62845,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -1973,7 +1973,7 @@
     "num_plays": 0,
     "players": "1-6",
     "complexity": 3.7857,
-    "bgg_rating": 7.12116,
+    "bgg_rating": 7.1138,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2005,7 +2005,7 @@
     "num_plays": 0,
     "players": "2-4",
     "complexity": 2.75,
-    "bgg_rating": 7.29364,
+    "bgg_rating": 7.29782,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2024,8 +2024,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "1",
-    "complexity": 3.4074,
-    "bgg_rating": 8.07628,
+    "complexity": 3.4217,
+    "bgg_rating": 8.06561,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2054,7 +2054,7 @@
     "num_plays": 0,
     "players": "3-5",
     "complexity": 2,
-    "bgg_rating": 6.725,
+    "bgg_rating": 6.68308,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2079,8 +2079,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "1-5",
-    "complexity": 4.8171,
-    "bgg_rating": 8.33876,
+    "complexity": 4.8164,
+    "bgg_rating": 8.33606,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2112,7 +2112,7 @@
     "num_plays": 0,
     "players": "2-4",
     "complexity": 2.6,
-    "bgg_rating": 6.62565,
+    "bgg_rating": 6.62601,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2136,7 +2136,7 @@
     "num_plays": 0,
     "players": "2-5",
     "complexity": 3.1765,
-    "bgg_rating": 7.07663,
+    "bgg_rating": 7.07716,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2184,7 +2184,7 @@
     "num_plays": 0,
     "players": "1-2",
     "complexity": 1.3333,
-    "bgg_rating": 6.85474,
+    "bgg_rating": 6.83632,
     "bgg_comment": "⏩",
     "notes": "",
     "categories": [
@@ -2205,7 +2205,7 @@
     "num_plays": 0,
     "players": "2-6",
     "complexity": 2.6538,
-    "bgg_rating": 6.46337,
+    "bgg_rating": 6.46471,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2252,7 +2252,7 @@
     "num_plays": 0,
     "players": "1-2",
     "complexity": null,
-    "bgg_rating": 7.38107,
+    "bgg_rating": 7.37387,
     "bgg_comment": "",
     "notes": "",
     "categories": "Card Game",
@@ -2271,8 +2271,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "1",
-    "complexity": 2.8701,
-    "bgg_rating": 8.0664,
+    "complexity": 2.8785,
+    "bgg_rating": 8.07028,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2297,7 +2297,7 @@
     "num_plays": 0,
     "players": "2-5",
     "complexity": 1.9,
-    "bgg_rating": 7.05919,
+    "bgg_rating": 7.04904,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2318,7 +2318,7 @@
     "num_plays": 0,
     "players": "2",
     "complexity": 2.6667,
-    "bgg_rating": 7.25495,
+    "bgg_rating": 7.24681,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2336,7 +2336,7 @@
     "num_plays": 0,
     "players": "2-6",
     "complexity": 3.2,
-    "bgg_rating": 7.17737,
+    "bgg_rating": 7.17183,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2362,7 +2362,7 @@
     "num_plays": 0,
     "players": "1-4",
     "complexity": 3.0082,
-    "bgg_rating": 7.11917,
+    "bgg_rating": 7.11925,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2389,7 +2389,7 @@
     "num_plays": 0,
     "players": "1-4",
     "complexity": 3.436,
-    "bgg_rating": 7.46359,
+    "bgg_rating": 7.46293,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2420,7 +2420,7 @@
     "num_plays": 0,
     "players": "1-4",
     "complexity": 1.8636,
-    "bgg_rating": 6.82966,
+    "bgg_rating": 6.82932,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2440,7 +2440,7 @@
     "num_plays": 0,
     "players": "2-4",
     "complexity": 2.1667,
-    "bgg_rating": 5.42795,
+    "bgg_rating": 5.43977,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2462,7 +2462,7 @@
     "num_plays": 0,
     "players": "1-4",
     "complexity": 1.95,
-    "bgg_rating": 6.00431,
+    "bgg_rating": 6.00603,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2485,8 +2485,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "2",
-    "complexity": 2.5212,
-    "bgg_rating": 7.17362,
+    "complexity": 2.5241,
+    "bgg_rating": 7.17455,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2508,7 +2508,7 @@
     "num_plays": 0,
     "players": "2",
     "complexity": 1.8277,
-    "bgg_rating": 6.82396,
+    "bgg_rating": 6.82371,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2530,8 +2530,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "1-4",
-    "complexity": 4.1916,
-    "bgg_rating": 8.11031,
+    "complexity": 4.1948,
+    "bgg_rating": 8.10724,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2560,7 +2560,7 @@
     "num_plays": 0,
     "players": "1",
     "complexity": 2.2222,
-    "bgg_rating": 7.62316,
+    "bgg_rating": 7.6199,
     "bgg_comment": "⏩",
     "notes": "",
     "categories": [
@@ -2582,8 +2582,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "1-4",
-    "complexity": 3.3366,
-    "bgg_rating": 7.01001,
+    "complexity": 3.3333,
+    "bgg_rating": 7.00785,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2606,8 +2606,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "1-4",
-    "complexity": 3.6099,
-    "bgg_rating": 7.94285,
+    "complexity": 3.6207,
+    "bgg_rating": 7.93793,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2632,7 +2632,7 @@
     "num_plays": 0,
     "players": "2-4",
     "complexity": 3.0343,
-    "bgg_rating": 7.25523,
+    "bgg_rating": 7.25616,
     "bgg_comment": "",
     "notes": "",
     "categories": "Science Fiction",
@@ -2653,8 +2653,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "1",
-    "complexity": 2.6,
-    "bgg_rating": 7.24657,
+    "complexity": 2.5,
+    "bgg_rating": 7.24009,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2675,7 +2675,7 @@
     "num_plays": 0,
     "players": "1-6",
     "complexity": 2.4638,
-    "bgg_rating": 7.92688,
+    "bgg_rating": 7.92353,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2702,8 +2702,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "1-4",
-    "complexity": 2.5258,
-    "bgg_rating": 6.86587,
+    "complexity": 2.5253,
+    "bgg_rating": 6.86711,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2724,7 +2724,7 @@
     "num_plays": 0,
     "players": "1-4",
     "complexity": 3.7273,
-    "bgg_rating": 7.43098,
+    "bgg_rating": 7.43683,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2752,8 +2752,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "1-4",
-    "complexity": 3.9328,
-    "bgg_rating": 8.01306,
+    "complexity": 3.943,
+    "bgg_rating": 8.00811,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2777,8 +2777,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "1-4",
-    "complexity": 3.8914,
-    "bgg_rating": 7.90674,
+    "complexity": 3.8864,
+    "bgg_rating": 7.90522,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2812,7 +2812,7 @@
     "num_plays": 0,
     "players": "1-4",
     "complexity": 2.3333,
-    "bgg_rating": 8.35458,
+    "bgg_rating": 8.35431,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2835,9 +2835,9 @@
     "name": "Sleeping Gods: Primeval Peril",
     "current_rating": 0.0,
     "num_plays": 0,
-    "players": "1-2",
-    "complexity": 2.6875,
-    "bgg_rating": 7.45505,
+    "players": "1-4",
+    "complexity": 2.697,
+    "bgg_rating": 7.43978,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2860,7 +2860,7 @@
     "num_plays": 0,
     "players": "1-4",
     "complexity": 2.7273,
-    "bgg_rating": 7.05921,
+    "bgg_rating": 7.05886,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2886,7 +2886,7 @@
     "num_plays": 0,
     "players": "1-4",
     "complexity": 2.2069,
-    "bgg_rating": 7.01115,
+    "bgg_rating": 7.00569,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2913,7 +2913,7 @@
     "num_plays": 0,
     "players": "1-6",
     "complexity": 2.6222,
-    "bgg_rating": 7.30369,
+    "bgg_rating": 7.3081,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2940,8 +2940,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "1-4",
-    "complexity": 3.3687,
-    "bgg_rating": 7.72403,
+    "complexity": 3.3676,
+    "bgg_rating": 7.72603,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -2975,7 +2975,7 @@
     "num_plays": 0,
     "players": "2",
     "complexity": 2.7113,
-    "bgg_rating": 7.9375,
+    "bgg_rating": 7.93356,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -3000,7 +3000,7 @@
     "num_plays": 0,
     "players": "1-4",
     "complexity": 2.977,
-    "bgg_rating": 7.65483,
+    "bgg_rating": 7.65562,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -3023,8 +3023,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "1-2",
-    "complexity": 4.0657,
-    "bgg_rating": 8.67771,
+    "complexity": 4.049,
+    "bgg_rating": 8.67438,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -3051,7 +3051,7 @@
     "num_plays": 0,
     "players": "1",
     "complexity": 1.6,
-    "bgg_rating": 7.53789,
+    "bgg_rating": 7.52727,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -3079,7 +3079,7 @@
     "num_plays": 0,
     "players": "1-4",
     "complexity": 2.9286,
-    "bgg_rating": 7.98666,
+    "bgg_rating": 7.97974,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -3112,8 +3112,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "1-4",
-    "complexity": 3.8462,
-    "bgg_rating": 7.59657,
+    "complexity": 3.8519,
+    "bgg_rating": 7.59155,
     "bgg_comment": "",
     "notes": "",
     "categories": "Space Exploration",
@@ -3131,7 +3131,7 @@
     "num_plays": 0,
     "players": "1-7",
     "complexity": 3.9,
-    "bgg_rating": 7.96278,
+    "bgg_rating": 7.95996,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -3188,8 +3188,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "1-4",
-    "complexity": 3.9259,
-    "bgg_rating": 7.23614,
+    "complexity": 3.927,
+    "bgg_rating": 7.23832,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -3215,7 +3215,7 @@
     "num_plays": 0,
     "players": "1-4",
     "complexity": 3.3091,
-    "bgg_rating": 8.61503,
+    "bgg_rating": 8.60915,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -3247,8 +3247,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "1-4",
-    "complexity": 3.372,
-    "bgg_rating": 8.02212,
+    "complexity": 3.3701,
+    "bgg_rating": 8.01985,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -3313,7 +3313,7 @@
     "num_plays": 0,
     "players": "2",
     "complexity": 3.6037,
-    "bgg_rating": 7.82191,
+    "bgg_rating": 7.82418,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -3338,7 +3338,7 @@
     "num_plays": 0,
     "players": "1-4",
     "complexity": 4.0513,
-    "bgg_rating": 7.86723,
+    "bgg_rating": 7.85192,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -3362,8 +3362,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "1-4",
-    "complexity": 2.5825,
-    "bgg_rating": 7.30908,
+    "complexity": 2.5865,
+    "bgg_rating": 7.30756,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -3415,8 +3415,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "1-4",
-    "complexity": 3.0718,
-    "bgg_rating": 7.9763,
+    "complexity": 3.0742,
+    "bgg_rating": 7.97441,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -3451,7 +3451,7 @@
     "num_plays": 0,
     "players": "1-4",
     "complexity": 3.6667,
-    "bgg_rating": 5.71458,
+    "bgg_rating": 5.70196,
     "bgg_comment": "",
     "notes": "",
     "categories": "Civilization",
@@ -3470,8 +3470,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "1-4",
-    "complexity": 3.1131,
-    "bgg_rating": 7.43346,
+    "complexity": 3.1126,
+    "bgg_rating": 7.43287,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -3500,7 +3500,7 @@
     "num_plays": 0,
     "players": "2-5",
     "complexity": 2.1061,
-    "bgg_rating": 6.5349,
+    "bgg_rating": 6.53424,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -3533,7 +3533,7 @@
     "num_plays": 0,
     "players": "1-4",
     "complexity": 2.7692,
-    "bgg_rating": 7.25207,
+    "bgg_rating": 7.2528,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -3557,8 +3557,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "1-5",
-    "complexity": 2.1481,
-    "bgg_rating": 7.23216,
+    "complexity": 2.1429,
+    "bgg_rating": 7.22525,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -3580,8 +3580,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "1-4",
-    "complexity": 4.186,
-    "bgg_rating": 7.5409,
+    "complexity": 4.1887,
+    "bgg_rating": 7.53627,
     "bgg_comment": "",
     "notes": "",
     "categories": "Dice",
@@ -3602,8 +3602,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "3-6",
-    "complexity": 4.3661,
-    "bgg_rating": 8.55964,
+    "complexity": 4.3682,
+    "bgg_rating": 8.55652,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -3646,7 +3646,7 @@
     "num_plays": 0,
     "players": "2",
     "complexity": 3.6149,
-    "bgg_rating": 8.22605,
+    "bgg_rating": 8.2251,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -3679,7 +3679,7 @@
     "num_plays": 0,
     "players": "1-4",
     "complexity": 2.8,
-    "bgg_rating": 7.68198,
+    "bgg_rating": 7.667,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -3704,7 +3704,7 @@
     "num_plays": 0,
     "players": "2-4",
     "complexity": 2,
-    "bgg_rating": 8.4,
+    "bgg_rating": 7.78125,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -3732,7 +3732,7 @@
     "num_plays": 0,
     "players": "1-4",
     "complexity": 3.4612,
-    "bgg_rating": 7.78954,
+    "bgg_rating": 7.78854,
     "bgg_comment": "",
     "notes": "",
     "categories": "Medieval",
@@ -3756,8 +3756,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "1-4",
-    "complexity": 3.8071,
-    "bgg_rating": 7.76262,
+    "complexity": 3.8055,
+    "bgg_rating": 7.75844,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -3787,8 +3787,8 @@
     "current_rating": 0.0,
     "num_plays": 0,
     "players": "1-6",
-    "complexity": 2.4578,
-    "bgg_rating": 7.84219,
+    "complexity": 2.4605,
+    "bgg_rating": 7.83779,
     "bgg_comment": "",
     "notes": "",
     "categories": [
@@ -3816,7 +3816,7 @@
     "num_plays": 0,
     "players": "1-4",
     "complexity": 3,
-    "bgg_rating": 7.13521,
+    "bgg_rating": 7.13316,
     "bgg_comment": "",
     "notes": "",
     "categories": [

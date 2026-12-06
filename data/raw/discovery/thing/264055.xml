@@ -1,0 +1,154 @@
+<item type="boardgame" id="264055">
+  <thumbnail>https://cf.geekdo-images.com/JahbLRZ_jEe8P8gisXUtJw__small/img/XGKi6qBOizS_IdLqOHny-rf0JZw=/fit-in/200x150/filters:strip_icc()/pic4447676.jpg</thumbnail>
+  <image>https://cf.geekdo-images.com/JahbLRZ_jEe8P8gisXUtJw__original/img/Ug7yXzMmgpaqcv7B_lNTXsAk7_g=/0x0/filters:format(jpeg)/pic4447676.jpg</image>
+  <name type="primary" sortindex="1" value="Draftosaurus" />
+  <name type="alternate" sortindex="1" value="Draftozaur" />
+  <name type="alternate" sortindex="1" value="Драфтозаври" />
+  <name type="alternate" sortindex="1" value="Драфтозавры" />
+  <name type="alternate" sortindex="1" value="抽恐龍" />
+  <name type="alternate" sortindex="1" value="龍龍公園" />
+  <name type="alternate" sortindex="1" value="드래프토사우르스" />
+  <description>Your goal in Draftosaurus is to have the dino park most likely to attract visitors. To do so, you have to draft dino meeples and place them in pens that have some placement restrictions. Each turn, one of the players roll a die and this adds a constraint to which pens any other player can add their dinosaur.
+
+Draftosaurus is a quick and light drafting game in which you don't have a hand of cards that you pass around (after selecting one), but a bunch of dino meeples in the palm of your hand.
+
+</description>
+  <yearpublished value="2019" />
+  <minplayers value="2" />
+  <maxplayers value="5" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="242">
+    <results numplayers="1">
+      <result value="Best" numvotes="1" />
+      <result value="Recommended" numvotes="1" />
+      <result value="Not Recommended" numvotes="149" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="24" />
+      <result value="Recommended" numvotes="120" />
+      <result value="Not Recommended" numvotes="59" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="84" />
+      <result value="Recommended" numvotes="125" />
+      <result value="Not Recommended" numvotes="1" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="162" />
+      <result value="Recommended" numvotes="52" />
+      <result value="Not Recommended" numvotes="4" />
+    </results>
+    <results numplayers="5">
+      <result value="Best" numvotes="64" />
+      <result value="Recommended" numvotes="106" />
+      <result value="Not Recommended" numvotes="13" />
+    </results>
+    <results numplayers="5+">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="5" />
+      <result value="Not Recommended" numvotes="117" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 4 players" />
+    <result name="recommmendedwith" value="Recommended with 2–5 players" />
+  </poll-summary>
+  <playingtime value="15" />
+  <minplaytime value="15" />
+  <maxplaytime value="15" />
+  <minage value="8" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="145">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="9" />
+      <result value="5" numvotes="23" />
+      <result value="6" numvotes="73" />
+      <result value="8" numvotes="36" />
+      <result value="10" numvotes="3" />
+      <result value="12" numvotes="0" />
+      <result value="14" numvotes="0" />
+      <result value="16" numvotes="0" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="1" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="38">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="37" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="1" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="0" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="0" />
+      <result level="5" value="Unplayable in another language" numvotes="0" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1089" value="Animals" />
+  <link type="boardgamecategory" id="1017" value="Dice" />
+  <link type="boardgamecategory" id="1036" value="Prehistoric" />
+  <link type="boardgamecategory" id="1016" value="Science Fiction" />
+  <link type="boardgamemechanic" id="2984" value="Closed Drafting" />
+  <link type="boardgamemechanic" id="2072" value="Dice Rolling" />
+  <link type="boardgamemechanic" id="2856" value="Die Icon Resolution" />
+  <link type="boardgamemechanic" id="2004" value="Set Collection" />
+  <link type="boardgamemechanic" id="2020" value="Simultaneous Action Selection" />
+  <link type="boardgamefamily" id="7559" value="Animals: Dinosaurs" />
+  <link type="boardgamefamily" id="65328" value="Components: Dice with Icons" />
+  <link type="boardgamefamily" id="64997" value="Components: Meeples (Dinosaur) / Dinomeeples" />
+  <link type="boardgamefamily" id="70360" value="Digital Implementations: Board Game Arena" />
+  <link type="boardgamefamily" id="19528" value="Organizations: Forgenext" />
+  <link type="boardgamefamily" id="76846" value="Theme: Zoos, Aquaria, Safari Parks" />
+  <link type="boardgameexpansion" id="320778" value="Draftosaurus: Aerial Show" />
+  <link type="boardgameexpansion" id="318382" value="Draftosaurus: Goodie Tile" />
+  <link type="boardgameexpansion" id="320777" value="Draftosaurus: Marina" />
+  <link type="boardgameexpansion" id="365658" value="Draftosaurus: Marina e Show Aéreo" />
+  <link type="boardgameexpansion" id="324761" value="Special Attractions (fan expansion for Draftosaurus)" />
+  <link type="boardgameaccessory" id="366923" value="Draftosarus: Meeplestickers stickers" />
+  <link type="boardgameaccessory" id="283027" value="Draftosaurus: GeekUp Bag Set" />
+  <link type="boardgameaccessory" id="291054" value="Draftosaurus: Insert Here Insert" />
+  <link type="boardgamedesigner" id="9714" value="Antoine Bauza" />
+  <link type="boardgamedesigner" id="60151" value="Corentin Lebrat" />
+  <link type="boardgamedesigner" id="4337" value="Ludovic Maublanc" />
+  <link type="boardgamedesigner" id="72628" value="Théo Rivière" />
+  <link type="boardgameartist" id="103128" value="Jiahui Eva Gao" />
+  <link type="boardgameartist" id="113809" value="Vipin Alex Jacob" />
+  <link type="boardgameartist" id="77466" value="Roman Kucharski" />
+  <link type="boardgameartist" id="74499" value="TANSAN Inc." />
+  <link type="boardgamepublisher" id="18701" value="Ankama" />
+  <link type="boardgamepublisher" id="38822" value="Board Game Box" />
+  <link type="boardgamepublisher" id="7162" value="Brain Games" />
+  <link type="boardgamepublisher" id="25185" value="Brain Picnic" />
+  <link type="boardgamepublisher" id="9068" value="Broadway Toys LTD" />
+  <link type="boardgamepublisher" id="47533" value="Diversion (دایورژن)" />
+  <link type="boardgamepublisher" id="33618" value="Fractal Juegos" />
+  <link type="boardgamepublisher" id="29194" value="GaGa Games" />
+  <link type="boardgamepublisher" id="4785" value="Ghenos Games" />
+  <link type="boardgamepublisher" id="31120" value="JELLY JELLY GAMES" />
+  <link type="boardgamepublisher" id="8291" value="Korea Boardgames" />
+  <link type="boardgamepublisher" id="43387" value="Mar Lúdico" />
+  <link type="boardgamepublisher" id="32591" value="MeepleBR" />
+  <link type="boardgamepublisher" id="34627" value="Nasza Księgarnia" />
+  <link type="boardgamepublisher" id="47202" value="Neptuno Games" />
+  <link type="boardgamepublisher" id="36563" value="Reflexshop" />
+  <link type="boardgamepublisher" id="21053" value="Rexhry" />
+  <link type="boardgamepublisher" id="25973" value="Zacatrus" />
+  <link type="boardgamepublisher" id="44209" value="Ігромаг" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="17400" />
+      <average value="7.07662" />
+      <bayesaverage value="6.85176" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="691" bayesaverage="6.85176" />
+        <rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="188" bayesaverage="6.90157" />
+      </ranks>
+      <stddev value="1.13617" />
+      <median value="0" />
+      <owned value="28588" />
+      <trading value="283" />
+      <wanting value="320" />
+      <wishing value="2947" />
+      <numcomments value="2368" />
+      <numweights value="402" />
+      <averageweight value="1.2413" />
+    </ratings>
+  </statistics>
+</item>

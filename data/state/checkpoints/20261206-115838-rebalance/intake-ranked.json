@@ -1,0 +1,3835 @@
+[
+  {
+    "group_key": "2-5",
+    "bgg_id": 4390,
+    "name": "Carcassonne: Hunters and Gatherers",
+    "current_rating": 0.0,
+    "num_plays": 3,
+    "players": "2-5",
+    "complexity": 1.9223,
+    "bgg_rating": 7.13052,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Prehistoric",
+      "Territory Building"
+    ],
+    "mechanics": [
+      "Area Majority / Influence",
+      "Enclosure",
+      "Kill Steal",
+      "Map Addition",
+      "Pattern Building",
+      "Square Grid",
+      "Tile Placement"
+    ]
+  },
+  {
+    "group_key": "2-5",
+    "bgg_id": 264055,
+    "name": "Draftosaurus",
+    "current_rating": 0.0,
+    "num_plays": 3,
+    "players": "2-5",
+    "complexity": 1.2412,
+    "bgg_rating": 7.07944,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Animals",
+      "Dice",
+      "Prehistoric",
+      "Science Fiction"
+    ],
+    "mechanics": [
+      "Closed Drafting",
+      "Dice Rolling",
+      "Die Icon Resolution",
+      "Set Collection",
+      "Simultaneous Action Selection"
+    ]
+  },
+  {
+    "group_key": "1-6",
+    "bgg_id": 256589,
+    "name": "Rallyman: GT",
+    "current_rating": 0.0,
+    "num_plays": 3,
+    "players": "1-6",
+    "complexity": 2.1972,
+    "bgg_rating": 7.09835,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Racing",
+      "Sports"
+    ],
+    "mechanics": [
+      "Dice Rolling",
+      "Different Dice Movement",
+      "Grid Movement",
+      "Hexagon Grid",
+      "Modular Board",
+      "Push Your Luck",
+      "Race",
+      "Roll / Spin and Move",
+      "Simulation",
+      "Solo / Solitaire Game"
+    ]
+  },
+  {
+    "group_key": "2-4",
+    "bgg_id": 54137,
+    "name": "Battle Sheep",
+    "current_rating": 0.0,
+    "num_plays": 2,
+    "players": "2-4",
+    "complexity": 1.4639,
+    "bgg_rating": 6.59987,
+    "bgg_comment": "",
+    "notes": "Not memorable.",
+    "categories": [
+      "Abstract Strategy",
+      "Animals"
+    ],
+    "mechanics": [
+      "Enclosure",
+      "Grid Movement",
+      "Hexagon Grid",
+      "Modular Board"
+    ]
+  },
+  {
+    "group_key": "2-5",
+    "bgg_id": 5782,
+    "name": "Coloretto",
+    "current_rating": 0.0,
+    "num_plays": 2,
+    "players": "2-5",
+    "complexity": 1.2694,
+    "bgg_rating": 6.98196,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Animals",
+      "Card Game"
+    ],
+    "mechanics": [
+      "Open Drafting",
+      "Push Your Luck",
+      "Set Collection",
+      "Turn Order: Pass Order"
+    ]
+  },
+  {
+    "group_key": "3-8",
+    "bgg_id": 40004,
+    "name": "Contract Rummy",
+    "current_rating": 0.0,
+    "num_plays": 2,
+    "players": "3-8",
+    "complexity": 1.7059,
+    "bgg_rating": 6.35982,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": "Card Game",
+    "mechanics": [
+      "Hand Management",
+      "Set Collection"
+    ]
+  },
+  {
+    "group_key": "2-4",
+    "bgg_id": 334320,
+    "name": "Langskip",
+    "current_rating": 0.0,
+    "num_plays": 2,
+    "players": "2-4",
+    "complexity": null,
+    "bgg_rating": 7.3,
+    "bgg_comment": "",
+    "notes": "Not memorable at all.",
+    "categories": "Bluffing",
+    "mechanics": "Race"
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 434367,
+    "name": "Nippon: Zaibatsu",
+    "current_rating": 0.0,
+    "num_plays": 2,
+    "players": "1-4",
+    "complexity": 3.6146,
+    "bgg_rating": 8.49613,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Economic",
+      "Industry / Manufacturing"
+    ],
+    "mechanics": [
+      "Area Majority / Influence",
+      "Contracts",
+      "End Game Bonuses",
+      "Income",
+      "Open Drafting",
+      "Solo / Solitaire Game",
+      "Variable Set-up",
+      "Worker Placement",
+      "Worker Placement, Different Worker Types"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 428099,
+    "name": "Revenant",
+    "current_rating": 0.0,
+    "num_plays": 2,
+    "players": "1-4",
+    "complexity": 4.1778,
+    "bgg_rating": 7.90724,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": "Science Fiction",
+    "mechanics": [
+      "Area Majority / Influence",
+      "Hidden Victory Points",
+      "Variable Player Powers",
+      "Worker Placement"
+    ]
+  },
+  {
+    "group_key": "2-4",
+    "bgg_id": 108745,
+    "name": "Seasons",
+    "current_rating": 0.0,
+    "num_plays": 2,
+    "players": "2-4",
+    "complexity": 2.7845,
+    "bgg_rating": 7.33016,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Card Game",
+      "Fantasy"
+    ],
+    "mechanics": [
+      "Closed Drafting",
+      "Dice Rolling",
+      "Die Icon Resolution",
+      "Hand Management",
+      "Open Drafting",
+      "Tags",
+      "Take That",
+      "Turn Order: Progressive",
+      "Victory Points as a Resource"
+    ]
+  },
+  {
+    "group_key": "1-6",
+    "bgg_id": 206327,
+    "name": "The King's Guild",
+    "current_rating": 0.0,
+    "num_plays": 2,
+    "players": "1-6",
+    "complexity": 2.3556,
+    "bgg_rating": 7.01646,
+    "bgg_comment": "",
+    "notes": "Not memorable.",
+    "categories": [
+      "Fantasy",
+      "Medieval"
+    ],
+    "mechanics": [
+      "Hand Management",
+      "Set Collection",
+      "Variable Player Powers"
+    ]
+  },
+  {
+    "group_key": "2-4",
+    "bgg_id": 155987,
+    "name": "Abyss",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "2-4",
+    "complexity": 2.3201,
+    "bgg_rating": 7.31895,
+    "bgg_comment": "",
+    "notes": "Did not like how it worked.",
+    "categories": [
+      "Card Game",
+      "Fantasy",
+      "Mythology",
+      "Nautical"
+    ],
+    "mechanics": [
+      "Auction / Bidding",
+      "Hand Management",
+      "Memory",
+      "Open Drafting",
+      "Push Your Luck",
+      "Set Collection"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 298635,
+    "name": "Alice's Garden",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "1-4",
+    "complexity": 1.4333,
+    "bgg_rating": 7.1082,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Novel-based",
+      "Territory Building"
+    ],
+    "mechanics": [
+      "Grid Coverage",
+      "I Cut, You Choose",
+      "Open Drafting",
+      "Tile Placement"
+    ]
+  },
+  {
+    "group_key": "2-4",
+    "bgg_id": 296167,
+    "name": "Boomerang: Australia",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "2-4",
+    "complexity": 1.5263,
+    "bgg_rating": 6.83367,
+    "bgg_comment": "",
+    "notes": "No idea.",
+    "categories": [
+      "Card Game",
+      "Travel"
+    ],
+    "mechanics": [
+      "Closed Drafting",
+      "End Game Bonuses",
+      "Paper-and-Pencil",
+      "Set Collection",
+      "Simultaneous Action Selection",
+      "Tags"
+    ]
+  },
+  {
+    "group_key": "2-5",
+    "bgg_id": 199383,
+    "name": "Calimala",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "2-5",
+    "complexity": 2.8039,
+    "bgg_rating": 7.31661,
+    "bgg_comment": "",
+    "notes": "Do not remember it.",
+    "categories": [
+      "Economic",
+      "Industry / Manufacturing",
+      "Medieval",
+      "Renaissance",
+      "Transportation",
+      "Travel"
+    ],
+    "mechanics": [
+      "Area Majority / Influence",
+      "End Game Bonuses",
+      "Modular Board",
+      "Order Counters",
+      "Variable Set-up"
+    ]
+  },
+  {
+    "group_key": "2-4",
+    "bgg_id": 269789,
+    "name": "Caravan",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "2-4",
+    "complexity": 1.7692,
+    "bgg_rating": 6.5601,
+    "bgg_comment": "",
+    "notes": "Do not remember it.",
+    "categories": [
+      "Abstract Strategy",
+      "Arabian"
+    ],
+    "mechanics": [
+      "Action Points",
+      "Grid Movement",
+      "Pick-up and Deliver",
+      "Take That"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 407318,
+    "name": "Cascadia: Rolling Rivers",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "1-4",
+    "complexity": 1.9286,
+    "bgg_rating": 7.16683,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "American West",
+      "Animals",
+      "Dice",
+      "Environmental",
+      "Puzzle",
+      "Territory Building"
+    ],
+    "mechanics": [
+      "Contracts",
+      "Dice Rolling",
+      "End Game Bonuses",
+      "Hexagon Grid",
+      "Line Drawing",
+      "Market",
+      "Multiple Maps",
+      "Paper-and-Pencil",
+      "Set Collection",
+      "Solo / Solitaire Game",
+      "Variable Set-up"
+    ]
+  },
+  {
+    "group_key": "3-8",
+    "bgg_id": 225694,
+    "name": "Decrypto",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "3-8",
+    "complexity": 1.8253,
+    "bgg_rating": 7.7627,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Deduction",
+      "Party Game",
+      "Spies / Secret Agents",
+      "Word Game"
+    ],
+    "mechanics": [
+      "Communication Limits",
+      "Paper-and-Pencil",
+      "Targeted Clues",
+      "Team-Based Game"
+    ]
+  },
+  {
+    "group_key": "3-8",
+    "bgg_id": 15512,
+    "name": "Diamant",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "3-8",
+    "complexity": 1.1133,
+    "bgg_rating": 6.84943,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Bluffing",
+      "Card Game",
+      "Exploration"
+    ],
+    "mechanics": [
+      "Move Through Deck",
+      "Push Your Luck",
+      "Simultaneous Action Selection"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 231038,
+    "name": "Dreamscape",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "1-4",
+    "complexity": 3.1282,
+    "bgg_rating": 7.24271,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Abstract Strategy",
+      "Fantasy",
+      "Puzzle"
+    ],
+    "mechanics": [
+      "Action Points",
+      "Pattern Building",
+      "Point to Point Movement",
+      "Set Collection",
+      "Turn Order: Stat-Based"
+    ]
+  },
+  {
+    "group_key": "2-6",
+    "bgg_id": 173442,
+    "name": "Empires: Age of Discovery",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "2-6",
+    "complexity": 3.3125,
+    "bgg_rating": 7.81072,
+    "bgg_comment": "",
+    "notes": "Do not remember it.",
+    "categories": [
+      "Civilization",
+      "Exploration",
+      "Renaissance"
+    ],
+    "mechanics": [
+      "Area Majority / Influence",
+      "Set Collection",
+      "Variable Player Powers",
+      "Worker Placement",
+      "Worker Placement, Different Worker Types"
+    ]
+  },
+  {
+    "group_key": "2-6",
+    "bgg_id": 88594,
+    "name": "Eruption",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "2-6",
+    "complexity": 2.0172,
+    "bgg_rating": 6.07574,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": "Abstract Strategy",
+    "mechanics": [
+      "Dice Rolling",
+      "Team-Based Game",
+      "Tile Placement"
+    ]
+  },
+  {
+    "group_key": "2-6",
+    "bgg_id": 155703,
+    "name": "Evolution",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "2-6",
+    "complexity": 2.4305,
+    "bgg_rating": 6.99914,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Animals",
+      "Card Game",
+      "Educational",
+      "Environmental",
+      "Prehistoric",
+      "Print & Play"
+    ],
+    "mechanics": [
+      "Action Points",
+      "Hand Management",
+      "Push Your Luck",
+      "Simulation",
+      "Simultaneous Action Selection",
+      "Take That",
+      "Turn Order: Progressive"
+    ]
+  },
+  {
+    "group_key": "2-5",
+    "bgg_id": 221230,
+    "name": "Farlight",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "2-5",
+    "complexity": 2.4762,
+    "bgg_rating": 6.78716,
+    "bgg_comment": "",
+    "notes": "Do not even remember it.",
+    "categories": [
+      "Bluffing",
+      "Dice",
+      "Science Fiction",
+      "Space Exploration"
+    ],
+    "mechanics": [
+      "Auction / Bidding",
+      "Dice Rolling",
+      "Open Drafting",
+      "Tile Placement",
+      "Worker Placement"
+    ]
+  },
+  {
+    "group_key": "2-5",
+    "bgg_id": 207336,
+    "name": "Honshū",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "2-5",
+    "complexity": 1.9245,
+    "bgg_rating": 6.87946,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Card Game",
+      "City Building",
+      "Territory Building"
+    ],
+    "mechanics": [
+      "Auction / Bidding",
+      "Closed Drafting",
+      "End Game Bonuses",
+      "Hand Management",
+      "Layering",
+      "Melding and Splaying",
+      "Pattern Building",
+      "Selection Order Bid",
+      "Trick-taking",
+      "Variable Set-up"
+    ]
+  },
+  {
+    "group_key": "2-6",
+    "bgg_id": 122515,
+    "name": "Keyflower",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "2-6",
+    "complexity": 3.3308,
+    "bgg_rating": 7.7073,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "City Building",
+      "Economic",
+      "Renaissance",
+      "Territory Building",
+      "Transportation"
+    ],
+    "mechanics": [
+      "Auction / Bidding",
+      "Auction: Fixed Placement",
+      "Auction: Multiple Lot",
+      "Constrained Bidding",
+      "End Game Bonuses",
+      "Modular Board",
+      "Network and Route Building",
+      "Ownership",
+      "Pick-up and Deliver",
+      "Selection Order Bid",
+      "Set Collection",
+      "Tile Placement",
+      "Turn Order: Auction",
+      "Variable Set-up",
+      "Worker Placement",
+      "Worker Placement, Different Worker Types"
+    ]
+  },
+  {
+    "group_key": "1-5",
+    "bgg_id": 140620,
+    "name": "Lewis & Clark: The Expedition",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "1-5",
+    "complexity": 3.3179,
+    "bgg_rating": 7.42869,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Age of Reason",
+      "American West",
+      "Exploration",
+      "Travel"
+    ],
+    "mechanics": [
+      "Action Retrieval",
+      "Deck, Bag, and Pool Building",
+      "Delayed Purchase",
+      "Hand Management",
+      "Multi-Use Cards",
+      "Open Drafting",
+      "Race",
+      "Resource to Move",
+      "Solo / Solitaire Game",
+      "Track Movement",
+      "Worker Placement"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 328479,
+    "name": "Living Forest",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "1-4",
+    "complexity": 2.2151,
+    "bgg_rating": 7.21642,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Animals",
+      "Card Game",
+      "Environmental",
+      "Fantasy",
+      "Mythology",
+      "Territory Building"
+    ],
+    "mechanics": [
+      "Deck, Bag, and Pool Building",
+      "Push Your Luck",
+      "Race",
+      "Simultaneous Action Selection",
+      "Tile Placement"
+    ]
+  },
+  {
+    "group_key": "1-6",
+    "bgg_id": 248861,
+    "name": "Metro X",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "1-6",
+    "complexity": 1.7407,
+    "bgg_rating": 7.09202,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Number",
+      "Puzzle",
+      "Trains"
+    ],
+    "mechanics": [
+      "Bingo",
+      "Network and Route Building",
+      "Paper-and-Pencil",
+      "Simultaneous Action Selection",
+      "Solo / Solitaire Game"
+    ]
+  },
+  {
+    "group_key": "1-5",
+    "bgg_id": 381248,
+    "name": "Nemesis: Retaliation",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "1-5",
+    "complexity": 3.7676,
+    "bgg_rating": 8.63749,
+    "bgg_comment": "April 2025",
+    "notes": "",
+    "categories": [
+      "Exploration",
+      "Fighting",
+      "Horror",
+      "Miniatures",
+      "Science Fiction"
+    ],
+    "mechanics": [
+      "Cooperative Game",
+      "Dice Rolling",
+      "Hidden Roles",
+      "Modular Board",
+      "Player Elimination",
+      "Semi-Cooperative Game",
+      "Solo / Solitaire Game",
+      "Traitor Game",
+      "Variable Player Powers"
+    ]
+  },
+  {
+    "group_key": "1-5",
+    "bgg_id": 234277,
+    "name": "Nusfjord",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "1-5",
+    "complexity": 2.875,
+    "bgg_rating": 7.63361,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Economic",
+      "Nautical"
+    ],
+    "mechanics": [
+      "Open Drafting",
+      "Turn Order: Claim Action",
+      "Worker Placement"
+    ]
+  },
+  {
+    "group_key": "3-6",
+    "bgg_id": 176803,
+    "name": "Overseers",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "3-6",
+    "complexity": 2,
+    "bgg_rating": 6.59439,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Bluffing",
+      "Card Game"
+    ],
+    "mechanics": [
+      "Open Drafting",
+      "Set Collection",
+      "Variable Player Powers",
+      "Voting"
+    ]
+  },
+  {
+    "group_key": "2-6",
+    "bgg_id": 2136,
+    "name": "Pachisi",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "2-6",
+    "complexity": 1.1747,
+    "bgg_rating": 4.53843,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": "Children's Game",
+    "mechanics": [
+      "Dice Rolling",
+      "Race",
+      "Roll / Spin and Move",
+      "Static Capture",
+      "Take That",
+      "Team-Based Game",
+      "Track Movement"
+    ]
+  },
+  {
+    "group_key": "2-5",
+    "bgg_id": 148205,
+    "name": "Penny Press",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "2-5",
+    "complexity": 2.1944,
+    "bgg_rating": 6.4345,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": "Industry / Manufacturing",
+    "mechanics": [
+      "Area Majority / Influence",
+      "Auction / Bidding",
+      "Worker Placement"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 419793,
+    "name": "Pyramido: Forgotten Treasures",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "1-4",
+    "complexity": 1.5,
+    "bgg_rating": 6.50038,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Abstract Strategy",
+      "Adventure",
+      "Puzzle"
+    ],
+    "mechanics": [
+      "Connections",
+      "Layering",
+      "Open Drafting",
+      "Tile Placement"
+    ]
+  },
+  {
+    "group_key": "2-4",
+    "bgg_id": 143519,
+    "name": "Quantum",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "2-4",
+    "complexity": 2.4781,
+    "bgg_rating": 7.2204,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Dice",
+      "Fighting",
+      "Science Fiction",
+      "Space Exploration"
+    ],
+    "mechanics": [
+      "Area Majority / Influence",
+      "Dice Rolling",
+      "Grid Movement",
+      "Modular Board",
+      "Square Grid"
+    ]
+  },
+  {
+    "group_key": "2",
+    "bgg_id": 379706,
+    "name": "Quartermaster General: East Front",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "2",
+    "complexity": 2.5625,
+    "bgg_rating": 7.24351,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Wargame",
+      "World War II"
+    ],
+    "mechanics": [
+      "Area Movement",
+      "Events",
+      "Hand Management",
+      "Interrupts",
+      "Multi-Use Cards"
+    ]
+  },
+  {
+    "group_key": "2-4",
+    "bgg_id": 262712,
+    "name": "Res Arcana",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "2-4",
+    "complexity": 2.6566,
+    "bgg_rating": 7.60498,
+    "bgg_comment": "",
+    "notes": "Did not connect with the theme or mechanisms.",
+    "categories": [
+      "Card Game",
+      "Fantasy"
+    ],
+    "mechanics": [
+      "Hand Management",
+      "Income",
+      "Multi-Use Cards",
+      "Open Drafting",
+      "Race",
+      "Score-and-Reset Game",
+      "Take That",
+      "Turn Order: Pass Order",
+      "Variable Player Powers"
+    ]
+  },
+  {
+    "group_key": "2-5",
+    "bgg_id": 358284,
+    "name": "Rome in a Day",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "2-5",
+    "complexity": 1.7097,
+    "bgg_rating": 6.97832,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Medieval",
+      "Territory Building"
+    ],
+    "mechanics": [
+      "Hexagon Grid",
+      "I Cut, You Choose",
+      "Income",
+      "Simultaneous Action Selection",
+      "Tile Placement"
+    ]
+  },
+  {
+    "group_key": "3-10",
+    "bgg_id": 9220,
+    "name": "Saboteur",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "3-10",
+    "complexity": 1.3156,
+    "bgg_rating": 6.53748,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Bluffing",
+      "Card Game",
+      "Deduction",
+      "Exploration",
+      "Fantasy",
+      "Party Game"
+    ],
+    "mechanics": [
+      "Hand Management",
+      "Hidden Roles",
+      "Hidden Victory Points",
+      "Map Addition",
+      "Network and Route Building",
+      "Score-and-Reset Game",
+      "Take That",
+      "Traitor Game"
+    ]
+  },
+  {
+    "group_key": "2-12",
+    "bgg_id": 2375,
+    "name": "Sequence",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "2-12",
+    "complexity": 1.3062,
+    "bgg_rating": 6.19323,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Abstract Strategy",
+      "Card Game"
+    ],
+    "mechanics": [
+      "Hand Management",
+      "Pattern Building",
+      "Take That",
+      "Team-Based Game"
+    ]
+  },
+  {
+    "group_key": "3-6",
+    "bgg_id": 75358,
+    "name": "SNCF: France & Germany",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "3-6",
+    "complexity": 1.8144,
+    "bgg_rating": 6.6603,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Economic",
+      "Trains"
+    ],
+    "mechanics": [
+      "Chaining",
+      "Connections",
+      "Hexagon Grid",
+      "Hidden Victory Points",
+      "Network and Route Building",
+      "Stock Holding"
+    ]
+  },
+  {
+    "group_key": "2-4",
+    "bgg_id": 121015,
+    "name": "Tea Time",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "2-4",
+    "complexity": 1.2,
+    "bgg_rating": 5.81836,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Card Game",
+      "Novel-based"
+    ],
+    "mechanics": "Set Collection"
+  },
+  {
+    "group_key": "2-5",
+    "bgg_id": 162263,
+    "name": "Temporum",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "2-5",
+    "complexity": 2.1698,
+    "bgg_rating": 6.34682,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Age of Reason",
+      "Ancient",
+      "Card Game",
+      "Medieval",
+      "Science Fiction"
+    ],
+    "mechanics": [
+      "Area Majority / Influence",
+      "Hand Management",
+      "Modular Board",
+      "Point to Point Movement"
+    ]
+  },
+  {
+    "group_key": "2-4",
+    "bgg_id": 105037,
+    "name": "Tournay",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "2-4",
+    "complexity": 2.9,
+    "bgg_rating": 6.93697,
+    "bgg_comment": "",
+    "notes": "Do not remember it.",
+    "categories": [
+      "Card Game",
+      "City Building",
+      "Economic",
+      "Medieval"
+    ],
+    "mechanics": [
+      "End Game Bonuses",
+      "Events",
+      "Hand Management",
+      "Income",
+      "Layering",
+      "Modular Board",
+      "Open Drafting",
+      "Worker Placement",
+      "Worker Placement, Different Worker Types"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 429895,
+    "name": "Vestige",
+    "current_rating": 0.0,
+    "num_plays": 1,
+    "players": "1-4",
+    "complexity": 3,
+    "bgg_rating": 7.73486,
+    "bgg_comment": "",
+    "notes": "Great game, liked it a lot. Still prefer Vindication, but this is faster and easier.",
+    "categories": [
+      "Exploration",
+      "Science Fiction"
+    ],
+    "mechanics": [
+      "Area Majority / Influence",
+      "End Game Bonuses",
+      "Modular Board",
+      "Variable Player Powers"
+    ]
+  },
+  {
+    "group_key": "unknown",
+    "bgg_id": 0,
+    "name": "",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": null,
+    "complexity": null,
+    "bgg_rating": null,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": null,
+    "mechanics": null
+  },
+  {
+    "group_key": "2-5",
+    "bgg_id": 400205,
+    "name": "5 Towers",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "2-5",
+    "complexity": 1.2347,
+    "bgg_rating": 6.68704,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": "Card Game",
+    "mechanics": [
+      "Auction / Bidding",
+      "Auction: Once Around",
+      "Open Drafting",
+      "Set Collection",
+      "Turn Order: Progressive"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 330950,
+    "name": "Age of Galaxy",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 3.096,
+    "bgg_rating": 7.53345,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Civilization",
+      "Economic",
+      "Science Fiction",
+      "Space Exploration"
+    ],
+    "mechanics": [
+      "Action Drafting",
+      "Action Points",
+      "Income",
+      "Solo / Solitaire Game",
+      "Tech Trees / Tech Tracks",
+      "Turn Order: Stat-Based",
+      "Variable Player Powers",
+      "Worker Placement"
+    ]
+  },
+  {
+    "group_key": "2",
+    "bgg_id": 358981,
+    "name": "Air, Land, & Sea: Spies, Lies, & Supplies",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "2",
+    "complexity": 1.7838,
+    "bgg_rating": 7.71809,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Animals",
+      "Card Game",
+      "World War II"
+    ],
+    "mechanics": [
+      "Area Majority / Influence",
+      "Card Play Conflict Resolution",
+      "Hand Management"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 287680,
+    "name": "Ark: Awakening",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 3.8182,
+    "bgg_rating": 6.87429,
+    "bgg_comment": "2021\\03",
+    "notes": "",
+    "categories": [
+      "Exploration",
+      "Science Fiction"
+    ],
+    "mechanics": [
+      "Area Majority / Influence",
+      "Solo / Solitaire Game",
+      "Variable Player Powers",
+      "Worker Placement"
+    ]
+  },
+  {
+    "group_key": "2-4",
+    "bgg_id": 281940,
+    "name": "Ascension of the Galaxy",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "2-4",
+    "complexity": 3,
+    "bgg_rating": 6.8,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Print & Play",
+      "Science Fiction",
+      "Wargame"
+    ],
+    "mechanics": [
+      "Dice Rolling",
+      "Hexagon Grid",
+      "Line of Sight",
+      "Scenario / Mission / Campaign Game",
+      "Secret Unit Deployment",
+      "Simulation",
+      "Solo / Solitaire Game",
+      "Variable Player Powers"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 362598,
+    "name": "Atlas Lost: Rise of the New Sovereigns",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 3.25,
+    "bgg_rating": 7.02005,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Civilization",
+      "Science Fiction"
+    ],
+    "mechanics": [
+      "Area Majority / Influence",
+      "Tech Trees / Tech Tracks"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 429438,
+    "name": "Ayar: Children of the Sun",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 3.2462,
+    "bgg_rating": 7.86377,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Ancient",
+      "Civilization",
+      "Educational"
+    ],
+    "mechanics": [
+      "Area Majority / Influence",
+      "Highest-Lowest Scoring",
+      "Point to Point Movement",
+      "Set Collection",
+      "Solo / Solitaire Game",
+      "Tile Placement",
+      "Track Movement",
+      "Worker Placement"
+    ]
+  },
+  {
+    "group_key": "3-5",
+    "bgg_id": 337765,
+    "name": "Brian Boru: High King of Ireland",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "3-5",
+    "complexity": 2.5633,
+    "bgg_rating": 7.44634,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Card Game",
+      "Medieval",
+      "Territory Building"
+    ],
+    "mechanics": [
+      "Area Majority / Influence",
+      "Closed Drafting",
+      "Hand Management",
+      "King of the Hill",
+      "Multi-Use Cards",
+      "Point to Point Movement",
+      "Trick-taking",
+      "Turn Order: Stat-Based",
+      "Variable Phase Order",
+      "Victory Points as a Resource"
+    ]
+  },
+  {
+    "group_key": "2-4",
+    "bgg_id": 171499,
+    "name": "Cacao",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "2-4",
+    "complexity": 1.8208,
+    "bgg_rating": 7.06934,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Economic",
+      "Farming",
+      "Territory Building"
+    ],
+    "mechanics": [
+      "Area Majority / Influence",
+      "End Game Bonuses",
+      "Hand Management",
+      "Income",
+      "Layering",
+      "Map Addition",
+      "Open Drafting",
+      "Tile Placement"
+    ]
+  },
+  {
+    "group_key": "1-2",
+    "bgg_id": 338957,
+    "name": "Caesar!: Seize Rome in 20 Minutes!",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-2",
+    "complexity": 1.9462,
+    "bgg_rating": 7.48312,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Ancient",
+      "Civil War",
+      "Wargame"
+    ],
+    "mechanics": [
+      "Area Majority / Influence",
+      "Chit-Pull System",
+      "Simulation",
+      "Solo / Solitaire Game"
+    ]
+  },
+  {
+    "group_key": "2-4",
+    "bgg_id": 401216,
+    "name": "Cascadero",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "2-4",
+    "complexity": 2.56,
+    "bgg_rating": 7.26305,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Abstract Strategy",
+      "Renaissance"
+    ],
+    "mechanics": [
+      "Chaining",
+      "Connections",
+      "Hexagon Grid",
+      "Network and Route Building",
+      "Once-Per-Game Abilities",
+      "Track Movement"
+    ]
+  },
+  {
+    "group_key": "1-5",
+    "bgg_id": 333372,
+    "name": "Cellulose: A Plant Cell Biology Game",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-5",
+    "complexity": 2.55,
+    "bgg_rating": 7.24026,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Educational",
+      "Environmental"
+    ],
+    "mechanics": [
+      "Area Majority / Influence",
+      "Set Collection",
+      "Tech Trees / Tech Tracks",
+      "Worker Placement"
+    ]
+  },
+  {
+    "group_key": "2-5",
+    "bgg_id": 329226,
+    "name": "Circadians: Chaos Order",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "2-5",
+    "complexity": 3.8667,
+    "bgg_rating": 7.87337,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Science Fiction",
+      "Wargame"
+    ],
+    "mechanics": [
+      "Action Drafting",
+      "Area Majority / Influence",
+      "Area Movement",
+      "Card Play Conflict Resolution",
+      "Hand Management",
+      "Hexagon Grid",
+      "Income",
+      "Tech Trees / Tech Tracks",
+      "Variable Player Powers"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 214887,
+    "name": "CO₂: Second Chance",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 4.0943,
+    "bgg_rating": 7.46096,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Economic",
+      "Environmental",
+      "Industry / Manufacturing"
+    ],
+    "mechanics": [
+      "Area Majority / Influence",
+      "Cooperative Game",
+      "Market",
+      "Open Drafting",
+      "Semi-Cooperative Game",
+      "Solo / Solitaire Game",
+      "Tile Placement",
+      "Worker Placement"
+    ]
+  },
+  {
+    "group_key": "2-4",
+    "bgg_id": 218200,
+    "name": "Constellations",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "2-4",
+    "complexity": 1.6667,
+    "bgg_rating": 6.83596,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Card Game",
+      "Educational",
+      "Puzzle"
+    ],
+    "mechanics": [
+      "Hand Management",
+      "Modular Board",
+      "Set Collection",
+      "Tile Placement"
+    ]
+  },
+  {
+    "group_key": "2-4",
+    "bgg_id": 249411,
+    "name": "Cuzco",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "2-4",
+    "complexity": 2.6515,
+    "bgg_rating": 7.41242,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": "City Building",
+    "mechanics": [
+      "Action Points",
+      "Area Majority / Influence",
+      "Auction / Bidding",
+      "Hand Management",
+      "Hexagon Grid",
+      "Layering",
+      "Map Addition",
+      "Once-Per-Game Abilities",
+      "Tile Placement",
+      "Zone of Control"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 272655,
+    "name": "Darwinauts",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 2.25,
+    "bgg_rating": 5.93747,
+    "bgg_comment": "2020\\03",
+    "notes": "",
+    "categories": "Science Fiction",
+    "mechanics": [
+      "Set Collection",
+      "Tile Placement",
+      "Worker Placement"
+    ]
+  },
+  {
+    "group_key": "1-5",
+    "bgg_id": 210296,
+    "name": "DinoGenics",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-5",
+    "complexity": 2.9355,
+    "bgg_rating": 7.53624,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Science Fiction",
+      "Territory Building"
+    ],
+    "mechanics": [
+      "Dice Rolling",
+      "Events",
+      "Hand Management",
+      "Set Collection",
+      "Solo / Solitaire Game",
+      "Tile Placement",
+      "Turn Order: Stat-Based",
+      "Worker Placement"
+    ]
+  },
+  {
+    "group_key": "2-4",
+    "bgg_id": 341165,
+    "name": "Dune: A Game of Conquest and Diplomacy",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "2-4",
+    "complexity": 2.6316,
+    "bgg_rating": 6.64682,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Novel-based",
+      "Science Fiction",
+      "Wargame"
+    ],
+    "mechanics": [
+      "Area Majority / Influence",
+      "Force Commitment",
+      "Variable Player Powers"
+    ]
+  },
+  {
+    "group_key": "1-5",
+    "bgg_id": 220133,
+    "name": "Endangered",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-5",
+    "complexity": 2.5231,
+    "bgg_rating": 7.36556,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Animals",
+      "Dice",
+      "Environmental"
+    ],
+    "mechanics": [
+      "Cooperative Game",
+      "Dice Rolling",
+      "Push Your Luck",
+      "Solo / Solitaire Game",
+      "Worker Placement with Dice Workers"
+    ]
+  },
+  {
+    "group_key": "2-5",
+    "bgg_id": 329450,
+    "name": "Equinox",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "2-5",
+    "complexity": 2.0357,
+    "bgg_rating": 6.66146,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": "Fantasy",
+    "mechanics": [
+      "Betting and Bluffing",
+      "Card Play Conflict Resolution",
+      "Hand Management"
+    ]
+  },
+  {
+    "group_key": "1-6",
+    "bgg_id": 281514,
+    "name": "Escape from the Asylum",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-6",
+    "complexity": 2.6429,
+    "bgg_rating": 6.14853,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Deduction",
+      "Horror",
+      "Medical",
+      "Puzzle"
+    ],
+    "mechanics": [
+      "Cooperative Game",
+      "Hidden Roles"
+    ]
+  },
+  {
+    "group_key": "1-5",
+    "bgg_id": 142379,
+    "name": "Escape Plan",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-5",
+    "complexity": 3.688,
+    "bgg_rating": 7.47529,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": "Adventure",
+    "mechanics": [
+      "Area Movement",
+      "Enclosure",
+      "Hexagon Grid",
+      "Modular Board",
+      "Open Drafting",
+      "Race",
+      "Tile Placement",
+      "Variable Player Powers"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 280794,
+    "name": "Etherfields",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 3.5865,
+    "bgg_rating": 7.82096,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Adventure",
+      "Exploration",
+      "Fantasy",
+      "Miniatures"
+    ],
+    "mechanics": [
+      "Cooperative Game",
+      "Deck, Bag, and Pool Building",
+      "Dice Rolling",
+      "Grid Movement",
+      "Modular Board",
+      "Role Playing",
+      "Scenario / Mission / Campaign Game",
+      "Solo / Solitaire Game",
+      "Storytelling",
+      "Variable Player Powers"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 382843,
+    "name": "Evacuation",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 4,
+    "bgg_rating": 7.46823,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Industry / Manufacturing",
+      "Science Fiction",
+      "Territory Building"
+    ],
+    "mechanics": [
+      "Hand Management",
+      "Highest-Lowest Scoring",
+      "Income",
+      "Pick-up and Deliver",
+      "Race",
+      "Solo / Solitaire Game"
+    ]
+  },
+  {
+    "group_key": "1-6",
+    "bgg_id": 468800,
+    "name": "Excursions",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-6",
+    "complexity": 3.25,
+    "bgg_rating": 7.66838,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Aviation / Flight",
+      "Economic",
+      "Industry / Manufacturing",
+      "Science Fiction",
+      "Space Exploration"
+    ],
+    "mechanics": [
+      "End Game Bonuses",
+      "Follow",
+      "Hand Management",
+      "Income",
+      "Market",
+      "Multi-Use Cards",
+      "Race",
+      "Solo / Solitaire Game",
+      "Variable Set-up"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 386368,
+    "name": "Ezra and Nehemiah",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 3.8489,
+    "bgg_rating": 8.12219,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Ancient",
+      "City Building",
+      "Religious"
+    ],
+    "mechanics": [
+      "Chaining",
+      "Hand Management",
+      "Multi-Use Cards",
+      "Solo / Solitaire Game",
+      "Tech Trees / Tech Tracks",
+      "Track Movement",
+      "Variable Set-up"
+    ]
+  },
+  {
+    "group_key": "1-5",
+    "bgg_id": 216600,
+    "name": "Fantastic Factories",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-5",
+    "complexity": 2.2286,
+    "bgg_rating": 7.39934,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Card Game",
+      "Dice",
+      "Industry / Manufacturing"
+    ],
+    "mechanics": [
+      "Contracts",
+      "Dice Rolling",
+      "End Game Bonuses",
+      "Hand Management",
+      "Multi-Use Cards",
+      "Open Drafting",
+      "Push Your Luck",
+      "Race",
+      "Re-rolling and Locking",
+      "Set Collection",
+      "Simultaneous Action Selection",
+      "Solo / Solitaire Game",
+      "Tags",
+      "Turn Order: Progressive",
+      "Worker Placement with Dice Workers"
+    ]
+  },
+  {
+    "group_key": "2-6",
+    "bgg_id": 183896,
+    "name": "Firefly Fluxx",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "2-6",
+    "complexity": 1.3333,
+    "bgg_rating": 6.65197,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": "Card Game",
+    "mechanics": [
+      "Hand Management",
+      "Set Collection"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 192455,
+    "name": "First Martians: Adventures on the Red Planet",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 4.1587,
+    "bgg_rating": 6.34383,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Adventure",
+      "Exploration",
+      "Science Fiction",
+      "Space Exploration"
+    ],
+    "mechanics": [
+      "Cooperative Game",
+      "Dice Rolling",
+      "Legacy Game",
+      "Modular Board",
+      "Scenario / Mission / Campaign Game",
+      "Solo / Solitaire Game",
+      "Storytelling",
+      "Variable Player Powers",
+      "Worker Placement"
+    ]
+  },
+  {
+    "group_key": "2-5",
+    "bgg_id": 280032,
+    "name": "Fossilis",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "2-5",
+    "complexity": 2.2982,
+    "bgg_rating": 6.95263,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Action / Dexterity",
+      "Animals",
+      "Children's Game",
+      "Exploration",
+      "Prehistoric"
+    ],
+    "mechanics": [
+      "Action Points",
+      "Contracts",
+      "End Game Bonuses",
+      "Events",
+      "Grid Movement",
+      "Map Deformation",
+      "Modular Board",
+      "Open Drafting",
+      "Set Collection",
+      "Slide / Push",
+      "Square Grid",
+      "Static Capture",
+      "Tags",
+      "Take That",
+      "Three Dimensional Movement",
+      "Tile Placement",
+      "Variable Set-up"
+    ]
+  },
+  {
+    "group_key": "2-4",
+    "bgg_id": 299106,
+    "name": "Fractal",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "2-4",
+    "complexity": 3.569,
+    "bgg_rating": 7.4977,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Adventure",
+      "Civilization",
+      "Political",
+      "Science Fiction",
+      "Space Exploration",
+      "Wargame"
+    ],
+    "mechanics": [
+      "Action Points",
+      "Area Movement",
+      "Campaign / Battle Card Driven",
+      "Legacy Game",
+      "Modular Board",
+      "Variable Player Powers",
+      "Variable Set-up"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 302892,
+    "name": "Frozen Frontier",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 3.5333,
+    "bgg_rating": 7.62845,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "City Building",
+      "Economic",
+      "Industry / Manufacturing",
+      "Science Fiction",
+      "Space Exploration"
+    ],
+    "mechanics": [
+      "Area Majority / Influence",
+      "End Game Bonuses",
+      "Hand Management",
+      "Income",
+      "Modular Board",
+      "Open Drafting",
+      "Solo / Solitaire Game",
+      "Variable Set-up",
+      "Worker Placement"
+    ]
+  },
+  {
+    "group_key": "1-6",
+    "bgg_id": 281676,
+    "name": "Galactic Era",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-6",
+    "complexity": 3.7857,
+    "bgg_rating": 7.1138,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Science Fiction",
+      "Space Exploration",
+      "Wargame"
+    ],
+    "mechanics": [
+      "End Game Bonuses",
+      "Grid Movement",
+      "Modular Board",
+      "Rock-Paper-Scissors",
+      "Secret Unit Deployment",
+      "Simultaneous Action Selection",
+      "Solo / Solitaire Game",
+      "Team-Based Game",
+      "Tech Trees / Tech Tracks",
+      "Trading",
+      "Turn Order: Claim Action",
+      "Variable Player Powers",
+      "Victory Points as a Resource"
+    ]
+  },
+  {
+    "group_key": "2-4",
+    "bgg_id": 352823,
+    "name": "Galileo Project",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "2-4",
+    "complexity": 2.75,
+    "bgg_rating": 7.29782,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Science Fiction",
+      "Space Exploration"
+    ],
+    "mechanics": [
+      "Open Drafting",
+      "Set Collection"
+    ]
+  },
+  {
+    "group_key": "1",
+    "bgg_id": 336131,
+    "name": "Halls of Hegra",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1",
+    "complexity": 3.4217,
+    "bgg_rating": 8.06561,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Economic",
+      "Wargame",
+      "World War II"
+    ],
+    "mechanics": [
+      "Action / Event",
+      "Deck, Bag, and Pool Building",
+      "Dice Rolling",
+      "Pick-up and Deliver",
+      "Point to Point Movement",
+      "Push Your Luck",
+      "Solo / Solitaire Game",
+      "Variable Set-up",
+      "Worker Placement",
+      "Worker Placement, Different Worker Types"
+    ]
+  },
+  {
+    "group_key": "3-5",
+    "bgg_id": 228889,
+    "name": "Helios Expanse",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "3-5",
+    "complexity": 2,
+    "bgg_rating": 6.68308,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Card Game",
+      "Civilization",
+      "Fighting",
+      "Science Fiction",
+      "Space Exploration",
+      "Territory Building"
+    ],
+    "mechanics": [
+      "Action Queue",
+      "Area Majority / Influence",
+      "Area Movement",
+      "Hexagon Grid"
+    ]
+  },
+  {
+    "group_key": "1-5",
+    "bgg_id": 281655,
+    "name": "High Frontier 4 All",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-5",
+    "complexity": 4.8164,
+    "bgg_rating": 8.33606,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Civilization",
+      "Economic",
+      "Exploration",
+      "Industry / Manufacturing",
+      "Science Fiction",
+      "Space Exploration"
+    ],
+    "mechanics": [
+      "Auction / Bidding",
+      "Deck, Bag, and Pool Building",
+      "Hand Management",
+      "Negotiation",
+      "Network and Route Building",
+      "Pick-up and Deliver",
+      "Point to Point Movement",
+      "Resource to Move",
+      "Simulation",
+      "Variable Player Powers"
+    ]
+  },
+  {
+    "group_key": "2-4",
+    "bgg_id": 379633,
+    "name": "Humanity",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "2-4",
+    "complexity": 2.6,
+    "bgg_rating": 6.62601,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "City Building",
+      "Space Exploration"
+    ],
+    "mechanics": [
+      "Hidden Victory Points",
+      "Order Counters",
+      "Tech Trees / Tech Tracks",
+      "Tile Placement",
+      "Worker Placement",
+      "Worker Placement with Dice Workers"
+    ]
+  },
+  {
+    "group_key": "2-5",
+    "bgg_id": 216070,
+    "name": "Hunt for the Ring",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "2-5",
+    "complexity": 3.1765,
+    "bgg_rating": 7.07716,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Deduction",
+      "Dice",
+      "Fantasy",
+      "Fighting",
+      "Novel-based"
+    ],
+    "mechanics": [
+      "Dice Rolling",
+      "Hidden Movement",
+      "Point to Point Movement",
+      "Secret Unit Deployment",
+      "Team-Based Game",
+      "Variable Player Powers"
+    ]
+  },
+  {
+    "group_key": "1-2",
+    "bgg_id": 410292,
+    "name": "Hunted: Kobayashi Tower (2nd Edition)",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-2",
+    "complexity": 2,
+    "bgg_rating": 7.09922,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Card Game",
+      "Dice"
+    ],
+    "mechanics": [
+      "Dice Rolling",
+      "Push Your Luck",
+      "Solo / Solitaire Game"
+    ]
+  },
+  {
+    "group_key": "1-2",
+    "bgg_id": 420240,
+    "name": "Hunted: Mining Colony 415 (2nd Edition)",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-2",
+    "complexity": 1.3333,
+    "bgg_rating": 6.83632,
+    "bgg_comment": "⏩",
+    "notes": "",
+    "categories": [
+      "Action / Dexterity",
+      "Card Game",
+      "Science Fiction"
+    ],
+    "mechanics": [
+      "Flicking",
+      "Push Your Luck"
+    ]
+  },
+  {
+    "group_key": "2-6",
+    "bgg_id": 28,
+    "name": "Illuminati",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "2-6",
+    "complexity": 2.6538,
+    "bgg_rating": 6.46471,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Card Game",
+      "Humor",
+      "Negotiation",
+      "Political",
+      "Science Fiction"
+    ],
+    "mechanics": [
+      "Dice Rolling",
+      "Network and Route Building",
+      "Open Drafting",
+      "Tile Placement",
+      "Variable Player Powers"
+    ]
+  },
+  {
+    "group_key": "1",
+    "bgg_id": 148427,
+    "name": "K-Day: Kaiju War!",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1",
+    "complexity": 1,
+    "bgg_rating": 6.39048,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Dice",
+      "Print & Play",
+      "Science Fiction"
+    ],
+    "mechanics": [
+      "Action Points",
+      "Dice Rolling"
+    ]
+  },
+  {
+    "group_key": "1-2",
+    "bgg_id": 361333,
+    "name": "Lawyer Up: Season 2",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-2",
+    "complexity": null,
+    "bgg_rating": 7.37387,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": "Card Game",
+    "mechanics": [
+      "Area Majority / Influence",
+      "Open Drafting",
+      "Pattern Building",
+      "Set Collection",
+      "Solo / Solitaire Game"
+    ]
+  },
+  {
+    "group_key": "1",
+    "bgg_id": 354934,
+    "name": "Legacy of Yu",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1",
+    "complexity": 2.8785,
+    "bgg_rating": 8.07028,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Ancient",
+      "City Building"
+    ],
+    "mechanics": [
+      "Chaining",
+      "Hand Management",
+      "Multi-Use Cards",
+      "Scenario / Mission / Campaign Game",
+      "Solo / Solitaire Game",
+      "Sudden Death Ending",
+      "Worker Placement"
+    ]
+  },
+  {
+    "group_key": "2-5",
+    "bgg_id": 200171,
+    "name": "Legendary: Big Trouble in Little China",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "2-5",
+    "complexity": 1.9,
+    "bgg_rating": 7.04904,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Card Game",
+      "Movies / TV / Radio theme"
+    ],
+    "mechanics": [
+      "Cooperative Game",
+      "Deck, Bag, and Pool Building",
+      "Open Drafting"
+    ]
+  },
+  {
+    "group_key": "2",
+    "bgg_id": 322050,
+    "name": "Lost Empires: War for the New Sun",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "2",
+    "complexity": 2.6667,
+    "bgg_rating": 7.24681,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Card Game",
+      "Science Fiction",
+      "Space Exploration"
+    ],
+    "mechanics": "Deck Construction"
+  },
+  {
+    "group_key": "2-6",
+    "bgg_id": 42929,
+    "name": "Martian Rails",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "2-6",
+    "complexity": 3.2,
+    "bgg_rating": 7.17183,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Economic",
+      "Science Fiction",
+      "Trains",
+      "Transportation"
+    ],
+    "mechanics": [
+      "Commodity Speculation",
+      "Crayon Rail System",
+      "Hexagon Grid",
+      "Line Drawing",
+      "Network and Route Building",
+      "Pick-up and Deliver"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 131646,
+    "name": "Merchant of Venus (Second Edition)",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 3.0082,
+    "bgg_rating": 7.11925,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Economic",
+      "Exploration",
+      "Science Fiction",
+      "Space Exploration",
+      "Transportation"
+    ],
+    "mechanics": [
+      "Commodity Speculation",
+      "Dice Rolling",
+      "Pick-up and Deliver",
+      "Point to Point Movement",
+      "Roll / Spin and Move",
+      "Variable Set-up"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 306040,
+    "name": "Merv: The Heart of the Silk Road",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 3.436,
+    "bgg_rating": 7.46293,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Arabian",
+      "City Building",
+      "Economic",
+      "Medieval"
+    ],
+    "mechanics": [
+      "Auction: Turn Order Until Pass",
+      "Contracts",
+      "Modular Board",
+      "Ownership",
+      "Rondel",
+      "Set Collection",
+      "Solo / Solitaire Game",
+      "Square Grid",
+      "Track Movement",
+      "Turn Order: Auction",
+      "Variable Set-up"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 302510,
+    "name": "Mining Colony",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 1.8636,
+    "bgg_rating": 6.82932,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Space Exploration",
+      "Territory Building"
+    ],
+    "mechanics": [
+      "Auction / Bidding",
+      "Tile Placement"
+    ]
+  },
+  {
+    "group_key": "2-4",
+    "bgg_id": 299249,
+    "name": "Mint Control",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "2-4",
+    "complexity": 2.1667,
+    "bgg_rating": 5.43977,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Card Game",
+      "Humor",
+      "Print & Play"
+    ],
+    "mechanics": [
+      "Action Drafting",
+      "Area Majority / Influence",
+      "Follow"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 282765,
+    "name": "Mint Cooperative",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 1.95,
+    "bgg_rating": 6.00603,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Card Game",
+      "Dice",
+      "Humor"
+    ],
+    "mechanics": [
+      "Area Movement",
+      "Cooperative Game",
+      "Dice Rolling",
+      "Events",
+      "Variable Player Powers"
+    ]
+  },
+  {
+    "group_key": "2",
+    "bgg_id": 55427,
+    "name": "Mr. Jack in New York",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "2",
+    "complexity": 2.5241,
+    "bgg_rating": 7.17455,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Deduction",
+      "Murder / Mystery"
+    ],
+    "mechanics": [
+      "Deduction",
+      "Grid Movement",
+      "Hexagon Grid",
+      "Variable Player Powers"
+    ]
+  },
+  {
+    "group_key": "2",
+    "bgg_id": 72287,
+    "name": "Mr. Jack Pocket",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "2",
+    "complexity": 1.8277,
+    "bgg_rating": 6.82371,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Bluffing",
+      "Deduction",
+      "Murder / Mystery",
+      "Post-Napoleonic"
+    ],
+    "mechanics": [
+      "Hidden Movement",
+      "Map Deformation",
+      "Modular Board"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 396790,
+    "name": "Nucleum",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 4.1948,
+    "bgg_rating": 8.10724,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Economic",
+      "Industry / Manufacturing",
+      "Science Fiction"
+    ],
+    "mechanics": [
+      "Action Retrieval",
+      "Contracts",
+      "End Game Bonuses",
+      "Hand Management",
+      "Income",
+      "Market",
+      "Network and Route Building",
+      "Solo / Solitaire Game",
+      "Tech Trees / Tech Tracks",
+      "Variable Player Powers"
+    ]
+  },
+  {
+    "group_key": "1",
+    "bgg_id": 422375,
+    "name": "Okinawa: The Last Battle of World War II",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1",
+    "complexity": 2.2222,
+    "bgg_rating": 7.6199,
+    "bgg_comment": "⏩",
+    "notes": "",
+    "categories": [
+      "Card Game",
+      "Dice",
+      "Wargame",
+      "World War II"
+    ],
+    "mechanics": [
+      "Dice Rolling",
+      "Rondel",
+      "Solo / Solitaire Game"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 322588,
+    "name": "Origins: First Builders",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 3.3333,
+    "bgg_rating": 7.00785,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "City Building",
+      "Dice",
+      "Mythology"
+    ],
+    "mechanics": [
+      "Open Drafting",
+      "Tile Placement",
+      "Turn Order: Stat-Based",
+      "Variable Set-up",
+      "Worker Placement with Dice Workers"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 429405,
+    "name": "Orloj: The Prague Astronomical Clock",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 3.6207,
+    "bgg_rating": 7.93793,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Medieval",
+      "Renaissance"
+    ],
+    "mechanics": [
+      "Action Retrieval",
+      "End Game Bonuses",
+      "Rondel",
+      "Set Collection",
+      "Tech Trees / Tech Tracks",
+      "Variable Set-up",
+      "Worker Placement"
+    ]
+  },
+  {
+    "group_key": "2-4",
+    "bgg_id": 191051,
+    "name": "Outlive",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "2-4",
+    "complexity": 3.0343,
+    "bgg_rating": 7.25616,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": "Science Fiction",
+    "mechanics": [
+      "Area Movement",
+      "Events",
+      "Set Collection",
+      "Take That",
+      "Variable Set-up",
+      "Worker Placement",
+      "Worker Placement, Different Worker Types"
+    ]
+  },
+  {
+    "group_key": "1-2",
+    "bgg_id": 438930,
+    "name": "Paranormal",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1",
+    "complexity": 2.5,
+    "bgg_rating": 7.24009,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Dice",
+      "Horror",
+      "Movies / TV / Radio theme"
+    ],
+    "mechanics": [
+      "Action Points",
+      "Dice Rolling"
+    ]
+  },
+  {
+    "group_key": "1-6",
+    "bgg_id": 256999,
+    "name": "Project: ELITE",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-6",
+    "complexity": 2.4638,
+    "bgg_rating": 7.92353,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Fighting",
+      "Miniatures",
+      "Real-time",
+      "Science Fiction"
+    ],
+    "mechanics": [
+      "Cooperative Game",
+      "Dice Rolling",
+      "Elapsed Real Time Ending",
+      "Grid Movement",
+      "Line of Sight",
+      "Real-Time",
+      "Scenario / Mission / Campaign Game",
+      "Variable Player Powers"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 287589,
+    "name": "Red Outpost",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 2.5253,
+    "bgg_rating": 6.86711,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Farming",
+      "Industry / Manufacturing",
+      "Science Fiction"
+    ],
+    "mechanics": [
+      "Area Majority / Influence",
+      "Worker Placement"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 334931,
+    "name": "Robinson Crusoe: Adventures on the Cursed Island – Collector's Edition (Gamefound Edition)",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 3.7273,
+    "bgg_rating": 7.43683,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Adventure",
+      "Exploration",
+      "Fighting",
+      "Novel-based"
+    ],
+    "mechanics": [
+      "Action Queue",
+      "Cooperative Game",
+      "Dice Rolling",
+      "Hexagon Grid",
+      "Narrative Choice / Paragraph",
+      "Solo / Solitaire Game",
+      "Tile Placement",
+      "Variable Player Powers",
+      "Worker Placement"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 408180,
+    "name": "Shackleton Base: A Journey to the Moon",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 3.943,
+    "bgg_rating": 8.00811,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Science Fiction",
+      "Space Exploration"
+    ],
+    "mechanics": [
+      "Area Majority / Influence",
+      "Contracts",
+      "Income",
+      "Solo / Solitaire Game",
+      "Variable Player Powers",
+      "Variable Set-up",
+      "Worker Placement, Different Worker Types"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 359438,
+    "name": "Skymines",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 3.8864,
+    "bgg_rating": 7.90522,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Economic",
+      "Science Fiction"
+    ],
+    "mechanics": [
+      "Action Queue",
+      "Area Majority / Influence",
+      "Deck, Bag, and Pool Building",
+      "Hand Management",
+      "Investment",
+      "Open Drafting",
+      "Resource to Move",
+      "Roles with Asymmetric Information",
+      "Scenario / Mission / Campaign Game",
+      "Simultaneous Action Selection",
+      "Solo / Solitaire Game",
+      "Stock Holding",
+      "Turn Order: Claim Action",
+      "Variable Player Powers",
+      "Victory Points as a Resource",
+      "Worker Placement"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 361284,
+    "name": "Sleeping Gods: Distant Skies (Gamefound Edition)",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 2.3333,
+    "bgg_rating": 8.35431,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Adventure",
+      "Exploration",
+      "Fantasy",
+      "Mythology"
+    ],
+    "mechanics": [
+      "Action Points",
+      "Deck, Bag, and Pool Building",
+      "Narrative Choice / Paragraph",
+      "Push Your Luck",
+      "Solo / Solitaire Game"
+    ]
+  },
+  {
+    "group_key": "1-2",
+    "bgg_id": 362205,
+    "name": "Sleeping Gods: Primeval Peril",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 2.697,
+    "bgg_rating": 7.43978,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Adventure",
+      "Exploration"
+    ],
+    "mechanics": [
+      "Cooperative Game",
+      "Hand Management",
+      "Scenario / Mission / Campaign Game",
+      "Solo / Solitaire Game",
+      "Storytelling"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 329228,
+    "name": "Solar Sphere",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 2.7273,
+    "bgg_rating": 7.05886,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Dice",
+      "Economic",
+      "Science Fiction",
+      "Territory Building"
+    ],
+    "mechanics": [
+      "Area Majority / Influence",
+      "Dice Rolling",
+      "Hidden Victory Points",
+      "Set Collection",
+      "Solo / Solitaire Game",
+      "Worker Placement with Dice Workers"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 249689,
+    "name": "Sovereign Skies",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 2.2069,
+    "bgg_rating": 7.00569,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Political",
+      "Science Fiction",
+      "Space Exploration",
+      "Territory Building"
+    ],
+    "mechanics": [
+      "Action Queue",
+      "Area Majority / Influence",
+      "Hand Management",
+      "Modular Board",
+      "Multi-Use Cards",
+      "Rondel",
+      "Set Collection"
+    ]
+  },
+  {
+    "group_key": "1-6",
+    "bgg_id": 124827,
+    "name": "Space Cadets: Away Missions",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-6",
+    "complexity": 2.6222,
+    "bgg_rating": 7.3081,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Adventure",
+      "Fighting",
+      "Miniatures",
+      "Science Fiction",
+      "Space Exploration",
+      "Wargame"
+    ],
+    "mechanics": [
+      "Action Points",
+      "Cooperative Game",
+      "Dice Rolling",
+      "Line of Sight",
+      "Modular Board",
+      "Variable Player Powers"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 84419,
+    "name": "Space Empires 4X",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 3.3676,
+    "bgg_rating": 7.72603,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Bluffing",
+      "Civilization",
+      "Exploration",
+      "Science Fiction",
+      "Space Exploration",
+      "Wargame"
+    ],
+    "mechanics": [
+      "Auction / Bidding",
+      "Dice Rolling",
+      "Grid Movement",
+      "Hexagon Grid",
+      "Income",
+      "Movement Points",
+      "Paper-and-Pencil",
+      "Secret Unit Deployment",
+      "Simulation",
+      "Solo / Solitaire Game",
+      "Tech Trees / Tech Tracks",
+      "Variable Set-up"
+    ]
+  },
+  {
+    "group_key": "2",
+    "bgg_id": 165838,
+    "name": "Space Hulk (Fourth Edition)",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "2",
+    "complexity": 2.7113,
+    "bgg_rating": 7.93356,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Fighting",
+      "Miniatures",
+      "Science Fiction"
+    ],
+    "mechanics": [
+      "Action Points",
+      "Dice Rolling",
+      "Grid Movement",
+      "Modular Board",
+      "Scenario / Mission / Campaign Game",
+      "Stat Check Resolution"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 214029,
+    "name": "SpaceCorp: 2025-2300AD",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 2.977,
+    "bgg_rating": 7.65562,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Economic",
+      "Exploration",
+      "Science Fiction",
+      "Space Exploration"
+    ],
+    "mechanics": [
+      "Contracts",
+      "Hand Management",
+      "Point to Point Movement",
+      "Solo / Solitaire Game"
+    ]
+  },
+  {
+    "group_key": "1-2",
+    "bgg_id": 422541,
+    "name": "Star Trek: Captain's Chair",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-2",
+    "complexity": 4.049,
+    "bgg_rating": 8.67438,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Card Game",
+      "Movies / TV / Radio theme",
+      "Science Fiction",
+      "Space Exploration"
+    ],
+    "mechanics": [
+      "Area Majority / Influence",
+      "Deck, Bag, and Pool Building",
+      "Hand Management",
+      "Market",
+      "Move Through Deck",
+      "Solo / Solitaire Game",
+      "Variable Player Powers"
+    ]
+  },
+  {
+    "group_key": "1",
+    "bgg_id": 191387,
+    "name": "Star Trek: The Dice Game",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1",
+    "complexity": 1.6,
+    "bgg_rating": 7.52727,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Dice",
+      "Movies / TV / Radio theme",
+      "Print & Play",
+      "Science Fiction"
+    ],
+    "mechanics": [
+      "Contracts",
+      "Dice Rolling",
+      "Events",
+      "Scenario / Mission / Campaign Game",
+      "Solo / Solitaire Game",
+      "Worker Placement",
+      "Worker Placement with Dice Workers",
+      "Worker Placement, Different Worker Types"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 273910,
+    "name": "Stars of Akarios",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 2.9286,
+    "bgg_rating": 7.97974,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Adventure",
+      "Miniatures",
+      "Science Fiction",
+      "Space Exploration"
+    ],
+    "mechanics": [
+      "Cooperative Game",
+      "Dice Rolling",
+      "Grid Movement",
+      "Hexagon Grid",
+      "Map Addition",
+      "Modular Board",
+      "Push Your Luck",
+      "Role Playing",
+      "Roles with Asymmetric Information",
+      "Scenario / Mission / Campaign Game",
+      "Solo / Solitaire Game",
+      "Storytelling",
+      "Team-Based Game",
+      "Variable Player Powers"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 334827,
+    "name": "Starship Interstellar",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 3.8519,
+    "bgg_rating": 7.59155,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": "Space Exploration",
+    "mechanics": [
+      "Action / Event",
+      "Point to Point Movement",
+      "Resource to Move"
+    ]
+  },
+  {
+    "group_key": "1-7",
+    "bgg_id": 217990,
+    "name": "Stellar Horizons",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-7",
+    "complexity": 3.9,
+    "bgg_rating": 7.95996,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Civilization",
+      "Economic",
+      "Exploration",
+      "Industry / Manufacturing",
+      "Science Fiction",
+      "Space Exploration",
+      "Wargame"
+    ],
+    "mechanics": [
+      "Critical Hits and Failures",
+      "Dice Rolling",
+      "Income",
+      "Investment",
+      "Simulation"
+    ]
+  },
+  {
+    "group_key": "2-4",
+    "bgg_id": 281647,
+    "name": "Stellaris: Infinite Legacy",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "2-4",
+    "complexity": 3.8261,
+    "bgg_rating": 4.45668,
+    "bgg_comment": "Backed in 2021! ⚠️ Who the F knows!",
+    "notes": "",
+    "categories": [
+      "Adventure",
+      "Civilization",
+      "Exploration",
+      "Science Fiction",
+      "Space Exploration",
+      "Territory Building",
+      "Video Game Theme"
+    ],
+    "mechanics": [
+      "Area Majority / Influence",
+      "Area Movement",
+      "Modular Board",
+      "Simultaneous Action Selection",
+      "Trading",
+      "Variable Phase Order",
+      "Variable Player Powers"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 316786,
+    "name": "Tabannusi: Builders of Ur",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 3.927,
+    "bgg_rating": 7.23832,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Ancient",
+      "City Building"
+    ],
+    "mechanics": [
+      "Action Queue",
+      "Area Majority / Influence",
+      "Contracts",
+      "Dice Rolling",
+      "End Game Bonuses",
+      "Open Drafting",
+      "Ownership",
+      "Tile Placement"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 360366,
+    "name": "Tainted Grail: Kings of Ruin",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 3.3091,
+    "bgg_rating": 8.60915,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Adventure",
+      "Exploration",
+      "Fantasy",
+      "Miniatures",
+      "Mythology"
+    ],
+    "mechanics": [
+      "Area Movement",
+      "Cooperative Game",
+      "Deck Construction",
+      "Dice Rolling",
+      "Events",
+      "Hand Management",
+      "Modular Board",
+      "Narrative Choice / Paragraph",
+      "Role Playing",
+      "Scenario / Mission / Campaign Game",
+      "Solo / Solitaire Game",
+      "Storytelling"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 264220,
+    "name": "Tainted Grail: The Fall of Avalon",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 3.3701,
+    "bgg_rating": 8.01985,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Adventure",
+      "Exploration",
+      "Fantasy",
+      "Fighting",
+      "Mature / Adult",
+      "Medieval",
+      "Mythology",
+      "Travel"
+    ],
+    "mechanics": [
+      "Area Movement",
+      "Campaign / Battle Card Driven",
+      "Cooperative Game",
+      "Deck, Bag, and Pool Building",
+      "Dice Rolling",
+      "Hand Management",
+      "Map Addition",
+      "Modular Board",
+      "Narrative Choice / Paragraph",
+      "Role Playing",
+      "Scenario / Mission / Campaign Game",
+      "Solo / Solitaire Game",
+      "Storytelling",
+      "Variable Player Powers"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 283317,
+    "name": "The 7th Continent: Classic Edition",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 3.1846,
+    "bgg_rating": 7.43703,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Adventure",
+      "Card Game",
+      "Exploration",
+      "Science Fiction"
+    ],
+    "mechanics": [
+      "Cooperative Game",
+      "Grid Movement",
+      "Hand Management",
+      "Modular Board",
+      "Scenario / Mission / Campaign Game",
+      "Storytelling",
+      "Variable Player Powers"
+    ]
+  },
+  {
+    "group_key": "2",
+    "bgg_id": 135219,
+    "name": "The Battle of Five Armies",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "2",
+    "complexity": 3.6037,
+    "bgg_rating": 7.82418,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Adventure",
+      "Fantasy",
+      "Fighting",
+      "Novel-based",
+      "Wargame"
+    ],
+    "mechanics": [
+      "Area Majority / Influence",
+      "Area Movement",
+      "Dice Rolling",
+      "Hand Management"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 267244,
+    "name": "The Defence of Procyon III",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 4.0513,
+    "bgg_rating": 7.85192,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Miniatures",
+      "Science Fiction",
+      "Wargame"
+    ],
+    "mechanics": [
+      "Grid Movement",
+      "Hand Management",
+      "Point to Point Movement",
+      "Simulation",
+      "Team-Based Game",
+      "Variable Player Powers"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 368432,
+    "name": "The Fox Experiment",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 2.5865,
+    "bgg_rating": 7.30756,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Animals",
+      "Dice"
+    ],
+    "mechanics": [
+      "Dice Rolling",
+      "End Game Bonuses",
+      "Open Drafting",
+      "Paper-and-Pencil",
+      "Solo / Solitaire Game",
+      "Turn Order: Claim Action"
+    ]
+  },
+  {
+    "group_key": "3-6",
+    "bgg_id": 256704,
+    "name": "The Stuff of Legend",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "3-6",
+    "complexity": 3,
+    "bgg_rating": 6.95059,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Adventure",
+      "Comic Book / Strip",
+      "Deduction",
+      "Exploration",
+      "Fantasy",
+      "Miniatures",
+      "Novel-based"
+    ],
+    "mechanics": [
+      "Area Movement",
+      "Cooperative Game",
+      "Hand Management",
+      "Traitor Game",
+      "Variable Player Powers",
+      "Voting"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 371942,
+    "name": "The White Castle",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 3.0742,
+    "bgg_rating": 7.97441,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Dice",
+      "Economic",
+      "Medieval"
+    ],
+    "mechanics": [
+      "Action Drafting",
+      "Area Movement",
+      "Dice Rolling",
+      "End Game Bonuses",
+      "Income",
+      "Melding and Splaying",
+      "Multi-Use Cards",
+      "Open Drafting",
+      "Race",
+      "Resource Queue",
+      "Solo / Solitaire Game",
+      "Tech Trees / Tech Tracks",
+      "Turn Order: Stat-Based",
+      "Variable Set-up",
+      "Worker Placement",
+      "Worker Placement with Dice Workers"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 415200,
+    "name": "Theocratia",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 3.6667,
+    "bgg_rating": 5.70196,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": "Civilization",
+    "mechanics": [
+      "Action Drafting",
+      "Dice Rolling",
+      "Grid Movement",
+      "Hexagon Grid",
+      "Solo / Solitaire Game"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 331787,
+    "name": "Tiny Epic Dungeons",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 3.1126,
+    "bgg_rating": 7.43287,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Adventure",
+      "Dice",
+      "Exploration",
+      "Fantasy",
+      "Fighting"
+    ],
+    "mechanics": [
+      "Cooperative Game",
+      "Dice Rolling",
+      "Finale Ending",
+      "Modular Board",
+      "Solo / Solitaire Game",
+      "Tile Placement",
+      "Variable Player Powers",
+      "Variable Set-up"
+    ]
+  },
+  {
+    "group_key": "2-5",
+    "bgg_id": 148951,
+    "name": "Tiny Epic Kingdoms",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "2-5",
+    "complexity": 2.1061,
+    "bgg_rating": 6.53424,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Bluffing",
+      "Civilization",
+      "Fantasy",
+      "Fighting",
+      "Medieval",
+      "Print & Play"
+    ],
+    "mechanics": [
+      "Action Drafting",
+      "Area Majority / Influence",
+      "Area Movement",
+      "Auction / Bidding",
+      "End Game Bonuses",
+      "Follow",
+      "Prisoner's Dilemma",
+      "Take That",
+      "Variable Phase Order",
+      "Variable Player Powers",
+      "Worker Placement"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 360896,
+    "name": "Tiny Epic Vikings",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 2.7692,
+    "bgg_rating": 7.2528,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Fantasy",
+      "Fighting",
+      "Mythology"
+    ],
+    "mechanics": [
+      "Area Majority / Influence",
+      "Closed Drafting",
+      "Hand Management",
+      "King of the Hill",
+      "Open Drafting",
+      "Solo / Solitaire Game"
+    ]
+  },
+  {
+    "group_key": "1-5",
+    "bgg_id": 343433,
+    "name": "Tír na nÓg",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-5",
+    "complexity": 2.1429,
+    "bgg_rating": 7.22525,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Card Game",
+      "Fantasy",
+      "Mythology",
+      "Print & Play"
+    ],
+    "mechanics": [
+      "Hand Management",
+      "Open Drafting",
+      "Worker Placement"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 281442,
+    "name": "Trismegistus: The Ultimate Formula",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 4.1887,
+    "bgg_rating": 7.53627,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": "Dice",
+    "mechanics": [
+      "Action Points",
+      "Contracts",
+      "Dice Rolling",
+      "End Game Bonuses",
+      "Follow",
+      "Open Drafting",
+      "Variable Player Powers"
+    ]
+  },
+  {
+    "group_key": "3-6",
+    "bgg_id": 233078,
+    "name": "Twilight Imperium: Fourth Edition",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "3-6",
+    "complexity": 4.3682,
+    "bgg_rating": 8.55652,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Civilization",
+      "Economic",
+      "Exploration",
+      "Negotiation",
+      "Political",
+      "Science Fiction",
+      "Space Exploration",
+      "Territory Building",
+      "Wargame"
+    ],
+    "mechanics": [
+      "Action Drafting",
+      "Area-Impulse",
+      "Dice Rolling",
+      "Follow",
+      "Grid Movement",
+      "Hexagon Grid",
+      "Increase Value of Unchosen Resources",
+      "King of the Hill",
+      "Modular Board",
+      "Movement Points",
+      "Player Elimination",
+      "Race",
+      "Tech Trees / Tech Tracks",
+      "Trading",
+      "Variable Phase Order",
+      "Variable Player Powers",
+      "Variable Set-up",
+      "Voting"
+    ]
+  },
+  {
+    "group_key": "2",
+    "bgg_id": 12333,
+    "name": "Twilight Struggle",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "2",
+    "complexity": 3.6149,
+    "bgg_rating": 8.2251,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Modern Warfare",
+      "Political",
+      "Wargame"
+    ],
+    "mechanics": [
+      "Action / Event",
+      "Advantage Token",
+      "Area Majority / Influence",
+      "Campaign / Battle Card Driven",
+      "Dice Rolling",
+      "Events",
+      "Hand Management",
+      "Simulation",
+      "Simultaneous Action Selection",
+      "Stat Check Resolution",
+      "Sudden Death Ending",
+      "Tug of War",
+      "Variable Player Powers",
+      "Variable Set-up"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 401978,
+    "name": "Undaunted 2200: Callisto",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 2.8,
+    "bgg_rating": 7.667,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Card Game",
+      "Science Fiction",
+      "Wargame"
+    ],
+    "mechanics": [
+      "Deck, Bag, and Pool Building",
+      "Dice Rolling",
+      "Hand Management",
+      "Open Drafting",
+      "Solo / Solitaire Game",
+      "Team-Based Game"
+    ]
+  },
+  {
+    "group_key": "2-4",
+    "bgg_id": 464543,
+    "name": "Undaunted 2200: Revolution",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "2-4",
+    "complexity": 2,
+    "bgg_rating": 7.78125,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Aviation / Flight",
+      "Card Game",
+      "Dice",
+      "Science Fiction",
+      "Wargame"
+    ],
+    "mechanics": [
+      "Command Cards",
+      "Deck, Bag, and Pool Building",
+      "Dice Rolling",
+      "Grid Movement",
+      "Hand Management",
+      "Scenario / Mission / Campaign Game",
+      "Team-Based Game"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 296151,
+    "name": "Viscounts of the West Kingdom",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 3.4612,
+    "bgg_rating": 7.78854,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": "Medieval",
+    "mechanics": [
+      "Area Majority / Influence",
+      "Deck, Bag, and Pool Building",
+      "End Game Bonuses",
+      "Hand Management",
+      "King of the Hill",
+      "Modular Board",
+      "Rondel",
+      "Set Collection",
+      "Solo / Solitaire Game",
+      "Variable Player Powers"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 350316,
+    "name": "Wayfarers of the South Tigris",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 3.8055,
+    "bgg_rating": 7.75844,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Ancient",
+      "Arabian",
+      "Exploration"
+    ],
+    "mechanics": [
+      "Area Majority / Influence",
+      "End Game Bonuses",
+      "Modular Board",
+      "Open Drafting",
+      "Race",
+      "Set Collection",
+      "Solo / Solitaire Game",
+      "Tags",
+      "Tile Placement",
+      "Track Movement",
+      "Worker Placement with Dice Workers",
+      "Worker Placement, Different Worker Types"
+    ]
+  },
+  {
+    "group_key": "1-6",
+    "bgg_id": 339789,
+    "name": "Welcome to the Moon",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-6",
+    "complexity": 2.4605,
+    "bgg_rating": 7.83779,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "City Building",
+      "Science Fiction",
+      "Space Exploration"
+    ],
+    "mechanics": [
+      "Area Majority / Influence",
+      "Bingo",
+      "Narrative Choice / Paragraph",
+      "Paper-and-Pencil",
+      "Pattern Building",
+      "Race",
+      "Scenario / Mission / Campaign Game",
+      "Simultaneous Action Selection",
+      "Solo / Solitaire Game"
+    ]
+  },
+  {
+    "group_key": "1-4",
+    "bgg_id": 322589,
+    "name": "Zapotec",
+    "current_rating": 0.0,
+    "num_plays": 0,
+    "players": "1-4",
+    "complexity": 3,
+    "bgg_rating": 7.13316,
+    "bgg_comment": "",
+    "notes": "",
+    "categories": [
+      "Ancient",
+      "Territory Building"
+    ],
+    "mechanics": [
+      "Area Majority / Influence",
+      "Hand Management",
+      "Open Drafting",
+      "Simultaneous Action Selection",
+      "Solo / Solitaire Game",
+      "Turn Order: Stat-Based"
+    ]
+  }
+]

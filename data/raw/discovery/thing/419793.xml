@@ -1,0 +1,123 @@
+<item type="boardgame" id="419793">
+  <thumbnail>https://cf.geekdo-images.com/8LxkktHjK69ldcOYcZbgtw__small/img/yRFLlOL336mcGxHFH4Zxel8Hcwo=/fit-in/200x150/filters:strip_icc()/pic8519327.jpg</thumbnail>
+  <image>https://cf.geekdo-images.com/8LxkktHjK69ldcOYcZbgtw__original/img/3LyDXUFljz2ZRgApkMniMU4Zhok=/0x0/filters:format(jpeg)/pic8519327.jpg</image>
+  <name type="primary" sortindex="1" value="Pyramido: Forgotten Treasures" />
+  <name type="alternate" sortindex="1" value="Pyramido: Forgotten Treasures XL" />
+  <name type="alternate" sortindex="1" value="Pyramido: Tesori Dimenticati" />
+  <name type="alternate" sortindex="1" value="Pyramido: Tesoros Olvidados" />
+  <name type="alternate" sortindex="1" value="Pyramido: Verloren Schatten" />
+  <name type="alternate" sortindex="1" value="Pyramido: Verschollene Schätze" />
+  <description>Deep within the heart of a lush and mysterious jungle lies proof of a vanished tribe&amp;rsquo;s existence: the emerald canopy of Pyramido. Tales speak of majestic pyramids concealed beneath dense vegetation, each cradling precious gems of unimaginable worth. You&amp;rsquo;ll embark on a daring quest to unveil these wonders.
+
+Pyramido: Forgotten Treasures is a standalone game where you become an intrepid explorer venturing into hidden ruins with one precise goal: collect the largest fortune possible!
+
+During their adventure, each player uses Dominoes to explore their own Pyramid. As a tile placement game, players take turns choosing a Domino and an available Gem from the corresponding space. To maximize their points, players must create areas with colored gem icons while placing their Dominoes and use Gems of the matching color to activate these as scoring areas. Each choice of Domino and its positioning has a significant impact since the previous stages influence the score throughout the game. A game is played over 4 stages and each stage is scored once completed.
+
+Whoever earns the most points wins the game and the title of Great Explorer.
+
+</description>
+  <yearpublished value="2025" />
+  <minplayers value="1" />
+  <maxplayers value="4" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="6">
+    <results numplayers="1">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="2" />
+      <result value="Not Recommended" numvotes="3" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="4" />
+      <result value="Recommended" numvotes="1" />
+      <result value="Not Recommended" numvotes="0" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="1" />
+      <result value="Recommended" numvotes="4" />
+      <result value="Not Recommended" numvotes="0" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="3" />
+      <result value="Not Recommended" numvotes="1" />
+    </results>
+    <results numplayers="4+">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="0" />
+      <result value="Not Recommended" numvotes="5" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 2 players" />
+    <result name="recommmendedwith" value="Recommended with 2–4 players" />
+  </poll-summary>
+  <playingtime value="45" />
+  <minplaytime value="45" />
+  <maxplaytime value="45" />
+  <minage value="8" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="4">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="0" />
+      <result value="5" numvotes="0" />
+      <result value="6" numvotes="1" />
+      <result value="8" numvotes="3" />
+      <result value="10" numvotes="0" />
+      <result value="12" numvotes="0" />
+      <result value="14" numvotes="0" />
+      <result value="16" numvotes="0" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="1">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="1" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="0" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="0" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="0" />
+      <result level="5" value="Unplayable in another language" numvotes="0" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1009" value="Abstract Strategy" />
+  <link type="boardgamecategory" id="1022" value="Adventure" />
+  <link type="boardgamecategory" id="1028" value="Puzzle" />
+  <link type="boardgamemechanic" id="2883" value="Connections" />
+  <link type="boardgamemechanic" id="3001" value="Layering" />
+  <link type="boardgamemechanic" id="2041" value="Open Drafting" />
+  <link type="boardgamemechanic" id="2002" value="Tile Placement" />
+  <link type="boardgamefamily" id="73592" value="Components: Gems/Crystals" />
+  <link type="boardgamefamily" id="111802" value="Components: Non-Traditional Dominoes" />
+  <link type="boardgamefamily" id="118771" value="Components: Oversized Editions" />
+  <link type="boardgamefamily" id="70360" value="Digital Implementations: Board Game Arena" />
+  <link type="boardgamefamily" id="69209" value="Occupation: Adventurer / Explorer" />
+  <link type="boardgamefamily" id="118687" value="Versions &amp; Editions: Bigger Versions of Regular-Size Games" />
+  <link type="boardgameaccessory" id="457767" value="Pyramido: Forgotten Treasures Playmat" />
+  <link type="boardgameimplementation" id="329484" value="Pyramido" inbound="true" />
+  <link type="boardgamedesigner" id="110358" value="Carl Brière" />
+  <link type="boardgamedesigner" id="111776" value="Ikhwan Kwon" />
+  <link type="boardgameartist" id="144973" value="The Creation Studio" />
+  <link type="boardgamepublisher" id="39502" value="Synapses Games" />
+  <link type="boardgamepublisher" id="54932" value="Elznir Games" />
+  <link type="boardgamepublisher" id="27654" value="Pendragon Game Studio" />
+  <link type="boardgamepublisher" id="4932" value="White Goblin Games" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="262" />
+      <average value="6.50609" />
+      <bayesaverage value="5.59736" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="9826" bayesaverage="5.59736" />
+      </ranks>
+      <stddev value="1.31177" />
+      <median value="0" />
+      <owned value="398" />
+      <trading value="14" />
+      <wanting value="9" />
+      <wishing value="59" />
+      <numcomments value="58" />
+      <numweights value="10" />
+      <averageweight value="1.5" />
+    </ratings>
+  </statistics>
+</item>
