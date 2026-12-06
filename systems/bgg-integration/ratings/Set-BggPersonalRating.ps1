@@ -11,7 +11,10 @@ param(
 
     [string]$Endpoint = 'https://boardgamegeek.com',
     [string]$Cookie,
-    [string]$SessionFile = '.\.local\secrets\bgg-session.json'
+    [string]$SessionFile = '.\.local\secrets\bgg-session.json',
+
+    # Create a rating-only collection row when the game has none (played but never collected).
+    [switch]$AddToCollection
 )
 
 Set-StrictMode -Version Latest
@@ -202,6 +205,19 @@ if ($env:BGG_API_KEY) {
 }
 
 $collectionItems = @(Get-BggCollectionItems -Username $effectiveUsername -GameId $GameId -Endpoint $Endpoint -Headers $baseHeaders)
+if ($collectionItems.Count -eq 0 -and $AddToCollection) {
+    # A played-only game has no collection row. Saving a rating with an empty collid makes BGG
+    # create a row holding just the rating (not owned, wanted or for trade).
+    $addHeaders = @{}
+    foreach ($entry in $browserHeaders.GetEnumerator()) { $addHeaders[$entry.Key] = $entry.Value }
+    $addHeaders['content-type'] = 'application/x-www-form-urlencoded; charset=UTF-8'
+    $addHeaders['Origin'] = $Endpoint
+    $addForm = @{ fieldname = 'rating'; collid = ''; objecttype = 'thing'; objectid = "$GameId"
+        rating = $Rating.ToString('0.###', [System.Globalization.CultureInfo]::InvariantCulture); ajax = 1; action = 'savedata' }
+    Invoke-WebRequest -Uri "$Endpoint/geekcollection.php" -Method Post -Headers $addHeaders -Body $addForm | Out-Null
+    Start-Sleep -Seconds 2
+    $collectionItems = @(Get-BggCollectionItems -Username $effectiveUsername -GameId $GameId -Endpoint $Endpoint -Headers $baseHeaders)
+}
 if ($collectionItems.Count -eq 0) {
     throw "Game $GameId is not present in $effectiveUsername's BGG collection. Add it to collection first, then set a rating."
 }

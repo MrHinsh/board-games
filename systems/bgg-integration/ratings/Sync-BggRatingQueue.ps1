@@ -77,7 +77,7 @@ foreach ($item in $queue) {
     }
 
     try {
-        $result = & $setRatingScript -Username $Username -GameId $gameId -Rating $targetRating
+        $result = & $setRatingScript -Username $Username -GameId $gameId -Rating $targetRating -AddToCollection
         [void]$results.Add([pscustomobject]@{
             bgg_id = $gameId
             name = $name
