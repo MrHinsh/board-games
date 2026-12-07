@@ -1,3 +1,9 @@
 [
-  { "bgg_id": 348554, "name": "Autobahn", "given_rating": 8.9, "given_rating_date": "2026-12-06", "notes": "" }
+  { "bgg_id": 348554, "name": "Autobahn", "given_rating": 8.9, "given_rating_date": "2026-12-06", "notes": "" },
+  { "bgg_id": 303057, "name": "Pan Am", "given_rating": 8, "given_rating_date": "2026-12-07", "notes": "" },
+  { "bgg_id": 227224, "name": "The Red Cathedral", "given_rating": 7.37, "given_rating_date": "2026-12-07", "notes": "took the model guess" },
+  { "bgg_id": 287116, "name": "Maya", "given_rating": 7, "given_rating_date": "2026-12-07", "notes": "" },
+  { "bgg_id": 469594, "name": "Carcassonne Labyrinth", "given_rating": 6, "given_rating_date": "2026-12-07", "notes": "A good 6. I'd play it again as a good filler, but Labyrinth is better." },
+  { "bgg_id": 118048, "name": "Targi", "given_rating": 7, "given_rating_date": "2026-12-07", "notes": "re-rated from 5.97 while reviewing the cull line" },
+  { "bgg_id": 303554, "name": "Winter Kingdom", "given_rating": 7, "given_rating_date": "2026-12-07", "notes": "re-rated from 5.813 while reviewing the cull line" }
 ]

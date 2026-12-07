@@ -264,7 +264,6 @@ foreach ($collId in $collectionIds) {
         objecttype = 'thing'
         objectid = "$GameId"
         rating = $ratingText
-        B1 = 'Cancel'
         ajax = 1
         action = 'savedata'
     }
