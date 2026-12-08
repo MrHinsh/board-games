@@ -11,6 +11,9 @@ param(
     [string]$Note,
     # Add the game to the collection as owned when it has no row yet.
     [switch]$AddOwned,
+    # Add another owned copy (a new row) even when the game already has one, as BGG's
+    # "Add Another Copy" button does. The new copy gets -Location and the game's current rating.
+    [switch]$AddCopy,
     [string]$Username,
     [string]$Cookie,
     [string]$SessionFile = '.\.local\secrets\bgg-session.json',
@@ -23,6 +26,28 @@ $ErrorActionPreference = 'Stop'
 
 $session = New-BggWebSession -Username $Username -Cookie $Cookie -SessionFile $SessionFile -Endpoint $Endpoint
 $rows = @(Get-BggCollectionRows -Session $session -GameId $GameId)
+
+if ($AddCopy) {
+    $rated = @($rows | Where-Object { $null -ne $_.Rating })
+    $item = [ordered]@{ objecttype = 'thing'; objectid = "$GameId"; status = @{ own = $true } }
+    if ($Location) { $item['invlocation'] = $Location }
+    if ($rated) { $item['rating'] = $rated[0].Rating }
+    $json = @{ item = $item } | ConvertTo-Json -Depth 5 -Compress
+    if (-not $PSCmdlet.ShouldProcess("game $GameId", "Add another owned copy: $json")) {
+        return [pscustomobject]@{ GameId = $GameId; WouldAddCopy = $true; Body = $json; ExistingRows = $rows.Count }
+    }
+    # The same call BGG's own "Add Another Copy" button makes (collectionHttpTools.createItem).
+    $h = @{} + $session.Headers
+    $h['content-type'] = 'application/json;charset=UTF-8'
+    $h['Origin'] = $session.Endpoint
+    Invoke-WebRequest -Uri "$($session.Endpoint)/api/collectionitem" -Method Post -Headers $h -Body $json | Out-Null
+    $after = @(Get-BggCollectionRows -Session $session -GameId $GameId)
+    $new = @($after | Where-Object { $_.CollId -notin @($rows | ForEach-Object { $_.CollId }) })
+    if ($new.Count -ne 1) { throw "Expected one new copy of game $GameId; BGG now shows $($after.Count) rows." }
+    $loc = if ($Location) { [string](Get-BggEditForm -Session $session -CollId $new[0].CollId -GameId $GameId)['invlocation'] } else { '' }
+    return [pscustomobject]@{ GameId = $GameId; NewCollId = $new[0].CollId; Rating = $new[0].Rating; Location = $loc
+        Verified = ((-not $Location) -or $loc -eq $Location) -and ((-not $rated) -or $new[0].Rating -eq $rated[0].Rating) }
+}
 
 if ($rows.Count -eq 0) {
     if (-not $AddOwned) { throw "Game $GameId is not in $($session.Username)'s collection. Use -AddOwned to add it." }
