@@ -1,0 +1,154 @@
+<item type="boardgame" id="294175">
+  <thumbnail>https://cf.geekdo-images.com/nj9Q18hT16Ij-XdLUkgprg__small/img/uPwkh-alE9WRxiTFruVq6XbsTZU=/fit-in/200x150/filters:strip_icc()/pic6951766.jpg</thumbnail>
+  <image>https://cf.geekdo-images.com/nj9Q18hT16Ij-XdLUkgprg__original/img/Xy8NMoXKE6mmpjMVJPlNzxHaxjY=/0x0/filters:format(jpeg)/pic6951766.jpg</image>
+  <name type="primary" sortindex="1" value="Cheese Thief" />
+  <name type="alternate" sortindex="1" value="Cheese Thief ชีสหนูอยู่ไหน" />
+  <name type="alternate" sortindex="1" value="CHEESENAPPiNG!" />
+  <name type="alternate" sortindex="1" value="Käsedieb" />
+  <name type="alternate" sortindex="1" value="Käsedieb" />
+  <name type="alternate" sortindex="1" value="チーズは誰が食べた?" />
+  <name type="alternate" sortindex="1" value="奶酪大盜 Cheese Thief" />
+  <name type="alternate" sortindex="1" value="누가 치즈를 훔쳤을까?" />
+  <description>A fast-paced social deduction game for 4-8 players in a fantasy themed world.
+
+Play either as one of the normal sleepyheads dreaming about the taste of delicious cheese in tomorrow's meal OR
+as the thief trying to steal away the cheese for his own belly.
+As a thief clever enough, you might have to make a cut to your fellow minions so as to sneak away successfully.
+
+No moderator. No player elimination. No set pattern.
+
+Cheese Thief is different from other similar games in social deduction genre in that it uses die-face combinations in its core mechanism to provide countless replayable scenarios.
+
+One night phase to setup. One die-face to provide genuine information. One vote down to decide who gets the cheese in the end.
+
+&amp;mdash;description from the publisher
+
+</description>
+  <yearpublished value="2020" />
+  <minplayers value="4" />
+  <maxplayers value="8" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="17">
+    <results numplayers="1">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="0" />
+      <result value="Not Recommended" numvotes="13" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="0" />
+      <result value="Not Recommended" numvotes="13" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="0" />
+      <result value="Not Recommended" numvotes="12" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="4" />
+      <result value="Not Recommended" numvotes="11" />
+    </results>
+    <results numplayers="5">
+      <result value="Best" numvotes="1" />
+      <result value="Recommended" numvotes="10" />
+      <result value="Not Recommended" numvotes="2" />
+    </results>
+    <results numplayers="6">
+      <result value="Best" numvotes="9" />
+      <result value="Recommended" numvotes="7" />
+      <result value="Not Recommended" numvotes="0" />
+    </results>
+    <results numplayers="7">
+      <result value="Best" numvotes="7" />
+      <result value="Recommended" numvotes="5" />
+      <result value="Not Recommended" numvotes="0" />
+    </results>
+    <results numplayers="8">
+      <result value="Best" numvotes="7" />
+      <result value="Recommended" numvotes="5" />
+      <result value="Not Recommended" numvotes="0" />
+    </results>
+    <results numplayers="8+">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="0" />
+      <result value="Not Recommended" numvotes="11" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 6–8 players" />
+    <result name="recommmendedwith" value="Recommended with 5–8 players" />
+  </poll-summary>
+  <playingtime value="15" />
+  <minplaytime value="10" />
+  <maxplaytime value="15" />
+  <minage value="8" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="4">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="0" />
+      <result value="5" numvotes="0" />
+      <result value="6" numvotes="1" />
+      <result value="8" numvotes="2" />
+      <result value="10" numvotes="1" />
+      <result value="12" numvotes="0" />
+      <result value="14" numvotes="0" />
+      <result value="16" numvotes="0" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="2">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="2" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="0" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="0" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="0" />
+      <result level="5" value="Unplayable in another language" numvotes="0" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1089" value="Animals" />
+  <link type="boardgamecategory" id="1023" value="Bluffing" />
+  <link type="boardgamecategory" id="1039" value="Deduction" />
+  <link type="boardgamecategory" id="1030" value="Party Game" />
+  <link type="boardgamemechanic" id="2072" value="Dice Rolling" />
+  <link type="boardgamemechanic" id="2891" value="Hidden Roles" />
+  <link type="boardgamemechanic" id="2892" value="Roles with Asymmetric Information" />
+  <link type="boardgamemechanic" id="2814" value="Traitor Game" />
+  <link type="boardgamemechanic" id="2017" value="Voting" />
+  <link type="boardgamefamily" id="19606" value="Animals: Hamsters" />
+  <link type="boardgamefamily" id="7269" value="Animals: Mice" />
+  <link type="boardgamefamily" id="100426" value="Components: Dice Cup / Dice Tower / Dice Tray" />
+  <link type="boardgamefamily" id="2989" value="Game: Werewolf / Mafia" />
+  <link type="boardgameaccessory" id="448175" value="Cheese Thief: Playmat" />
+  <link type="boardgamedesigner" id="122187" value="Dongxu Li" />
+  <link type="boardgameartist" id="122186" value="Moyo" />
+  <link type="boardgameartist" id="108040" value="別府さい (Sai Beppu)" />
+  <link type="boardgamepublisher" id="15983" value="Jolly Thinkers" />
+  <link type="boardgamepublisher" id="4" value="(Self-Published)" />
+  <link type="boardgamepublisher" id="27389" value="Don't Panic Games" />
+  <link type="boardgamepublisher" id="31120" value="JELLY JELLY GAMES" />
+  <link type="boardgamepublisher" id="3218" value="Lautapelit.fi" />
+  <link type="boardgamepublisher" id="41167" value="Popcorn Games" />
+  <link type="boardgamepublisher" id="39249" value="sternenschimmermeer" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="1078" />
+      <average value="6.97201" />
+      <bayesaverage value="5.8719" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="4187" bayesaverage="5.8719" />
+        <rank type="family" id="5498" name="partygames" friendlyname="Party Game Rank" value="244" bayesaverage="6.16639" />
+      </ranks>
+      <stddev value="1.72175" />
+      <median value="0" />
+      <owned value="1778" />
+      <trading value="25" />
+      <wanting value="69" />
+      <wishing value="600" />
+      <numcomments value="231" />
+      <numweights value="20" />
+      <averageweight value="1.2" />
+    </ratings>
+  </statistics>
+</item>

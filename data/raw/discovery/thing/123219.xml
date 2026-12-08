@@ -1,0 +1,118 @@
+<item type="boardgame" id="123219">
+  <thumbnail>https://cf.geekdo-images.com/VSpLBWdBYFifcmUak91yGA__small/img/fes6IW2ublVBYe18uJrT_D4sMTE=/fit-in/200x150/filters:strip_icc()/pic1358373.jpg</thumbnail>
+  <image>https://cf.geekdo-images.com/VSpLBWdBYFifcmUak91yGA__original/img/WXYdqfLCLw-RzMBBkaGnLB-JU2U=/0x0/filters:format(jpeg)/pic1358373.jpg</image>
+  <name type="primary" sortindex="1" value="OddVille" />
+  <description>Oddly enough, several of you have been hired to build the city of OddVille, home to four powerful worker guilds.
+
+Cleverly place your buildings in order to obtain greater power and fame, while thwarting your opponents' plans. Manage your workers to obtain the resources, coins, and building projects you need in order to make your mark on the city. Plan the city streets to get access to resources or coins from nearby buildings, even if not yours.
+
+Impress the right guild, and you will get a visit from a guild member, who will gladly help you out while enjoying your hospitality. The guild comes first, though: At a moment's notice, every guild member will return to the guild hall, regardless of how much that inconveniences you. Of course, the person who "inspired" the guild meeting may be chuckling gleefully at the "unfortunate" timing of your guest's departure.
+
+OddVille is a card-based city-building game in which all actions are carried out by playing one of your four Worker cards. Each Worker card has a different power and can be used in different ways: to get a project, to obtain resources, or to collect coins. During your turn, you can either play a card or add a building to the city. Connect it to adjacent buildings with roads and you will gain their bonus.
+
+The city grows with each player's contribution, ever changing the values of players' buildings. As soon as a player builds his sixth building, the game ends and the player with the most points wins.
+
+</description>
+  <yearpublished value="2012" />
+  <minplayers value="2" />
+  <maxplayers value="4" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="39">
+    <results numplayers="1">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="0" />
+      <result value="Not Recommended" numvotes="11" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="16" />
+      <result value="Recommended" numvotes="14" />
+      <result value="Not Recommended" numvotes="2" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="14" />
+      <result value="Recommended" numvotes="14" />
+      <result value="Not Recommended" numvotes="1" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="9" />
+      <result value="Recommended" numvotes="17" />
+      <result value="Not Recommended" numvotes="6" />
+    </results>
+    <results numplayers="4+">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="0" />
+      <result value="Not Recommended" numvotes="9" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 2 players" />
+    <result name="recommmendedwith" value="Recommended with 2–4 players" />
+  </poll-summary>
+  <playingtime value="60" />
+  <minplaytime value="30" />
+  <maxplaytime value="60" />
+  <minage value="10" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="8">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="0" />
+      <result value="5" numvotes="0" />
+      <result value="6" numvotes="0" />
+      <result value="8" numvotes="0" />
+      <result value="10" numvotes="3" />
+      <result value="12" numvotes="5" />
+      <result value="14" numvotes="0" />
+      <result value="16" numvotes="0" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="8">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="7" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="1" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="0" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="0" />
+      <result level="5" value="Unplayable in another language" numvotes="0" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1002" value="Card Game" />
+  <link type="boardgamecategory" id="1029" value="City Building" />
+  <link type="boardgamecategory" id="1010" value="Fantasy" />
+  <link type="boardgamemechanic" id="2839" value="Action Retrieval" />
+  <link type="boardgamemechanic" id="2041" value="Open Drafting" />
+  <link type="boardgamemechanic" id="2002" value="Tile Placement" />
+  <link type="boardgamemechanic" id="2015" value="Variable Player Powers" />
+  <link type="boardgamemechanic" id="2082" value="Worker Placement" />
+  <link type="boardgamefamily" id="65191" value="Components: Multi-Use Cards" />
+  <link type="boardgamefamily" id="68769" value="Components: Wooden pieces &amp; boards" />
+  <link type="boardgamefamily" id="68322" value="Theme: City" />
+  <link type="boardgamedesigner" id="59637" value="Carlo Lavezzi" />
+  <link type="boardgameartist" id="64123" value="Markus Günther" />
+  <link type="boardgameartist" id="12592" value="Mariano Iannelli" />
+  <link type="boardgamepublisher" id="4303" value="What's Your Game?" />
+  <link type="boardgamepublisher" id="10562" value="hobbity.eu" />
+  <link type="boardgamepublisher" id="9382" value="Hutter Trade GmbH + Co KG" />
+  <link type="boardgamepublisher" id="8923" value="IELLO" />
+  <link type="boardgamepublisher" id="17786" value="uplay.it edizioni" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="2026" />
+      <average value="6.73187" />
+      <bayesaverage value="6.05358" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="2951" bayesaverage="6.05358" />
+        <rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="1412" bayesaverage="6.16193" />
+      </ranks>
+      <stddev value="1.14288" />
+      <median value="0" />
+      <owned value="2856" />
+      <trading value="146" />
+      <wanting value="64" />
+      <wishing value="376" />
+      <numcomments value="486" />
+      <numweights value="113" />
+      <averageweight value="2.3628" />
+    </ratings>
+  </statistics>
+</item>

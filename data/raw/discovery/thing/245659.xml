@@ -1,0 +1,141 @@
+<item type="boardgame" id="245659">
+  <thumbnail>https://cf.geekdo-images.com/Tnsnv_3NhL3k8rFz_N3Czw__small/img/ynGliotx8h1ZTraDQRyJqRCXv-g=/fit-in/200x150/filters:strip_icc()/pic9924343.png</thumbnail>
+  <image>https://cf.geekdo-images.com/Tnsnv_3NhL3k8rFz_N3Czw__original/img/b4dE8tgRK6PQBLNydVTn3_I36yA=/0x0/filters:format(png)/pic9924343.png</image>
+  <name type="primary" sortindex="1" value="Vampire: The Masquerade – Vendetta" />
+  <name type="alternate" sortindex="1" value="Vampire: La Mascarade – Vendetta" />
+  <name type="alternate" sortindex="1" value="Vampire: The Masquerade – Vendeta" />
+  <name type="alternate" sortindex="1" value="Vampiro: A Máscara – Vendetta" />
+  <name type="alternate" sortindex="1" value="Vendetta: Vámpír A maszkabál" />
+  <name type="alternate" sortindex="1" value="Wampir: Maskarada – Wendeta" />
+  <name type="alternate" sortindex="1" value="Вампиры: Маскарад – Вендетта" />
+  <description>Vendetta is a game of area control, bluff and treachery in which you scheme and fight for influence and power as immortal vampires! Play cards and blood to earn the control of influential humans, feed on them, and make them your servants; your goal is to gain the most influence over three ages. You draft cards at the beginning of the game, then gradually draw an increasing number of cards from your deck at the beginning of each age (i.e., all the cards you had during the previous age, plus new ones).
+
+While playing, you get to know the powers and abilities of your opponents during your centuries-long struggle, but they do the same with you &amp;mdash; and you can never know which new tricks they may have added to their arsenal since your last encounter!
+
+</description>
+  <yearpublished value="2020" />
+  <minplayers value="3" />
+  <maxplayers value="6" />
+  <poll name="suggested_numplayers" title="User Suggested Number of Players" totalvotes="37">
+    <results numplayers="1">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="0" />
+      <result value="Not Recommended" numvotes="26" />
+    </results>
+    <results numplayers="2">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="0" />
+      <result value="Not Recommended" numvotes="26" />
+    </results>
+    <results numplayers="3">
+      <result value="Best" numvotes="14" />
+      <result value="Recommended" numvotes="15" />
+      <result value="Not Recommended" numvotes="4" />
+    </results>
+    <results numplayers="4">
+      <result value="Best" numvotes="17" />
+      <result value="Recommended" numvotes="16" />
+      <result value="Not Recommended" numvotes="0" />
+    </results>
+    <results numplayers="5">
+      <result value="Best" numvotes="9" />
+      <result value="Recommended" numvotes="11" />
+      <result value="Not Recommended" numvotes="6" />
+    </results>
+    <results numplayers="6">
+      <result value="Best" numvotes="2" />
+      <result value="Recommended" numvotes="4" />
+      <result value="Not Recommended" numvotes="15" />
+    </results>
+    <results numplayers="6+">
+      <result value="Best" numvotes="0" />
+      <result value="Recommended" numvotes="0" />
+      <result value="Not Recommended" numvotes="17" />
+    </results>
+  </poll>
+  <poll-summary name="suggested_numplayers" title="User Suggested Number of Players">
+    <result name="bestwith" value="Best with 4 players" />
+    <result name="recommmendedwith" value="Recommended with 3–5 players" />
+  </poll-summary>
+  <playingtime value="30" />
+  <minplaytime value="30" />
+  <maxplaytime value="30" />
+  <minage value="14" />
+  <poll name="suggested_playerage" title="User Suggested Player Age" totalvotes="7">
+    <results>
+      <result value="2" numvotes="0" />
+      <result value="3" numvotes="0" />
+      <result value="4" numvotes="0" />
+      <result value="5" numvotes="0" />
+      <result value="6" numvotes="0" />
+      <result value="8" numvotes="0" />
+      <result value="10" numvotes="0" />
+      <result value="12" numvotes="3" />
+      <result value="14" numvotes="3" />
+      <result value="16" numvotes="1" />
+      <result value="18" numvotes="0" />
+      <result value="21 and up" numvotes="0" />
+    </results>
+  </poll>
+  <poll name="language_dependence" title="Language Dependence" totalvotes="2">
+    <results>
+      <result level="1" value="No necessary in-game text" numvotes="0" />
+      <result level="2" value="Some necessary text - easily memorized or small crib sheet" numvotes="0" />
+      <result level="3" value="Moderate in-game text - needs crib sheet or paste ups" numvotes="1" />
+      <result level="4" value="Extensive use of text - massive conversion needed to be playable" numvotes="1" />
+      <result level="5" value="Unplayable in another language" numvotes="0" />
+    </results>
+  </poll>
+  <link type="boardgamecategory" id="1023" value="Bluffing" />
+  <link type="boardgamecategory" id="1002" value="Card Game" />
+  <link type="boardgamecategory" id="1024" value="Horror" />
+  <link type="boardgamemechanic" id="2080" value="Area Majority / Influence" />
+  <link type="boardgamemechanic" id="2012" value="Auction / Bidding" />
+  <link type="boardgamemechanic" id="2664" value="Deck, Bag, and Pool Building" />
+  <link type="boardgamemechanic" id="2040" value="Hand Management" />
+  <link type="boardgamemechanic" id="2686" value="Take That" />
+  <link type="boardgamemechanic" id="2015" value="Variable Player Powers" />
+  <link type="boardgamefamily" id="18227" value="Cities: Chicago (Illinois, USA)" />
+  <link type="boardgamefamily" id="6428" value="Creatures: Vampires" />
+  <link type="boardgamefamily" id="8374" value="Crowdfunding: Kickstarter" />
+  <link type="boardgamefamily" id="70948" value="Digital Implementations: Tabletopia" />
+  <link type="boardgamefamily" id="56729" value="Setting: World of Darkness (White Wolf)" />
+  <link type="boardgamefamily" id="7757" value="Versions &amp; Editions: Board Game Versions of Role-Playing Games" />
+  <link type="boardgameexpansion" id="331001" value="Vampire: The Masquerade – Vendetta: Melissa and Kevin Promo Card" />
+  <link type="boardgameexpansion" id="453694" value="Vampire: The Masquerade – Vendetta: Metal Ambition Token and Promo Cards Pack" />
+  <link type="boardgameaccessory" id="473002" value="Vampire: The Masquerade – Vendetta: Custom Card Sleeves" />
+  <link type="boardgameaccessory" id="473001" value="Vampire: The Masquerade – Vendetta: Embroidered Cloth Bag" />
+  <link type="boardgameaccessory" id="473000" value="Vampire: The Masquerade – Vendetta: Foldable Token Holders Set" />
+  <link type="boardgameaccessory" id="453693" value="Vampire: The Masquerade – Vendetta: Tokens Upgrade Pack" />
+  <link type="boardgamedesigner" id="106674" value="Charlie Cleveland" />
+  <link type="boardgamedesigner" id="125" value="Bruno Faidutti" />
+  <link type="boardgameartist" id="119304" value="Martin Mottet" />
+  <link type="boardgamepublisher" id="26623" value="Horrible Guild" />
+  <link type="boardgamepublisher" id="4304" value="Albi" />
+  <link type="boardgamepublisher" id="6194" value="Delta Vision Publishing" />
+  <link type="boardgamepublisher" id="4617" value="Galakta" />
+  <link type="boardgamepublisher" id="15605" value="Galápagos Jogos" />
+  <link type="boardgamepublisher" id="38505" value="HeidelBÄR Games" />
+  <link type="boardgamepublisher" id="8923" value="IELLO" />
+  <link type="boardgamepublisher" id="27405" value="InterHit" />
+  <statistics page="1">
+    <ratings>
+      <usersrated value="1331" />
+      <average value="7.14689" />
+      <bayesaverage value="6.0346" />
+      <ranks>
+        <rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="3053" bayesaverage="6.0346" />
+        <rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="1459" bayesaverage="6.135" />
+      </ranks>
+      <stddev value="1.43327" />
+      <median value="0" />
+      <owned value="3006" />
+      <trading value="69" />
+      <wanting value="47" />
+      <wishing value="397" />
+      <numcomments value="259" />
+      <numweights value="45" />
+      <averageweight value="2.6889" />
+    </ratings>
+  </statistics>
+</item>

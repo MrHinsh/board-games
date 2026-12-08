@@ -13,6 +13,9 @@ Stated directly by Martin. These outrank any model prediction.
 
 ## Operating notes
 
+- Writes to BGG go only through the repo's scripts, never through a browser session. If a script
+  can't do it, fix or add the script first.
+
 - Club sign-up sheet: the Drive connector `read_file_content` can return only the sheet layout,
   without cell values. Fallback: export the tab as CSV with
   `https://docs.google.com/spreadsheets/d/<driveFileId>/gviz/tq?tqx=out:csv&headers=0&sheet=Sign%20Up%20Here`,
