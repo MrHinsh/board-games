@@ -1,0 +1,3044 @@
+[
+  {
+    "collid": 117534717,
+    "bgg_id": 400205,
+    "name": "5 Towers",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 74299154,
+    "bgg_id": 173346,
+    "name": "7 Wonders Duel",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 87695668,
+    "bgg_id": 330950,
+    "name": "Age of Galaxy",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 88885968,
+    "bgg_id": 247367,
+    "name": "Air, Land, & Sea",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 148927054,
+    "bgg_id": 358981,
+    "name": "Air, Land, & Sea: Spies, Lies, & Supplies",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 56512096,
+    "bgg_id": 48726,
+    "name": "Alien Frontiers",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 76969329,
+    "bgg_id": 256852,
+    "name": "Aliens: Another Glorious Day in the Corps",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 73397550,
+    "bgg_id": 110277,
+    "name": "Among the Stars",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 103359498,
+    "bgg_id": 358661,
+    "name": "Andromeda's Edge",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 149207352,
+    "bgg_id": 379786,
+    "name": "Andromeda's Edge: Escalation",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 81329802,
+    "bgg_id": 140934,
+    "name": "Arboretum",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 56520399,
+    "bgg_id": 236457,
+    "name": "Architects of the West Kingdom",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 69839654,
+    "bgg_id": 287680,
+    "name": "Ark: Awakening",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 56591133,
+    "bgg_id": 257499,
+    "name": "Arkham Horror (Third Edition)",
+    "inventory_location": "Cancun"
+  },
+  {
+    "collid": 83569214,
+    "bgg_id": 282308,
+    "name": "Arkham Horror (Third Edition): Dead of Night",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 83569206,
+    "bgg_id": 331965,
+    "name": "Arkham Horror (Third Edition): Secrets of the Order",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 83227887,
+    "bgg_id": 304286,
+    "name": "Arkham Horror (Third Edition): Under Dark Waves",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 79507694,
+    "bgg_id": 205637,
+    "name": "Arkham Horror: The Card Game",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 87396409,
+    "bgg_id": 216556,
+    "name": "Arkham Horror: The Card Game – Blood on the Altar: Mythos Pack",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 83512324,
+    "bgg_id": 340035,
+    "name": "Arkham Horror: The Card Game – Edge of the Earth: Campaign Expansion",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 83512318,
+    "bgg_id": 340036,
+    "name": "Arkham Horror: The Card Game – Edge of the Earth: Investigator Expansion",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 87396422,
+    "bgg_id": 224363,
+    "name": "Arkham Horror: The Card Game – Lost in Time and Space: Mythos Pack",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 85383575,
+    "bgg_id": 262754,
+    "name": "Arkham Horror: The Card Game – The Circle Undone: Expansion",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 87396391,
+    "bgg_id": 208545,
+    "name": "Arkham Horror: The Card Game – The Dunwich Legacy: Expansion",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 87396408,
+    "bgg_id": 212734,
+    "name": "Arkham Horror: The Card Game – The Essex County Express: Mythos Pack",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 85383570,
+    "bgg_id": 245815,
+    "name": "Arkham Horror: The Card Game – The Forgotten Age: Expansion",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 87396399,
+    "bgg_id": 210025,
+    "name": "Arkham Horror: The Card Game – The Miskatonic Museum: Mythos Pack",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 87396414,
+    "bgg_id": 219054,
+    "name": "Arkham Horror: The Card Game – Undimensioned and Unseen: Mythos Pack",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 87396418,
+    "bgg_id": 221725,
+    "name": "Arkham Horror: The Card Game – Where Doom Awaits: Mythos Pack",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 88509249,
+    "bgg_id": 337070,
+    "name": "Arkham Noir: Case #3 – Infinite Gulfs of Darkness",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 64603454,
+    "bgg_id": 281940,
+    "name": "Ascension of the Galaxy",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 64603307,
+    "bgg_id": 248490,
+    "name": "Atlantis Rising (Second Edition)",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 75906436,
+    "bgg_id": 321302,
+    "name": "Atlantis Rising: Monstrosities",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 79901817,
+    "bgg_id": 231581,
+    "name": "AuZtralia",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 128175528,
+    "bgg_id": 429438,
+    "name": "Ayar: Children of the Sun",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 56897744,
+    "bgg_id": 230802,
+    "name": "Azul",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 128167148,
+    "bgg_id": 425630,
+    "name": "Baghdad: The City of Peace",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 87801418,
+    "bgg_id": 143741,
+    "name": "BANG! The Dice Game",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 56080378,
+    "bgg_id": 37111,
+    "name": "Battlestar Galactica: The Board Game",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 78736303,
+    "bgg_id": 317985,
+    "name": "Beyond the Sun",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 59961511,
+    "bgg_id": 257089,
+    "name": "Big Trouble in Little China: The Game – Deluxe Edition",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 64606798,
+    "bgg_id": 230244,
+    "name": "Black Angel",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 85921800,
+    "bgg_id": 347521,
+    "name": "Blitzkrieg!: World War Two in 20 Minutes (Second Edition)",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 93580589,
+    "bgg_id": 356768,
+    "name": "Bloc by Bloc: Uprising",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 87556320,
+    "bgg_id": 337765,
+    "name": "Brian Boru: High King of Ireland",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 85510668,
+    "bgg_id": 338957,
+    "name": "Caesar!: Seize Rome in 20 Minutes!",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 105752808,
+    "bgg_id": 378848,
+    "name": "Camel Up: The Card Game",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 59807284,
+    "bgg_id": 822,
+    "name": "Carcassonne",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 86545882,
+    "bgg_id": 333372,
+    "name": "Cellulose: A Plant Cell Biology Game",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 61901552,
+    "bgg_id": 170223,
+    "name": "Centauri Saga",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 103631057,
+    "bgg_id": 170223,
+    "name": "Centauri Saga v1.5",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 87801467,
+    "bgg_id": 242574,
+    "name": "Century: Eastern Wonders",
+    "inventory_location": "Cancun"
+  },
+  {
+    "collid": 77865921,
+    "bgg_id": 232832,
+    "name": "Century: Golem Edition",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 56080220,
+    "bgg_id": 209685,
+    "name": "Century: Spice Road",
+    "inventory_location": "Cancun"
+  },
+  {
+    "collid": 98787511,
+    "bgg_id": 349948,
+    "name": "Ceres",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 115669575,
+    "bgg_id": 395850,
+    "name": "Ceres: Comets",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 115669571,
+    "bgg_id": 406211,
+    "name": "Ceres: KS Promos",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 115669573,
+    "bgg_id": 395858,
+    "name": "Ceres: Mars Contracts",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 57506920,
+    "bgg_id": 172287,
+    "name": "Champions of Midgard",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 91357076,
+    "bgg_id": 105593,
+    "name": "Cheating Moth",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 83043596,
+    "bgg_id": 329226,
+    "name": "Circadians: Chaos Order",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 68737641,
+    "bgg_id": 264052,
+    "name": "Circadians: First Light",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 57842839,
+    "bgg_id": 216132,
+    "name": "Clans of Caledonia",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 125479697,
+    "bgg_id": 391913,
+    "name": "Clans of Caledonia: Industria",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 92903602,
+    "bgg_id": 214887,
+    "name": "CO₂: Second Chance",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 56080460,
+    "bgg_id": 220700,
+    "name": "Cobra Paw",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 56897731,
+    "bgg_id": 11971,
+    "name": "Cockroach Poker",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 57673245,
+    "bgg_id": 178900,
+    "name": "Codenames",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 85115800,
+    "bgg_id": 218200,
+    "name": "Constellations",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 67086010,
+    "bgg_id": 39463,
+    "name": "Cosmic Encounter",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 67876580,
+    "bgg_id": 298572,
+    "name": "Cosmic Encounter Duel",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 76215645,
+    "bgg_id": 114276,
+    "name": "Cosmic Encounter: Cosmic Alliance",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 76215641,
+    "bgg_id": 87507,
+    "name": "Cosmic Encounter: Cosmic Conflict",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 76215653,
+    "bgg_id": 153971,
+    "name": "Cosmic Encounter: Cosmic Dominion",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 76215659,
+    "bgg_id": 206366,
+    "name": "Cosmic Encounter: Cosmic Eons",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 76215638,
+    "bgg_id": 61001,
+    "name": "Cosmic Encounter: Cosmic Incursion",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 76215673,
+    "bgg_id": 143760,
+    "name": "Cosmic Encounter: Cosmic Storm",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 68249921,
+    "bgg_id": 131357,
+    "name": "Coup",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 73571712,
+    "bgg_id": 139976,
+    "name": "Cthulhu Wars",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 77099568,
+    "bgg_id": 326485,
+    "name": "Cthulhu Wars: Duel",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 103665910,
+    "bgg_id": 145029,
+    "name": "Cthulhu Wars: High Priest Expansion Pack",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 103665969,
+    "bgg_id": 145028,
+    "name": "Cthulhu Wars: Opener of the Way Expansion",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 103665934,
+    "bgg_id": 145033,
+    "name": "Cthulhu Wars: The Windwalker Expansion",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 75821130,
+    "bgg_id": 253344,
+    "name": "Cthulhu: Death May Die",
+    "inventory_location": "Cancun"
+  },
+  {
+    "collid": 99398454,
+    "bgg_id": 373600,
+    "name": "Cthulhu: Death May Die – Fear of the Unknown",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 76495233,
+    "bgg_id": 256972,
+    "name": "Cthulhu: Death May Die – Season 2 Expansion",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 149207492,
+    "bgg_id": 374590,
+    "name": "Cthulhu: Death May Die – Season 4 Expansion",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 76495242,
+    "bgg_id": 256986,
+    "name": "Cthulhu: Death May Die – Unspeakable Box",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 72381307,
+    "bgg_id": 312251,
+    "name": "Curious Cargo",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 107282327,
+    "bgg_id": 249411,
+    "name": "Cuzco",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 77866066,
+    "bgg_id": 247567,
+    "name": "D-Day Dice Pocket (English-only edition)",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 64603432,
+    "bgg_id": 272655,
+    "name": "Darwinauts",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 109611729,
+    "bgg_id": 376747,
+    "name": "Deep Dive",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 65976469,
+    "bgg_id": 183571,
+    "name": "Deep Space D-6",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 58398376,
+    "bgg_id": 210296,
+    "name": "DinoGenics",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 64603400,
+    "bgg_id": 281756,
+    "name": "DinoGenics: Controlled Chaos",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 58398374,
+    "bgg_id": 221194,
+    "name": "Dinosaur Island",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 74749176,
+    "bgg_id": 318009,
+    "name": "Dinosaur Island: Rawr 'n Write",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 59138132,
+    "bgg_id": 248591,
+    "name": "Dinosaur Island: Totally Liquid",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 73788193,
+    "bgg_id": 317457,
+    "name": "Dinosaur World",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 86897514,
+    "bgg_id": 321109,
+    "name": "Dinosaur World: Hybrid Pack",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 86897516,
+    "bgg_id": 322383,
+    "name": "Dinosaur World: Ice Age Pack",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 86897523,
+    "bgg_id": 342040,
+    "name": "Dinosaur World: Recruiter Promo Card",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 86897525,
+    "bgg_id": 321336,
+    "name": "Dinosaur World: Water Pack",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 97098569,
+    "bgg_id": 344839,
+    "name": "Dog Lover",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 85748759,
+    "bgg_id": 331401,
+    "name": "Dog Park",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 68118824,
+    "bgg_id": 262941,
+    "name": "Dominant Species: Marine",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 118291235,
+    "bgg_id": 253786,
+    "name": "Don't Mess with Cthulhu Deluxe",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 83386826,
+    "bgg_id": 329151,
+    "name": "Draconic Dice",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 58643564,
+    "bgg_id": 247236,
+    "name": "Duelosaur Island",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 64603284,
+    "bgg_id": 283355,
+    "name": "Dune",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 83473823,
+    "bgg_id": 341165,
+    "name": "Dune: A Game of Conquest and Diplomacy",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 78799055,
+    "bgg_id": 329713,
+    "name": "Dune: House Secrets",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 79703497,
+    "bgg_id": 296579,
+    "name": "Dune: Ixians & Tleilaxu",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 95958448,
+    "bgg_id": 367150,
+    "name": "Dune: War for Arrakis",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 152449753,
+    "bgg_id": 367150,
+    "name": "Dune: War for Arrakis",
+    "inventory_location": "Cancun"
+  },
+  {
+    "collid": 145003437,
+    "bgg_id": 370796,
+    "name": "Dune: War for Arrakis –  The Spacing Guild",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 145003421,
+    "bgg_id": 421183,
+    "name": "Dune: War for Arrakis – Desert War",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 149207504,
+    "bgg_id": 446237,
+    "name": "Dune: War for Arrakis – Ecological Testing Station Cards",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 145003428,
+    "bgg_id": 371018,
+    "name": "Dune: War for Arrakis – Smugglers",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 59213036,
+    "bgg_id": 260300,
+    "name": "Dungeon Mayhem",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 64536040,
+    "bgg_id": 280809,
+    "name": "Dungeon Mayhem: Battle for Baldur's Gate",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 57471355,
+    "bgg_id": 246900,
+    "name": "Eclipse: Second Dawn for the Galaxy",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 59316996,
+    "bgg_id": 100423,
+    "name": "Elder Sign",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 79703515,
+    "bgg_id": 166679,
+    "name": "Elder Sign: Gates of Arkham",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 79703511,
+    "bgg_id": 212572,
+    "name": "Elder Sign: Omens of the Deep",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 79703506,
+    "bgg_id": 237226,
+    "name": "Elder Sign: Omens of the Pharaoh",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 84763236,
+    "bgg_id": 146021,
+    "name": "Eldritch Horror",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 84765145,
+    "bgg_id": 220913,
+    "name": "Eldritch Horror: Cities in Ruin",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 84765158,
+    "bgg_id": 154842,
+    "name": "Eldritch Horror: Forsaken Lore",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 84765143,
+    "bgg_id": 236930,
+    "name": "Eldritch Horror: Masks of Nyarlathotep",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 84765161,
+    "bgg_id": 164167,
+    "name": "Eldritch Horror: Mountains of Madness",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 84765152,
+    "bgg_id": 197586,
+    "name": "Eldritch Horror: Signs of Carcosa",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 84765155,
+    "bgg_id": 177182,
+    "name": "Eldritch Horror: Strange Remnants",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 84765147,
+    "bgg_id": 209686,
+    "name": "Eldritch Horror: The Dreamlands",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 84765156,
+    "bgg_id": 181817,
+    "name": "Eldritch Horror: Under the Pyramids",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 62971454,
+    "bgg_id": 68425,
+    "name": "Eminent Domain",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 56323937,
+    "bgg_id": 218509,
+    "name": "Empires of the Void II",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 85749032,
+    "bgg_id": 329450,
+    "name": "Equinox",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 84074710,
+    "bgg_id": 281514,
+    "name": "Escape from the Asylum",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 76585485,
+    "bgg_id": 280794,
+    "name": "Etherfields",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 95387597,
+    "bgg_id": 351544,
+    "name": "Etherfields: Stretch Goals – Harpy & She-Wolf Campaigns",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 59213020,
+    "bgg_id": 133848,
+    "name": "Euphoria: Build a Better Dystopia",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 61534239,
+    "bgg_id": 271664,
+    "name": "Euphoria: Ignorance Is Bliss",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 110438874,
+    "bgg_id": 382843,
+    "name": "Evacuation",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 70554326,
+    "bgg_id": 292126,
+    "name": "Excavation Earth",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 104476802,
+    "bgg_id": 341232,
+    "name": "Excavation Earth: It Belongs in a Museum",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 79703526,
+    "bgg_id": 310498,
+    "name": "Excavation Earth: Second Wave",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 58643578,
+    "bgg_id": 170855,
+    "name": "Exodus: Edge of Extinction",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 60660559,
+    "bgg_id": 211963,
+    "name": "Exodus: Event Horizon",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 57506873,
+    "bgg_id": 122842,
+    "name": "Exodus: Proxima Centauri",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 56080400,
+    "bgg_id": 172225,
+    "name": "Exploding Kittens",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 64189218,
+    "bgg_id": 223040,
+    "name": "Fantasy Realms",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 87833211,
+    "bgg_id": 198609,
+    "name": "Fate of the Elder Gods",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 89057101,
+    "bgg_id": 231235,
+    "name": "Fate of the Elder Gods: Beasts From Beyond",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 98657878,
+    "bgg_id": 345868,
+    "name": "Federation",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 87037449,
+    "bgg_id": 277659,
+    "name": "Final Girl Core Box",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 104476775,
+    "bgg_id": 354777,
+    "name": "Final Girl: A Knock at the Door",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 104476772,
+    "bgg_id": 361216,
+    "name": "Final Girl: Box of Props",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 104476760,
+    "bgg_id": 307686,
+    "name": "Final Girl: Carnage at the Carnival",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 104476758,
+    "bgg_id": 310175,
+    "name": "Final Girl: Frightmare on Maple Lane",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 104476771,
+    "bgg_id": 354775,
+    "name": "Final Girl: Into the Void",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 104476757,
+    "bgg_id": 354817,
+    "name": "Final Girl: Lore & Scenario Book – Series 1",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 104476768,
+    "bgg_id": 354779,
+    "name": "Final Girl: Madness in the Dark",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 104476766,
+    "bgg_id": 354778,
+    "name": "Final Girl: Once Upon a Full Moon",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 104476765,
+    "bgg_id": 354776,
+    "name": "Final Girl: Panic at Station 2891",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 104476755,
+    "bgg_id": 350612,
+    "name": "Final Girl: Paula Promo",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 104476753,
+    "bgg_id": 307687,
+    "name": "Final Girl: Slaughter in the Groves",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 104476752,
+    "bgg_id": 310177,
+    "name": "Final Girl: Terror From Above",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 104476764,
+    "bgg_id": 354824,
+    "name": "Final Girl: Terror from the Grave",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 104476750,
+    "bgg_id": 307683,
+    "name": "Final Girl: The Happy Trails Horror",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 104476749,
+    "bgg_id": 307684,
+    "name": "Final Girl: The Haunting of Creech Manor",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 56080411,
+    "bgg_id": 183896,
+    "name": "Firefly Fluxx",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 56080369,
+    "bgg_id": 163170,
+    "name": "Firefly: Shiny Dice",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 58653353,
+    "bgg_id": 138161,
+    "name": "Firefly: The Game",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 60656800,
+    "bgg_id": 159651,
+    "name": "Firefly: The Game – Blue Sun",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 60656812,
+    "bgg_id": 179014,
+    "name": "Firefly: The Game – Kalidasa",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 59259501,
+    "bgg_id": 192455,
+    "name": "First Martians: Adventures on the Red Planet",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 56080419,
+    "bgg_id": 4279,
+    "name": "Flux",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 104662213,
+    "bgg_id": 317859,
+    "name": "Forests of Pangaia",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 77213395,
+    "bgg_id": 280032,
+    "name": "Fossilis",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 85004849,
+    "bgg_id": 345088,
+    "name": "Founders of Teotihuacan",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 86006680,
+    "bgg_id": 299106,
+    "name": "Fractal",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 113760670,
+    "bgg_id": 401413,
+    "name": "Fractal: Automata",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 68423152,
+    "bgg_id": 171273,
+    "name": "FUSE",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 57824695,
+    "bgg_id": 220308,
+    "name": "Gaia Project",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 113834064,
+    "bgg_id": 396802,
+    "name": "Gaia Project: The Lost Fleet",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 109077416,
+    "bgg_id": 391137,
+    "name": "Galactic Cruise",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 152450091,
+    "bgg_id": 391137,
+    "name": "Galactic Cruise (English UK edition)",
+    "inventory_location": "Cancun"
+  },
+  {
+    "collid": 129826583,
+    "bgg_id": 414976,
+    "name": "Galactic Cruise: Accommodations",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 129826584,
+    "bgg_id": 414974,
+    "name": "Galactic Cruise: Advancements",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 74427463,
+    "bgg_id": 281676,
+    "name": "Galactic Era",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 62971395,
+    "bgg_id": 31481,
+    "name": "Galaxy Trucker",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 69839633,
+    "bgg_id": 252752,
+    "name": "Genotype: A Mendelian Genetics Game",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 59807204,
+    "bgg_id": 265188,
+    "name": "Glen More II: Chronicles",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 74749141,
+    "bgg_id": 313646,
+    "name": "Glen More II: Chronicles – Highland Games",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 76781031,
+    "bgg_id": 278120,
+    "name": "God of War: The Card Game",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 64981939,
+    "bgg_id": 286160,
+    "name": "Godspeed",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 97751332,
+    "bgg_id": 336131,
+    "name": "Halls of Hegra",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 85729266,
+    "bgg_id": 158600,
+    "name": "Hanamikoji",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 64189240,
+    "bgg_id": 194626,
+    "name": "Happy Salmon",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 59279459,
+    "bgg_id": 233868,
+    "name": "HATE",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 104889841,
+    "bgg_id": 321608,
+    "name": "Hegemony: Lead Your Class to Victory",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 104889698,
+    "bgg_id": 351611,
+    "name": "Hegemony: Lead Your Class to Victory – Historical Events",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 61475841,
+    "bgg_id": 228889,
+    "name": "Helios Expanse",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 99956530,
+    "bgg_id": 195314,
+    "name": "Herbaceous",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 64947013,
+    "bgg_id": 8203,
+    "name": "Hey, That's My Fish!",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 81847703,
+    "bgg_id": 281655,
+    "name": "High Frontier 4 All",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 103617335,
+    "bgg_id": 304511,
+    "name": "High Frontier 4 All: Module 1 – Terawatt & Futures",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 103617334,
+    "bgg_id": 304512,
+    "name": "High Frontier 4 All: Module 2 – Colonization",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 103617337,
+    "bgg_id": 305726,
+    "name": "High Frontier 4 All: Module 3 – Conflict",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 62592819,
+    "bgg_id": 160968,
+    "name": "Homeland: The Game",
+    "inventory_location": "Cancun"
+  },
+  {
+    "collid": 90394019,
+    "bgg_id": 216070,
+    "name": "Hunt for the Ring",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 79262573,
+    "bgg_id": 289566,
+    "name": "Hunted: Kobayashi Tower",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 119723426,
+    "bgg_id": 410292,
+    "name": "Hunted: Kobayashi Tower (2nd Edition)",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 64981986,
+    "bgg_id": 289565,
+    "name": "Hunted: Mining Colony 415",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 119723434,
+    "bgg_id": 420240,
+    "name": "Hunted: Mining Colony 415 (2nd Edition)",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 80453603,
+    "bgg_id": 329148,
+    "name": "Hunted: Wode Ridge",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 85115785,
+    "bgg_id": 28,
+    "name": "Illuminati",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 69634762,
+    "bgg_id": 255674,
+    "name": "Imhotep: The Duel",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 87705841,
+    "bgg_id": 318184,
+    "name": "Imperium: Classics",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 57633149,
+    "bgg_id": 155821,
+    "name": "Inis",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 59612237,
+    "bgg_id": 255588,
+    "name": "Inis: Seasons of Inis",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 97422573,
+    "bgg_id": 347305,
+    "name": "Inventions: Evolution of Ideas",
+    "inventory_location": "Cancun"
+  },
+  {
+    "collid": 106115342,
+    "bgg_id": 369258,
+    "name": "Isle of Skye: Big Box",
+    "inventory_location": "Cancun"
+  },
+  {
+    "collid": 76708271,
+    "bgg_id": 325494,
+    "name": "ISS Vanguard",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 103683191,
+    "bgg_id": 340234,
+    "name": "ISS Vanguard: Personnel Files",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 103683186,
+    "bgg_id": 340233,
+    "name": "ISS Vanguard: The Lost Fleet",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 64536055,
+    "bgg_id": 54043,
+    "name": "Jaipur",
+    "inventory_location": "Cancun"
+  },
+  {
+    "collid": 68423249,
+    "bgg_id": 240957,
+    "name": "Judge Dredd: The Cursed Earth",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 61475884,
+    "bgg_id": 205597,
+    "name": "Jump Drive",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 83884102,
+    "bgg_id": 284378,
+    "name": "Kanban EV",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 115619859,
+    "bgg_id": 379629,
+    "name": "Knarr",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 84919437,
+    "bgg_id": 315727,
+    "name": "Last Light",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 87706317,
+    "bgg_id": 267401,
+    "name": "Lawyer Up",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 111281257,
+    "bgg_id": 361333,
+    "name": "Lawyer Up: Season 2",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 76472386,
+    "bgg_id": 146652,
+    "name": "Legendary Encounters: An Alien Deck Building Game",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 86626371,
+    "bgg_id": 200090,
+    "name": "Legendary Encounters: An Alien Deck Building Game Expansion",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 86626425,
+    "bgg_id": 200171,
+    "name": "Legendary: Big Trouble in Little China",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 128692659,
+    "bgg_id": 368173,
+    "name": "Let's Go! To Japan (English edition)",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 85115747,
+    "bgg_id": 59959,
+    "name": "Letters from Whitechapel",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 64189063,
+    "bgg_id": 155065,
+    "name": "Lifeform",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 91565430,
+    "bgg_id": 348877,
+    "name": "Lobotomy 2: Manhunt",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 86766151,
+    "bgg_id": 340865,
+    "name": "Lords of Ragnarok",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 92682282,
+    "bgg_id": 50,
+    "name": "Lost Cities",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 86295006,
+    "bgg_id": 322050,
+    "name": "Lost Empires: War for the New Sun",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 77865947,
+    "bgg_id": 129622,
+    "name": "Love Letter",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 74749127,
+    "bgg_id": 313841,
+    "name": "Lunar Base",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 90643093,
+    "bgg_id": 264241,
+    "name": "Mandala",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 77280686,
+    "bgg_id": 205059,
+    "name": "Mansions of Madness: Second Edition",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 60992520,
+    "bgg_id": 193322,
+    "name": "Master of Orion: The Board Game",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 68233067,
+    "bgg_id": 10630,
+    "name": "Memoir '44",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 85115712,
+    "bgg_id": 131646,
+    "name": "Merchant of Venus (Second Edition)",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 116065440,
+    "bgg_id": 306040,
+    "name": "Merv: The Heart of the Silk Road",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 89345918,
+    "bgg_id": 284653,
+    "name": "Mind MGMT: The Psychic Espionage “Game”",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 83969446,
+    "bgg_id": 302510,
+    "name": "Mining Colony",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 69839647,
+    "bgg_id": 299249,
+    "name": "Mint Control",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 64603328,
+    "bgg_id": 282765,
+    "name": "Mint Cooperative",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 77097631,
+    "bgg_id": 230251,
+    "name": "Mint Delivery",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 60815815,
+    "bgg_id": 200077,
+    "name": "Mint Works",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 109995090,
+    "bgg_id": 358386,
+    "name": "Moon",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 110978522,
+    "bgg_id": 367893,
+    "name": "Moonrakers: Titan Edition (w/o base game)",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 77865950,
+    "bgg_id": 122298,
+    "name": "Morels",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 89258722,
+    "bgg_id": 55427,
+    "name": "Mr. Jack in New York",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 85729252,
+    "bgg_id": 72287,
+    "name": "Mr. Jack Pocket",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 64189225,
+    "bgg_id": 192638,
+    "name": "Multiuniversum",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 56072585,
+    "bgg_id": 226320,
+    "name": "My Little Scythe",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 56591158,
+    "bgg_id": 181304,
+    "name": "Mysterium",
+    "inventory_location": "Cancun"
+  },
+  {
+    "collid": 58644860,
+    "bgg_id": 167355,
+    "name": "Nemesis",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 82995521,
+    "bgg_id": 318351,
+    "name": "Nemesis: Aftermath",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 71870944,
+    "bgg_id": 310100,
+    "name": "Nemesis: Lockdown",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 82995524,
+    "bgg_id": 245846,
+    "name": "Nemesis: Medic Character Expansion",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 113782223,
+    "bgg_id": 381248,
+    "name": "Nemesis: Retaliation",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 113782225,
+    "bgg_id": 408420,
+    "name": "Nemesis: Retaliation – Sangrevores Expansion",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 113782227,
+    "bgg_id": 408263,
+    "name": "Nemesis: Retaliation – Support Squad Expansion",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 113782231,
+    "bgg_id": 406962,
+    "name": "Nemesis: Retaliation – Untold Stories #4",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 113782228,
+    "bgg_id": 407821,
+    "name": "Nemesis: Retaliation – Xyrians Expansion",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 82995529,
+    "bgg_id": 275277,
+    "name": "Nemesis: Untold Stories #1",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 82995531,
+    "bgg_id": 310118,
+    "name": "Nemesis: Untold Stories #2",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 82995525,
+    "bgg_id": 313790,
+    "name": "Nemesis: Void Seeders",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 93199927,
+    "bgg_id": 325375,
+    "name": "Nemo's War (Second Edition): Journey's End Expansion",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 93120227,
+    "bgg_id": 325941,
+    "name": "Nemo's War: The Ultimate Edition",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 68249968,
+    "bgg_id": 12942,
+    "name": "No Thanks!",
+    "inventory_location": "Cancun"
+  },
+  {
+    "collid": 61358274,
+    "bgg_id": 194879,
+    "name": "Not Alone",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 113020974,
+    "bgg_id": 222739,
+    "name": "Not Alone: Sanctuary",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 74299365,
+    "bgg_id": 4396,
+    "name": "Odin's Ravens",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 100805895,
+    "bgg_id": 270314,
+    "name": "Ohanami",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 120130732,
+    "bgg_id": 422375,
+    "name": "Okinawa: The Last Battle of World War II",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 59674994,
+    "bgg_id": 184267,
+    "name": "On Mars",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 78798982,
+    "bgg_id": 278241,
+    "name": "On Mars: Alien Invasion",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 149208309,
+    "bgg_id": 296981,
+    "name": "On Mars: Upgrade Pack",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 56080434,
+    "bgg_id": 179275,
+    "name": "One Deck Dungeon",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 105752832,
+    "bgg_id": 256713,
+    "name": "One Deck Galaxy",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 86122583,
+    "bgg_id": 322588,
+    "name": "Origins: First Builders",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 58956393,
+    "bgg_id": 266810,
+    "name": "Paladins of the West Kingdom",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 103030800,
+    "bgg_id": 304510,
+    "name": "Pampero",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 103030805,
+    "bgg_id": 373470,
+    "name": "Pampero: Nature",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 56080337,
+    "bgg_id": 30549,
+    "name": "Pandemic",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 134781139,
+    "bgg_id": 438930,
+    "name": "Paranormal",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 100869286,
+    "bgg_id": 266524,
+    "name": "Parks",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 97098562,
+    "bgg_id": 163412,
+    "name": "Patchwork",
+    "inventory_location": "Cancun"
+  },
+  {
+    "collid": 65383955,
+    "bgg_id": 258779,
+    "name": "Planet Unknown",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 108744181,
+    "bgg_id": 393509,
+    "name": "Planet Unknown: Supermoon",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 58917583,
+    "bgg_id": 147299,
+    "name": "Pocket Imperium",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 58356971,
+    "bgg_id": 223779,
+    "name": "Pocket Mars",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 109611734,
+    "bgg_id": 368017,
+    "name": "Point City",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 96878363,
+    "bgg_id": 274960,
+    "name": "Point Salad",
+    "inventory_location": "Cancun"
+  },
+  {
+    "collid": 61475830,
+    "bgg_id": 156009,
+    "name": "Port Royal",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 69269540,
+    "bgg_id": 3076,
+    "name": "Puerto Rico",
+    "inventory_location": "Cancun"
+  },
+  {
+    "collid": 58464944,
+    "bgg_id": 228341,
+    "name": "Pulsar 2849",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 87801344,
+    "bgg_id": 159473,
+    "name": "Quartermaster General",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 90350465,
+    "bgg_id": 331979,
+    "name": "Quartermaster General WW2: 2nd Edition",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 60656852,
+    "bgg_id": 232043,
+    "name": "Queendomino",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 71393141,
+    "bgg_id": 306881,
+    "name": "Railroad Ink Challenge: Lush Green Edition",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 84530613,
+    "bgg_id": 177639,
+    "name": "Raptor",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 58956381,
+    "bgg_id": 242684,
+    "name": "Reavers of Midgard",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 119716744,
+    "bgg_id": 417197,
+    "name": "Rebirth",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 64932921,
+    "bgg_id": 250467,
+    "name": "Red Alert: Space Fleet Warfare",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 79703412,
+    "bgg_id": 277786,
+    "name": "Red Alert: Space Fleet Warfare – Carrier Starship Escalation Pack",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 79703416,
+    "bgg_id": 277787,
+    "name": "Red Alert: Space Fleet Warfare – Dreadnought Starship Escalation Pack",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 79703419,
+    "bgg_id": 276504,
+    "name": "Red Alert: Space Fleet Warfare – Logistics & Space Platform Escalation Pack",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 79703420,
+    "bgg_id": 276507,
+    "name": "Red Alert: Space Fleet Warfare – Meteor Storm Escalation Pack",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 79703430,
+    "bgg_id": 291893,
+    "name": "Red Alert: Space Fleet Warfare – Quartermaster's Escalation Pack",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 79703424,
+    "bgg_id": 276508,
+    "name": "Red Alert: Space Fleet Warfare – Space Rift Escalation Pack",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 79703429,
+    "bgg_id": 276505,
+    "name": "Red Alert: Space Fleet Warfare – Vice Admiral Flagship Escalation Pack",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 69839625,
+    "bgg_id": 287589,
+    "name": "Red Outpost",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 85294484,
+    "bgg_id": 307002,
+    "name": "Regicide",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 86515319,
+    "bgg_id": 192153,
+    "name": "Reign of Cthulhu",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 126014303,
+    "bgg_id": 428099,
+    "name": "Revenant",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 117403382,
+    "bgg_id": 334931,
+    "name": "Robinson Crusoe: Adventures on the Cursed Island – Collector's Edition (Gamefound Edition)",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 56080287,
+    "bgg_id": 811,
+    "name": "Rummikub",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 115424938,
+    "bgg_id": 382518,
+    "name": "Sankoré: The Pride of Mansa Musa",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 98507492,
+    "bgg_id": 309297,
+    "name": "SCOPE Stalingrad",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 102784105,
+    "bgg_id": 291453,
+    "name": "SCOUT",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 56072560,
+    "bgg_id": 169786,
+    "name": "Scythe",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 112994316,
+    "bgg_id": 343900,
+    "name": "Senjutsu: Battle For Japan",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 116386582,
+    "bgg_id": 247143,
+    "name": "Senshi",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 124477940,
+    "bgg_id": 418059,
+    "name": "SETI: Search for Extraterrestrial Intelligence",
+    "inventory_location": "Cancun"
+  },
+  {
+    "collid": 131906437,
+    "bgg_id": 445048,
+    "name": "SETI: Space Agencies",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 64961542,
+    "bgg_id": 202426,
+    "name": "Sidereal Confluence",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 94703466,
+    "bgg_id": 349344,
+    "name": "Sidereal Confluence: Bifurcation",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 149208346,
+    "bgg_id": 456634,
+    "name": "Sidereal Confluence: Proliferation",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 69634756,
+    "bgg_id": 270673,
+    "name": "Silver & Gold",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 95387671,
+    "bgg_id": 298231,
+    "name": "Skyrise",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 79948624,
+    "bgg_id": 255984,
+    "name": "Sleeping Gods",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 97751341,
+    "bgg_id": 361284,
+    "name": "Sleeping Gods: Distant Skies (Gamefound Edition)",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 112472176,
+    "bgg_id": 362205,
+    "name": "Sleeping Gods: Primeval Peril",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 71393146,
+    "bgg_id": 299178,
+    "name": "Small Railroad Empires",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 107959730,
+    "bgg_id": 349991,
+    "name": "Small Railroad Empires: Freight on Board",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 84991299,
+    "bgg_id": 332594,
+    "name": "Small Railroad Empires: Red Company",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 84991300,
+    "bgg_id": 332595,
+    "name": "Small Railroad Empires: Scenario Pack 1",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 78582223,
+    "bgg_id": 284616,
+    "name": "Small Samurai Empires",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 91987716,
+    "bgg_id": 354412,
+    "name": "Small Samurai Empires: Rise of Tokugawa",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 86294956,
+    "bgg_id": 329228,
+    "name": "Solar Sphere",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 64603348,
+    "bgg_id": 274037,
+    "name": "Solar Storm",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 64603320,
+    "bgg_id": 249689,
+    "name": "Sovereign Skies",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 62971443,
+    "bgg_id": 38453,
+    "name": "Space Alert",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 57009255,
+    "bgg_id": 242302,
+    "name": "Space Base",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 58903594,
+    "bgg_id": 123096,
+    "name": "Space Cadets",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 74626505,
+    "bgg_id": 124827,
+    "name": "Space Cadets: Away Missions",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 67423647,
+    "bgg_id": 142079,
+    "name": "Space Cadets: Dice Duel",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 60801779,
+    "bgg_id": 84419,
+    "name": "Space Empires 4X",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 82050769,
+    "bgg_id": 113942,
+    "name": "Space Empires: Close Encounters",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 94812645,
+    "bgg_id": 356414,
+    "name": "Space Station Phoenix",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 58903046,
+    "bgg_id": 214029,
+    "name": "SpaceCorp: 2025-2300AD",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 85510791,
+    "bgg_id": 292670,
+    "name": "SpaceCorp: Ventures",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 124740807,
+    "bgg_id": 375459,
+    "name": "Speakeasy",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 149208354,
+    "bgg_id": 450413,
+    "name": "Speakeasy: Upgrade Pack",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 58582119,
+    "bgg_id": 178044,
+    "name": "Star Empires",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 67086088,
+    "bgg_id": 147020,
+    "name": "Star Realms",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 84530592,
+    "bgg_id": 182631,
+    "name": "Star Realms: Colony Wars",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 56072698,
+    "bgg_id": 230253,
+    "name": "Star Realms: Frontiers (English edition)",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 94473764,
+    "bgg_id": 347117,
+    "name": "Star Trek: Missions",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 94189430,
+    "bgg_id": 353470,
+    "name": "Star Wars: Jabba's Palace – A Love Letter Game",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 77865967,
+    "bgg_id": 171226,
+    "name": "Starfighter",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 76263407,
+    "bgg_id": 273910,
+    "name": "Stars of Akarios",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 112320949,
+    "bgg_id": 405722,
+    "name": "Stars of Akarios: Battles of Akarios",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 112320935,
+    "bgg_id": 398955,
+    "name": "Stars of Akarios: The Drones of Akarios",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 93580651,
+    "bgg_id": 345542,
+    "name": "Stellar Expedition",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 74749159,
+    "bgg_id": 279720,
+    "name": "Streets",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 64981915,
+    "bgg_id": 281258,
+    "name": "Sub Terra II: Inferno's Edge",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 64189165,
+    "bgg_id": 123260,
+    "name": "Suburbia",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 87801434,
+    "bgg_id": 133473,
+    "name": "Sushi Go!",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 84419783,
+    "bgg_id": 316786,
+    "name": "Tabannusi: Builders of Ur",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 88567188,
+    "bgg_id": 274795,
+    "name": "Tainted Grail: Age of Legends & Last Knight Campaigns",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 98146482,
+    "bgg_id": 360366,
+    "name": "Tainted Grail: Kings of Ruin",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 88141954,
+    "bgg_id": 264220,
+    "name": "Tainted Grail: The Fall of Avalon",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 88567194,
+    "bgg_id": 266659,
+    "name": "Tainted Grail: The Fall of Avalon – Niamh",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 74299361,
+    "bgg_id": 432,
+    "name": "Take 5",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 74840965,
+    "bgg_id": 145976,
+    "name": "Talon",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 81634582,
+    "bgg_id": 209636,
+    "name": "Talon 1000",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 68250114,
+    "bgg_id": 118048,
+    "name": "Targi",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 79703453,
+    "bgg_id": 202453,
+    "name": "Targi: The Expansion",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 95240228,
+    "bgg_id": 357267,
+    "name": "Tawantinsuyu: The Golden Age",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 70204321,
+    "bgg_id": 306481,
+    "name": "Tawantinsuyu: The Inca Empire",
+    "inventory_location": "Cancun"
+  },
+  {
+    "collid": 67254379,
+    "bgg_id": 297030,
+    "name": "Tekhenu: Obelisk of the Sun",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 94126474,
+    "bgg_id": 341943,
+    "name": "Tekhenu: Time of Seth",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 57633142,
+    "bgg_id": 229853,
+    "name": "Teotihuacan: City of Gods",
+    "inventory_location": "Cancun"
+  },
+  {
+    "collid": 149208398,
+    "bgg_id": 315049,
+    "name": "Teotihuacan: City of Gods – 5th Player Expansion",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 105133247,
+    "bgg_id": 381715,
+    "name": "Teotihuacan: City of Gods – Deluxe Master Set",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 82599577,
+    "bgg_id": 316777,
+    "name": "Teotihuacan: Expansion Period",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 64189151,
+    "bgg_id": 270364,
+    "name": "Teotihuacan: Late Preclassic Period",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 67254959,
+    "bgg_id": 293473,
+    "name": "Teotihuacan: Shadow of Xitle",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 95851834,
+    "bgg_id": 350458,
+    "name": "Terracotta Army",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 56792688,
+    "bgg_id": 167791,
+    "name": "Terraforming Mars",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 78371687,
+    "bgg_id": 328871,
+    "name": "Terraforming Mars: Ares Expedition",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 85153025,
+    "bgg_id": 344634,
+    "name": "Terraforming Mars: Ares Expedition – Promo Cards",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 57602259,
+    "bgg_id": 255681,
+    "name": "Terraforming Mars: Colonies",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 57602246,
+    "bgg_id": 218127,
+    "name": "Terraforming Mars: Hellas & Elysium",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 57602253,
+    "bgg_id": 247030,
+    "name": "Terraforming Mars: Prelude",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 77856034,
+    "bgg_id": 296108,
+    "name": "Terraforming Mars: The Dice Game",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 58880239,
+    "bgg_id": 273473,
+    "name": "Terraforming Mars: Turmoil",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 58356946,
+    "bgg_id": 231965,
+    "name": "Terraforming Mars: Venus Next",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 78380965,
+    "bgg_id": 135219,
+    "name": "The Battle of Five Armies",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 117396761,
+    "bgg_id": 324856,
+    "name": "The Crew: Mission Deep Sea",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 66559537,
+    "bgg_id": 284083,
+    "name": "The Crew: The Quest for Planet Nine",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 91928074,
+    "bgg_id": 267244,
+    "name": "The Defence of Procyon III",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 58398384,
+    "bgg_id": 220792,
+    "name": "The Expanse Board Game",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 66889939,
+    "bgg_id": 262112,
+    "name": "The Expanse Boardgame: Doors and Corners",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 86413689,
+    "bgg_id": 292375,
+    "name": "The Great Wall",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 78343333,
+    "bgg_id": 319966,
+    "name": "The King Is Dead: Second Edition",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 90604701,
+    "bgg_id": 172047,
+    "name": "The Others",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 62971425,
+    "bgg_id": 41114,
+    "name": "The Resistance",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 75940722,
+    "bgg_id": 279537,
+    "name": "The Search for Planet X",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 86766186,
+    "bgg_id": 256704,
+    "name": "The Stuff of Legend",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 94031350,
+    "bgg_id": 321016,
+    "name": "The Thing: Norwegian Outpost",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 92178886,
+    "bgg_id": 295293,
+    "name": "The Thing: The Boardgame",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 149389362,
+    "bgg_id": 447746,
+    "name": "Tianxia",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 56072613,
+    "bgg_id": 14996,
+    "name": "Ticket to Ride: Europe",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 117804940,
+    "bgg_id": 408254,
+    "name": "Tiny Epic Cthulhu: Cult of Chaos",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 117804934,
+    "bgg_id": 408253,
+    "name": "Tiny Epic Cthulhu: Deluxe Edition",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 64841095,
+    "bgg_id": 291508,
+    "name": "Tiny Epic Dinosaurs",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 80453594,
+    "bgg_id": 331787,
+    "name": "Tiny Epic Dungeons",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 56072593,
+    "bgg_id": 163967,
+    "name": "Tiny Epic Galaxies",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 67406442,
+    "bgg_id": 148951,
+    "name": "Tiny Epic Kingdoms",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 95387662,
+    "bgg_id": 360896,
+    "name": "Tiny Epic Vikings",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 105039877,
+    "bgg_id": 363332,
+    "name": "Tiny Epic Vikings: Ragnarok",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 105039879,
+    "bgg_id": 381730,
+    "name": "Tiny Epic Vikings: Shamans Mini-Expansion",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 69839611,
+    "bgg_id": 260923,
+    "name": "Titan",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 70554322,
+    "bgg_id": 300442,
+    "name": "Trekking the World",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 152449985,
+    "bgg_id": 352515,
+    "name": "Trio",
+    "inventory_location": "Cancun"
+  },
+  {
+    "collid": 86515273,
+    "bgg_id": 281442,
+    "name": "Trismegistus: The Ultimate Formula",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 79833629,
+    "bgg_id": 288337,
+    "name": "Tsukuyumi: Full Moon Down – Fireborn Expansion",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 79833625,
+    "bgg_id": 288338,
+    "name": "Tsukuyumi: Full Moon Down – Lords of the Lost Sea Expansion",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 79833628,
+    "bgg_id": 288336,
+    "name": "Tsukuyumi: Full Moon Down – Rise of the Moon Princess Expansion",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 79833631,
+    "bgg_id": 303490,
+    "name": "Tsukuyumi: Full Moon Down – Sentinels Expansion",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 79830495,
+    "bgg_id": 299450,
+    "name": "Tsukuyumi: Full Moon Down (Second Edition)",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 64189179,
+    "bgg_id": 269210,
+    "name": "Twice as Clever!",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 58398356,
+    "bgg_id": 233078,
+    "name": "Twilight Imperium: Fourth Edition",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 94473568,
+    "bgg_id": 361545,
+    "name": "Twilight Inscription",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 74299171,
+    "bgg_id": 126163,
+    "name": "Tzolk'in: The Mayan Calendar",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 64603383,
+    "bgg_id": 285826,
+    "name": "Ultra Tiny Epic Galaxies",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 110906581,
+    "bgg_id": 401978,
+    "name": "Undaunted 2200: Callisto",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 96132445,
+    "bgg_id": 366495,
+    "name": "Undaunted: Battle of Britain",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 74949704,
+    "bgg_id": 268864,
+    "name": "Undaunted: Normandy",
+    "inventory_location": "Cancun"
+  },
+  {
+    "collid": 75479283,
+    "bgg_id": 290359,
+    "name": "Undaunted: North Africa",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 92696599,
+    "bgg_id": 313441,
+    "name": "Undaunted: Reinforcements",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 87083421,
+    "bgg_id": 306735,
+    "name": "Under Falling Skies",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 76504067,
+    "bgg_id": 290484,
+    "name": "Unsettled",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 84074720,
+    "bgg_id": 290484,
+    "name": "Unsettled",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 149208448,
+    "bgg_id": 358003,
+    "name": "Unsettled: Blackout",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 149208447,
+    "bgg_id": 358004,
+    "name": "Unsettled: Gniir",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 149208453,
+    "bgg_id": 341037,
+    "name": "Unsettled: Kaelyfos",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 149208451,
+    "bgg_id": 358002,
+    "name": "Unsettled: Koguya",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 149208427,
+    "bgg_id": 458932,
+    "name": "Unsettled: LUNA",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 149208433,
+    "bgg_id": 405580,
+    "name": "Unsettled: Luna's Synthesizer",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 149208445,
+    "bgg_id": 358009,
+    "name": "Unsettled: Scientific Fascinations",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 149208442,
+    "bgg_id": 358008,
+    "name": "Unsettled: Scientific Specializations",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 149208455,
+    "bgg_id": 341036,
+    "name": "Unsettled: Strannos",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 149208429,
+    "bgg_id": 425732,
+    "name": "Unsettled: Taawa",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 149208428,
+    "bgg_id": 425733,
+    "name": "Unsettled: Vo'qorr",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 149208459,
+    "bgg_id": 341024,
+    "name": "Unsettled: Yendraal",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 84018702,
+    "bgg_id": 341022,
+    "name": "Unsettled: Zehronn",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 56080423,
+    "bgg_id": 234190,
+    "name": "Unstable Unicorns",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 126596057,
+    "bgg_id": 429895,
+    "name": "Vestige",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 77865975,
+    "bgg_id": 241724,
+    "name": "Villagers",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 95387573,
+    "bgg_id": 312543,
+    "name": "Villagers: Playmat & Promo Cards",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 95387565,
+    "bgg_id": 333503,
+    "name": "Villagers: Shifting Seasons",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 106619655,
+    "bgg_id": 380707,
+    "name": "Vindication: Archive of the Ancients",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 106619581,
+    "bgg_id": 316028,
+    "name": "Vindication: World Box Odyssey Bundle",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 69839641,
+    "bgg_id": 296151,
+    "name": "Viscounts of the West Kingdom",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 81947029,
+    "bgg_id": 337627,
+    "name": "Voidfall (English Galactic edition)",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 138058615,
+    "bgg_id": 337627,
+    "name": "Voidfall (English retail edition)",
+    "inventory_location": "Cancun"
+  },
+  {
+    "collid": 89057234,
+    "bgg_id": 122328,
+    "name": "War of the Ring: Lords of Middle-earth",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 64932738,
+    "bgg_id": 115746,
+    "name": "War of the Ring: Second Edition",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 94776563,
+    "bgg_id": 362944,
+    "name": "War of the Ring: The Card Game",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 89057226,
+    "bgg_id": 179404,
+    "name": "War of the Ring: Warriors of Middle-earth",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 66144893,
+    "bgg_id": 226631,
+    "name": "War of the Worlds: The New Wave",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 88141967,
+    "bgg_id": 296237,
+    "name": "Warp's Edge",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 100372584,
+    "bgg_id": 357008,
+    "name": "Warp's Edge: Anomaly",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 81329824,
+    "bgg_id": 274364,
+    "name": "Watergate",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 84631064,
+    "bgg_id": 237179,
+    "name": "Weather Machine",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 149208474,
+    "bgg_id": 369931,
+    "name": "Weather Machine: Upgrade Pack",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 86545794,
+    "bgg_id": 339789,
+    "name": "Welcome to the Moon",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 64189209,
+    "bgg_id": 233867,
+    "name": "Welcome To...",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 70554290,
+    "bgg_id": 303554,
+    "name": "Winter Kingdom",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 116108980,
+    "bgg_id": 403150,
+    "name": "World Order",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 145716146,
+    "bgg_id": 463353,
+    "name": "World Order: Diplomacy & Dominance",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 145716148,
+    "bgg_id": 432708,
+    "name": "World Order: World in Turmoil",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 64603411,
+    "bgg_id": 276997,
+    "name": "X-ODUS: Rise of the Corruption",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 60656778,
+    "bgg_id": 205938,
+    "name": "XCOM: The Board Game – Evolution",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 58643570,
+    "bgg_id": 199329,
+    "name": "Xia: Embers of a Forsaken Star",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 57086290,
+    "bgg_id": 82222,
+    "name": "Xia: Legends of a Drift System",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 59259504,
+    "bgg_id": 144485,
+    "name": "Xia: Legends of a Drift System – Sellsword",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 58452537,
+    "bgg_id": 244564,
+    "name": "Xia: Missions and Powers",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 100491986,
+    "bgg_id": 322589,
+    "name": "Zapotec",
+    "inventory_location": "Glasgow"
+  },
+  {
+    "collid": 56080392,
+    "bgg_id": 62871,
+    "name": "Zombie Dice",
+    "inventory_location": "Glasgow"
+  }
+]
