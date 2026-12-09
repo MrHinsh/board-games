@@ -22,7 +22,10 @@ $user = Resolve-BggUsernameForComments -Username $Username -SessionFile $Session
 $headers = @{ Cookie = $cookieString }
 if ($env:BGG_API_KEY) { $headers['Authorization'] = "Bearer $($env:BGG_API_KEY)" }
 
-$items = @(Get-BggPrivateCollectionItems -Username $user -GameId $GameId -Endpoint $Endpoint -Headers $headers)
+# The live collection page lists every copy; the XML API is cached and can miss a new copy.
+. (Join-Path $PSScriptRoot '..\collection\BggCollectionWeb.ps1')
+$web = New-BggWebSession -Username $user -Cookie $cookieString -Endpoint $Endpoint
+$items = @(Get-BggCollectionRows -Session $web -GameId $GameId | ForEach-Object { [pscustomobject]@{ collid = $_.CollId } })
 if ($items.Count -eq 0) { throw "Game $GameId is not in $user's BGG collection; no comment written." }
 
 $browser = @{
