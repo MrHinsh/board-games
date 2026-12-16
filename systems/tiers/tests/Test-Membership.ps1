@@ -24,4 +24,16 @@ ConvertTo-Json -InputObject @($row) | Set-Content "$dir/membership.json"
 & (Join-Path $PSScriptRoot '../membership/run.ps1') @argsForMap | Out-Null
 $row = @(Get-Content "$dir/membership.json" -Raw | ConvertFrom-Json)[0]
 if ($row.tier -ne 'A' -or $row.rank_in_tier -ne 1) { throw 'Stored tier/order was not preserved.' }
-Write-Host 'Tier: initial mapping and stored membership preservation passed.'
+
+# An equivalence group's play count is the sum of plays across its listings.
+$linked = [pscustomobject]@{
+    bgg_id=102; name='Fixture game: Big Box'; group_key='2-4'; year_published=2023
+    rating=9.5; num_plays=3; players='2-4'; complexity=3; bgg_rating=7; num_ratings=50
+    categories=@(); mechanics=@(); collection=$true
+}
+ConvertTo-Json -InputObject @($game, $linked) | Set-Content "$dir/games.json"
+'[{"primary_bgg_id":101,"linked_bgg_ids":[102]}]' | Set-Content "$dir/equivalent.json"
+& (Join-Path $PSScriptRoot '../membership/run.ps1') @argsForMap | Out-Null
+$rows = @(Get-Content "$dir/membership.json" -Raw | ConvertFrom-Json)
+if ($rows.Count -ne 1 -or [int]$rows[0].num_plays -ne 5) { throw "Equivalence group plays should sum to 5, got $([int]$rows[0].num_plays) over $($rows.Count) rows." }
+Write-Host 'Tier: initial mapping, stored membership preservation and group play sums passed.'

@@ -51,7 +51,8 @@ $membership = foreach ($group in ($canonicalGroups.GetEnumerator() | Sort-Object
 
     $game = $representative[0]
     $currentRating = @($games | ForEach-Object { [double]$_.rating } | Measure-Object -Maximum).Maximum
-    $numPlays = @($games | ForEach-Object { [int]$_.num_plays } | Measure-Object -Maximum).Maximum
+    # Plays logged on any listing in an equivalence group are plays of the same game.
+    $numPlays = [int](@($games | ForEach-Object { [int]$_.num_plays } | Measure-Object -Sum).Sum)
     $existing = $existingById[$gameId]
     $existingTier = if ($null -ne $existing -and $existing.PSObject.Properties['tier']) { [string]$existing.tier } else { '' }
     $existingBucket = if ($null -ne $existing -and $existing.PSObject.Properties['source_bucket']) { [int]$existing.source_bucket } else { -1 }
